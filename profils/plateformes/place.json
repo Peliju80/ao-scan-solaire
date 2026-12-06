@@ -1,0 +1,12 @@
+{
+  "code": "place",
+  "nom": "PLACE — Plateforme des achats de l'État",
+  "base_url": "https://www.marches-publics.gouv.fr",
+  "prefixe_fiche": "/app.php",
+  "flux_rss": "rssTr.xml",
+  "taille_page_max": 20,
+  "delai_requetes_s": 1.0,
+  "mode_liste": "recherche",
+  "authentification": "aucune",
+  "note": "Paramètres codés dans src/ao_collecte/connecteurs/place.py ; ce fichier documente la configuration (audit du 18/09/2026). Mode recherche filtrée : recherche publique temporaire (mots-clés + catégorie + départements du profil, dates vides) + RSS Travaux + popups lots des candidates + vérification unitaire AllCons&id= ; jamais AllCons complet (~2 000 consultations). La recherche sauvegardée 754423 du compte n'est pas utilisée."
+}

@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block titre %}Connexion — AO-SCAN{% endblock %}
+{% block contenu %}
+<div class="carte connexion">
+  <h1>Connexion</h1>
+  {% if aucun_utilisateur %}
+  <div class="message attention">Aucun utilisateur dans la base centrale. Depuis un terminal : migration du compte existant
+    (<code>python scripts/appli.py central migrer --entreprise "&lt;nom&gt;" --executer</code>) ou création
+    (<code>python scripts/appli.py utilisateur creer votre@email --entreprise 1</code>).</div>
+  {% endif %}
+  {% if erreur %}<div class="message erreur">{{ erreur }}</div>{% endif %}
+  <form method="post" action="/connexion" autocomplete="on">
+    <input type="hidden" name="csrf" value="{{ csrf }}">
+    <input type="hidden" name="suivant" value="{{ suivant or '/' }}">
+    <label>E-mail<input type="email" name="email" value="{{ email or '' }}" required autofocus></label>
+    <label>Mot de passe<input type="password" name="mot_de_passe" required></label>
+    <button class="bouton principal" type="submit">Se connecter</button>
+  </form>
+  <p class="note">Ces identifiants sont ceux de cette application, sans rapport avec les comptes des plateformes de marchés publics.</p>
+</div>
+{% endblock %}

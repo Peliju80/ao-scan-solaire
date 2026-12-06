@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block titre %}Profil métier — AO-SCAN{% endblock %}
+{% block contenu %}
+<p><a href="/">← Recherche</a></p>
+<section class="carte">
+  <div class="profil-entreprise">{{ utilisateur.entreprise_nom }}</div>
+  <h1>{{ p.libelle_court }}</h1>
+  <p class="discret">Profil interne <code>{{ p.code }}</code> v{{ p.version }} — lecture seule (fichier <code>{{ p.chemin.name }}</code>). Les critères ne sont pas modifiables depuis l'interface dans cette version.</p>
+  <dl class="fiche">
+    <dt>Libellé complet</dt><dd>{{ p.libelle_complet }}</dd>
+    <dt>Mots-clés</dt><dd>{{ p.mots_cles|join(', ') }} <span class="discret">(logique OU, singulier/pluriel, accents ignorés, tolérance aux fautes : {{ 'oui' if p.tolerance_fautes else 'non' }}, « sol » exact)</span></dd>
+    <dt>CPV</dt><dd>{{ p.cpv|join(', ') }} <span class="discret">(préfixes arborescence, sur les lots et la consultation)</span></dd>
+    <dt>Combinaison</dt><dd>mots-clés {{ p.combinaison }} CPV</dd>
+    <dt>Catégorie</dt><dd>{{ p.categorie or 'toutes' }}</dd>
+    <dt>Départements</dt><dd>{% for d in p.departements_libelles %}{{ d }}{% if not loop.last %} · {% endif %}{% endfor %}</dd>
+  </dl>
+</section>
+{% endblock %}

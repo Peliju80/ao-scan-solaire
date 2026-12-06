@@ -1,0 +1,2798 @@
+{
+ "carrelage": {
+  "nbResult": 80,
+  "ids": [
+   "1180690",
+   "1180176",
+   "1183026",
+   "1180116",
+   "1182715",
+   "1181798",
+   "1182072",
+   "1181891",
+   "1181849",
+   "1181853",
+   "1181652",
+   "1182073",
+   "1181354",
+   "1181360",
+   "1180849",
+   "1180685",
+   "1180086",
+   "1179778",
+   "1180623",
+   "1179119",
+   "1179120",
+   "1177261",
+   "1178351",
+   "1177018",
+   "1177350",
+   "1177356",
+   "1176276",
+   "1176271",
+   "26-89910",
+   "26-86882",
+   "26-48166",
+   "26-89516",
+   "26-89051",
+   "26-88720",
+   "26-88231",
+   "26-86761",
+   "26-86486",
+   "26-86130",
+   "26-85327",
+   "26-85430",
+   "26-84368",
+   "26-82793",
+   "26-82377",
+   "26-81943",
+   "26-81144",
+   "26-81379",
+   "26-79196",
+   "26-78249",
+   "26-76095",
+   "26-76010",
+   "26-75733",
+   "26-75934",
+   "26-74656",
+   "26-73765",
+   "26-73660",
+   "26-73345",
+   "26-61401",
+   "26-55408",
+   "26-49356",
+   "26-49118",
+   "26-47964",
+   "26-44893",
+   "26-31642",
+   "26-28080",
+   "26-24479",
+   "26-21221",
+   "26-18103",
+   "26-16636",
+   "26-15518",
+   "26-13949",
+   "26-6319",
+   "26-6297",
+   "25-142722",
+   "25-139556",
+   "25-32559",
+   "26-86076",
+   "00554744-2026",
+   "00534228-2026",
+   "00510817-2026",
+   "00616077-2026"
+  ],
+  "cartes": {
+   "1180690": {
+    "id": "1180690",
+    "intitule": "Tp 2026- multi-lots -- multi-sites -- travaux en sites occupes - consultation entreprises",
+    "url": "/appel-offre/auvergne-rhone-alpes/haute-savoie/annecy/1180690/8570",
+    "date_limite": "25/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 0
+   },
+   "1180176": {
+    "id": "1180176",
+    "intitule": "Consultation dans le cadre de la construction d'un bâtiment collectif de 16 logements sur la commune de scionzier - rue du crêtet (74950)",
+    "url": "/appel-offre/auvergne-rhone-alpes/haute-savoie/annecy/1180176/8570",
+    "date_limite": "28/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 0
+   },
+   "1183026": {
+    "id": "1183026",
+    "intitule": "Departement de la savoie : travaux de restructuration du college de bissy a chambery (73) - lot 17 chapes - carrelage - faïence",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/1183026/1716",
+    "date_limite": "15/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1180116": {
+    "id": "1180116",
+    "intitule": "Travaux de menues réparations et d'entretien courant",
+    "url": "/appel-offre/auvergne-rhone-alpes/allier/vichy/1180116/29185",
+    "date_limite": "21/09/2026 à 17h00",
+    "rectificatif": false,
+    "grises": 0
+   },
+   "1182715": {
+    "id": "1182715",
+    "intitule": "Cap metropole spl : travaux de rehabilitation de 2 immeubles situes 3 et 4 place de la liberte a saint-chamond",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/1182715/1716",
+    "date_limite": "12/10/2026 à 11h30",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1181798": {
+    "id": "1181798",
+    "intitule": "Travaux de construction du centre d'incendie et de secours de talloires rive plein soleil",
+    "url": "/appel-offre/auvergne-rhone-alpes/haute-savoie/meythet/1181798/804",
+    "date_limite": "12/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 1
+   },
+   "1182072": {
+    "id": "1182072",
+    "intitule": "Alpes isere habitat : beaurepaire - les violettes - travaux de rehabilitation de 13 logements",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/1182072/1716",
+    "date_limite": "09/10/2026 à 20h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1181891": {
+    "id": "1181891",
+    "intitule": "Réhabilitation de l'ancien bâtiment des bains de l'espace de la charité en maison de santé pluridisciplinaire",
+    "url": "/appel-offre/auvergne-rhone-alpes/allier/allier/1181891/10548",
+    "date_limite": "02/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1181849": {
+    "id": "1181849",
+    "intitule": "Construction de 4 logements collectifs et d'1 commerce grande rue à chazey-sur-ain (01150).",
+    "url": "/appel-offre/auvergne-rhone-alpes/ain/peronnas/1181849/3889",
+    "date_limite": "05/10/2026 à 19h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1181853": {
+    "id": "1181853",
+    "intitule": "Construction de 14 pavillons groupés le bourg à malafretaz (01340)",
+    "url": "/appel-offre/auvergne-rhone-alpes/ain/peronnas/1181853/3889",
+    "date_limite": "05/10/2026 à 19h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1181652": {
+    "id": "1181652",
+    "intitule": "Restructuration et extension de l'ehpad \"le grand megnaud\" la tour d'auvergne",
+    "url": "/appel-offre/auvergne-rhone-alpes/puy-de-dome/puy-de-dome/1181652/10548",
+    "date_limite": "09/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1182073": {
+    "id": "1182073",
+    "intitule": "Alpes isere habitat : feyzin residence les maures rehabilitation de 80 logements travaux en site occupe",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/1182073/1716",
+    "date_limite": "09/10/2026 à 20h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1181354": {
+    "id": "1181354",
+    "intitule": "Mairie de chalmazel-jeansagniere : travaux de rehabilitation d'un batiment en commerce et logement",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/1181354/1716",
+    "date_limite": "05/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1181360": {
+    "id": "1181360",
+    "intitule": "Habitat et metropole : rehabilitation d'immeubles de logements rue pare et rue masaryk a saint etienne - reconsultation des lots 9-10-13-18",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/1181360/1716",
+    "date_limite": "01/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1180849": {
+    "id": "1180849",
+    "intitule": "Rehabilitation salle polyvalente",
+    "url": "/appel-offre/auvergne-rhone-alpes/allier/allier/1180849/10548",
+    "date_limite": "22/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1180685": {
+    "id": "1180685",
+    "intitule": "Rénovation d'une maison d'habitation sur la commune de verneix (8 lots)",
+    "url": "/appel-offre/auvergne-rhone-alpes/allier/allier/1180685/10548",
+    "date_limite": "23/09/2026 à 18h18",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1180086": {
+    "id": "1180086",
+    "intitule": "Reamenagement partiel et extension de la marpa de marcillat en combraille",
+    "url": "/appel-offre/auvergne-rhone-alpes/allier/allier/1180086/10548",
+    "date_limite": "24/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1179778": {
+    "id": "1179778",
+    "intitule": "Travaux d'acquisition-amélioration d'un ancien ephad en 25 logements (13 lodges et 12 logements) répartis sur deux bâtiments - rue du moulin à enn",
+    "url": "/appel-offre/auvergne-rhone-alpes/puy-de-dome/puy-de-dome/1179778/10548",
+    "date_limite": "23/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1180623": {
+    "id": "1180623",
+    "intitule": "Actis : construction neuve d'un immeuble collectif 16 logements et 2 locaux d'activite - quartier abbaye",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/1180623/1716",
+    "date_limite": "01/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1179119": {
+    "id": "1179119",
+    "intitule": "Opac savoie : st michel de maurienne st julien montdenis résidence de la tour, rue rené cassin, le grand perron - réhabilitation de 54 logements locatifs",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/1179119/1716",
+    "date_limite": "02/10/2026 à 16h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1179120": {
+    "id": "1179120",
+    "intitule": "Opac savoie : courchevel 1650 (st bon tarentaise) la grande brouve - réhabilitation de 50 logements locatifs - marchés de travaux",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/1179120/1716",
+    "date_limite": "05/10/2026 à 16h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1177261": {
+    "id": "1177261",
+    "intitule": "Aménagement de logements dans bâtiment existant - ancienne pharmacie de la mine",
+    "url": "/appel-offre/auvergne-rhone-alpes/cantal/cantal/1177261/10548",
+    "date_limite": "21/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1178351": {
+    "id": "1178351",
+    "intitule": "Lyon metropole habitat : lyon (69003) - residence villette d'or - 34 avenue georges pompidou - restructuration d'un ehpad en residence senior de 38 logements avec creation de 2 locaux d'activites",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/1178351/1716",
+    "date_limite": "21/09/2026 à 17h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1177018": {
+    "id": "1177018",
+    "intitule": "Rénovation thermique du relais nordique",
+    "url": "/appel-offre/auvergne-rhone-alpes/ain/giron/1177018/3863",
+    "date_limite": "18/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1177350": {
+    "id": "1177350",
+    "intitule": "Departement de la loire : construction d'un nouveau centre departemental d'entretien et d'exploitation (cd2e) a pelussin.",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/1177350/1716",
+    "date_limite": "24/09/2026 à 16h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1177356": {
+    "id": "1177356",
+    "intitule": "Societe dauphinoise pour l'habitat : tignieu jamezieu-oap sud sud-construction de 38 logements locatifs",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/1177356/1716",
+    "date_limite": "21/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1176276": {
+    "id": "1176276",
+    "intitule": "Societe dauphinoise pour l'habitat : rehabilitation de 212 logements et d&#8217;un lcr – avenue du vercors – allee du bret - « les buclos » - meylan",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/1176276/1716",
+    "date_limite": "25/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1176271": {
+    "id": "1176271",
+    "intitule": "Mairie de violay : construction d'une micro-creche a violay",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/1176271/1716",
+    "date_limite": "30/09/2026 à 18h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-89910": {
+    "id": "26-89910",
+    "intitule": "Travaux de restructuration du collège de bissy à chambéry (73) - lot 17 chapes - carrelage - faïence",
+    "url": "/appel-offre/auvergne-rhone-alpes/savoie/savoie/26-89910",
+    "date_limite": "15/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-86882": {
+    "id": "26-86882",
+    "intitule": "Travaux de reprise de malfacons et de reserves non levees du lot carrelage du chambery savoie stadium",
+    "url": "/appel-offre/auvergne-rhone-alpes/savoie/savoie/26-86882",
+    "date_limite": "29/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-48166": {
+    "id": "26-48166",
+    "intitule": "Travaux - agrandissement de la dechetterie de riom et transformation en pole de valorisation, recyclerie et espace economie circulairelot 12a chape - lot 12b carrelage - lot",
+    "url": "/appel-offre/auvergne-rhone-alpes/puy-de-dome/puy-de-dome/26-48166",
+    "date_limite": "16/06/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-89516": {
+    "id": "26-89516",
+    "intitule": "Réalisation d'un ensemble immobilier de 64 logements répartis en 5 bâtiments et stationnements",
+    "url": "/appel-offre/auvergne-rhone-alpes/isere/isere/26-89516",
+    "date_limite": "19/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-89051": {
+    "id": "26-89051",
+    "intitule": "Réhabilitation de l’espace des 4 vents à champagnier",
+    "url": "/appel-offre/auvergne-rhone-alpes/isere/isere/26-89051",
+    "date_limite": "14/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-88720": {
+    "id": "26-88720",
+    "intitule": "Travaux de construction du centre d'incendie et de secours de talloires rive plein soleil",
+    "url": "/appel-offre/auvergne-rhone-alpes/haute-savoie/haute-savoie/26-88720",
+    "date_limite": "12/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-88231": {
+    "id": "26-88231",
+    "intitule": "Restructuration de la laverie vaisselle et de la distribution",
+    "url": "/appel-offre/auvergne-rhone-alpes/cantal/cantal/26-88231",
+    "date_limite": "05/10/2026 à 23h59",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-86761": {
+    "id": "26-86761",
+    "intitule": "Restructuration et extension de l'ehpad \"le grand megnaud\" la tour d'auvergnereconsultation des lots :lot n°8 - cloisons/doublage-faux/plafonds/peinture,lot n°10",
+    "url": "/appel-offre/auvergne-rhone-alpes/puy-de-dome/puy-de-dome/26-86761",
+    "date_limite": "09/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-86486": {
+    "id": "26-86486",
+    "intitule": "Travaux d'aménagement du bâtiment principal lyon faubourg en salle de réunion pour séminaire au rdc (erp) et chambres à l'étage (gîte)",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/rhone/26-86486",
+    "date_limite": "30/09/2026 à 16h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-86130": {
+    "id": "26-86130",
+    "intitule": "Travaux de réaménagement des sanitaires de l’entresol et du 1er étage de la préfecture de l’isère 12 place de verdun 38000 grenoble",
+    "url": "/appel-offre/auvergne-rhone-alpes/isere/isere/26-86130",
+    "date_limite": "25/09/2026 à 18h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-85327": {
+    "id": "26-85327",
+    "intitule": "Travaux de rénovation énergétique, de réaménagement et de sécurisation du centre des permis de conduire de st priest (cepc) situé à saint-priest dans le rhône.",
+    "url": "/appel-offre/auvergne-rhone-alpes/ain/ain/26-85327",
+    "date_limite": "30/09/2026 à 16h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-85430": {
+    "id": "26-85430",
+    "intitule": "Sécurisation périmétrique et accessibilité de l'entrée du site de l'erea pellet de villeurbanne (69)",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/rhone/26-85430",
+    "date_limite": "28/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-84368": {
+    "id": "26-84368",
+    "intitule": "Restructuration du bâtiment f1-f2 pour accueillir l'unité d'hébergement \"sas\" à l'idef (institut départemental de l'enfance et de la famille) - 12 lots",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/rhone/26-84368",
+    "date_limite": "05/10/2026 à 17h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-82793": {
+    "id": "26-82793",
+    "intitule": "Construction d'une caserne de gendarmerie et de 14 logements en collectif à romagnat",
+    "url": "/appel-offre/auvergne-rhone-alpes/puy-de-dome/puy-de-dome/26-82793",
+    "date_limite": "25/09/2026 à 16h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-82377": {
+    "id": "26-82377",
+    "intitule": "Travaux de restructuration du gymnase du lycée monge (73-chambéry)",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/rhone/26-82377",
+    "date_limite": "28/09/2026 à 18h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-81943": {
+    "id": "26-81943",
+    "intitule": "Réhabilitation d'un local commercial en dojo",
+    "url": "/appel-offre/auvergne-rhone-alpes/isere/isere/26-81943",
+    "date_limite": "21/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-81144": {
+    "id": "26-81144",
+    "intitule": "750 - seve : construction d'un ensemble immobilier de 190 logements répartis dans 4bâtiments et de 54 stationnements en sous-sol.",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/rhone/26-81144",
+    "date_limite": "18/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-81379": {
+    "id": "26-81379",
+    "intitule": "Travaux de réfection des cellules et création d’un espace sanitaire avec installation de douches à la maison d’arrêt d’ajaccio (en 8 lots)",
+    "url": "/appel-offre/corse/corse-du-sud/corse-du-sud/26-81379",
+    "date_limite": "09/10/2026 à 13h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-79196": {
+    "id": "26-79196",
+    "intitule": "Accord-cadre de travaux tous corps d'état (tce)",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/rhone/26-79196",
+    "date_limite": "25/09/2026 à 14h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-78249": {
+    "id": "26-78249",
+    "intitule": "Construction d'un nouveau centre départemental d'entretien et d'exploitation (cd2e) à pelussin",
+    "url": "/appel-offre/auvergne-rhone-alpes/loire/loire/26-78249",
+    "date_limite": "24/09/2026 à 16h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-76095": {
+    "id": "26-76095",
+    "intitule": "Istres (13) - base aérienne 125 - travaux d'adaptation capacitaire de l'escale aérienne",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/rhone/26-76095",
+    "date_limite": "21/09/2026 à 16h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-76010": {
+    "id": "26-76010",
+    "intitule": "Travaux sur le parc immobilier de la ville de chambery et son ccas",
+    "url": "/appel-offre/auvergne-rhone-alpes/savoie/savoie/26-76010",
+    "date_limite": "21/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-75733": {
+    "id": "26-75733",
+    "intitule": "Travaux de réhabilitation du bâtiment v120 de l'hôpital de villeneuve de berg",
+    "url": "/appel-offre/auvergne-rhone-alpes/drome/drome/26-75733",
+    "date_limite": "05/10/2026 à 16h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-75934": {
+    "id": "26-75934",
+    "intitule": "Construction de la salle des fêtes",
+    "url": "/appel-offre/auvergne-rhone-alpes/puy-de-dome/puy-de-dome/26-75934",
+    "date_limite": "21/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-74656": {
+    "id": "26-74656",
+    "intitule": "Requalification des squashs du centre nautique intercommunal de crolles en bureaux",
+    "url": "/appel-offre/auvergne-rhone-alpes/isere/isere/26-74656",
+    "date_limite": "28/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-73765": {
+    "id": "26-73765",
+    "intitule": "Travaux de reamenagement des ateliers pour le transfert de l’activite chaussee et rheologie du site du cerema de toulouse",
+    "url": "/appel-offre/occitanie/haute-garonne/haute-garonne/26-73765",
+    "date_limite": "31/12/2026 à 00h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-73660": {
+    "id": "26-73660",
+    "intitule": "Restructuration et extension du club d'aviron d'aix-les-bains.",
+    "url": "/appel-offre/auvergne-rhone-alpes/savoie/savoie/26-73660",
+    "date_limite": "21/09/2026 à 16h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-73345": {
+    "id": "26-73345",
+    "intitule": "Construction d'un restaurant multi services",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/rhone/26-73345",
+    "date_limite": "30/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-61401": {
+    "id": "26-61401",
+    "intitule": "Travaux d'entretien des sites inserm délégation régionale auvergne rhône-alpes",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/rhone/26-61401",
+    "date_limite": "10/07/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-55408": {
+    "id": "26-55408",
+    "intitule": "Requalification de l'ecole primaire chavanne a saint chamond - lots 2 à 17",
+    "url": "/appel-offre/auvergne-rhone-alpes/loire/loire/26-55408",
+    "date_limite": "03/07/2026 à 16h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-49356": {
+    "id": "26-49356",
+    "intitule": "Rénovation des sanitaires du lac chambon à murol",
+    "url": "/appel-offre/auvergne-rhone-alpes/puy-de-dome/puy-de-dome/26-49356",
+    "date_limite": "15/06/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-49118": {
+    "id": "26-49118",
+    "intitule": "Aménagement d'un relais petite enfance",
+    "url": "/appel-offre/auvergne-rhone-alpes/haute-savoie/haute-savoie/26-49118",
+    "date_limite": "12/06/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-47964": {
+    "id": "26-47964",
+    "intitule": "Réhabilitation d'un bâtiment communal et aménagement des extérieurs - 42190 saint-pierre-la-noailleclassification cpv : 45454100-5 : travaux de restauration (ou de réhabilita",
+    "url": "/appel-offre/auvergne-rhone-alpes/loire/loire/26-47964",
+    "date_limite": "15/06/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-44893": {
+    "id": "26-44893",
+    "intitule": "Réhabilitation de l'établissement bar restaurant chez jeannot",
+    "url": "/appel-offre/auvergne-rhone-alpes/haute-savoie/haute-savoie/26-44893",
+    "date_limite": "17/06/2026 à 17h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-31642": {
+    "id": "26-31642",
+    "intitule": "Rénovation, restructuration et extension du groupe scolaire de saint-paul-en-chablais",
+    "url": "/appel-offre/auvergne-rhone-alpes/haute-savoie/haute-savoie/26-31642",
+    "date_limite": "27/04/2026 à 17h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-28080": {
+    "id": "26-28080",
+    "intitule": "Requalification thermique et architecturale du collège la ponétie",
+    "url": "/appel-offre/auvergne-rhone-alpes/cantal/cantal/26-28080",
+    "date_limite": "22/04/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-24479": {
+    "id": "26-24479",
+    "intitule": "Travaux de réhabilitation de l'ehpad les cèdres 07110 rocher",
+    "url": "/appel-offre/auvergne-rhone-alpes/drome/drome/26-24479",
+    "date_limite": "13/04/2026 à 16h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-21221": {
+    "id": "26-21221",
+    "intitule": "Travaux de construction du centre routier departemental (crd) de voglans (73)",
+    "url": "/appel-offre/auvergne-rhone-alpes/savoie/savoie/26-21221",
+    "date_limite": "09/04/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-18103": {
+    "id": "26-18103",
+    "intitule": "Création d'une unité pédopsychiatrique à dieulefit pour le centre hospitalier drôme vivarais",
+    "url": "/appel-offre/auvergne-rhone-alpes/drome/drome/26-18103",
+    "date_limite": "24/03/2026 à 16h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-16636": {
+    "id": "26-16636",
+    "intitule": "Eaje weill - extension et restructuration",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/rhone/26-16636",
+    "date_limite": "12/03/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-15518": {
+    "id": "26-15518",
+    "intitule": "Vr-dccp-253090 : accord cadre a bons de commande multi-attributaires travaux tous corps d'etat pour les batiments de la vlle de romans-sur-isere",
+    "url": "/appel-offre/auvergne-rhone-alpes/drome/drome/26-15518",
+    "date_limite": "17/03/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-13949": {
+    "id": "26-13949",
+    "intitule": "Groupe scolaire jean de la fontaine - réhabilitation",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/rhone/26-13949",
+    "date_limite": "16/03/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-6319": {
+    "id": "26-6319",
+    "intitule": "Mediatheque marceline desbordes valmore - réaménagement intérieur",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/rhone/26-6319",
+    "date_limite": "25/02/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-6297": {
+    "id": "26-6297",
+    "intitule": "Relocalisation du foyer de l'enfance le passadou à vals pres le puy - lots 1 à 13",
+    "url": "/appel-offre/auvergne-rhone-alpes/haute-loire/haute-loire/26-6297",
+    "date_limite": "27/02/2026 à 16h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "25-142722": {
+    "id": "25-142722",
+    "intitule": "Construction d'un pôle sportif de pleine nature à lavoine montoncel - phases 2 et 3 : hébergements",
+    "url": "/appel-offre/auvergne-rhone-alpes/allier/allier/25-142722",
+    "date_limite": "26/01/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "25-139556": {
+    "id": "25-139556",
+    "intitule": "Travaux de création d'une nouvelle déchetterie et d'un quai de transfert",
+    "url": "/appel-offre/auvergne-rhone-alpes/savoie/savoie/25-139556",
+    "date_limite": "23/02/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "25-32559": {
+    "id": "25-32559",
+    "intitule": "Restructuration et rénovation des locaux de l'École supérieure d'art d'annecy alpes (esaaa) (lots 3, 4, 6, 7, 8, 9, 10, 11, 12, 13)",
+    "url": "/appel-offre/auvergne-rhone-alpes/haute-savoie/haute-savoie/25-32559",
+    "date_limite": "12/05/2025 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-86076": {
+    "id": "26-86076",
+    "intitule": "Travaux de construction du centre national de pétanque et de jeu provençal « michel desbois » à chomérac. relance des lots n° 01,02,05,07,11,14, 15 et 16 (déclarés sans suite : offres supérieures a...",
+    "url": "/appel-offre/auvergne-rhone-alpes/ardeche/ardeche/26-86076",
+    "date_limite": "09/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "00554744-2026": {
+    "id": "00554744-2026",
+    "intitule": "Lyon (69003) - résidence villette d'or - 34 avenue georges pompidou - restructuration d'un ehpad en résidence senior de 38 logements avec création de 2 locaux d'activités",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/00554744-2026",
+    "date_limite": "21/09/2026 à 17h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "00534228-2026": {
+    "id": "00534228-2026",
+    "intitule": "Marché de travaux dans les parties communes et privatives du patrimoine ira 2027-2030",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/00534228-2026",
+    "date_limite": "23/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "00510817-2026": {
+    "id": "00510817-2026",
+    "intitule": "26067ah20-0682 - issoire_chemin de rocpierre_travaux de construction de 72 logements",
+    "url": "/appel-offre/auvergne-rhone-alpes/puy-de-dome/clermont-ferrand/00510817-2026",
+    "date_limite": "18/09/2026 à 14h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "00616077-2026": {
+    "id": "00616077-2026",
+    "intitule": "Travaux de construction du centre national de pétanque et de jeu provençal « michel desbois » à chomérac. relance des lots n° 01,02,05,07,11,14, 15 et 16 (déclarés sans suite : offres supérieures au budget alloué).",
+    "url": "/appel-offre/provence-alpes-cote-d-azur/bouches-du-rhone/marseille/00616077-2026",
+    "date_limite": "09/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   }
+  }
+ },
+ "faience": {
+  "nbResult": 72,
+  "ids": [
+   "1181317",
+   "1180690",
+   "1180176",
+   "1183026",
+   "1180116",
+   "1182715",
+   "1181798",
+   "1181891",
+   "1181849",
+   "1181853",
+   "1181652",
+   "1182073",
+   "1181354",
+   "1181360",
+   "1180849",
+   "1180685",
+   "1180082",
+   "1180086",
+   "1179778",
+   "1180623",
+   "1179119",
+   "1179120",
+   "1177864",
+   "1177261",
+   "1178351",
+   "1177018",
+   "1177350",
+   "26-89910",
+   "26-89516",
+   "26-89051",
+   "26-88827",
+   "26-88720",
+   "26-86761",
+   "26-86486",
+   "26-86076",
+   "26-86130",
+   "26-85327",
+   "26-85430",
+   "26-84368",
+   "26-82793",
+   "26-81943",
+   "26-81144",
+   "26-78249",
+   "26-75733",
+   "26-75934",
+   "26-74656",
+   "26-73751",
+   "26-73660",
+   "26-73345",
+   "26-71757",
+   "26-61401",
+   "26-55408",
+   "26-49356",
+   "26-49118",
+   "26-47964",
+   "26-44893",
+   "26-31642",
+   "26-28080",
+   "26-21221",
+   "26-18103",
+   "26-16636",
+   "26-15518",
+   "26-13949",
+   "25-142722",
+   "25-139406",
+   "25-139556",
+   "25-32559",
+   "00616077-2026",
+   "00554744-2026",
+   "00534228-2026",
+   "00510817-2026",
+   "26-52091"
+  ],
+  "cartes": {
+   "1181317": {
+    "id": "1181317",
+    "intitule": "Travaux de rehabilitation 0682 – « résidence logitop grand angle » - 118 logements travaux axés sur les économies d'énergies 74160 archamps travaux en site occupé",
+    "url": "/appel-offre/auvergne-rhone-alpes/haute-savoie/annecy/1181317/8570",
+    "date_limite": "30/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 0
+   },
+   "1180690": {
+    "id": "1180690",
+    "intitule": "Tp 2026- multi-lots -- multi-sites -- travaux en sites occupes - consultation entreprises",
+    "url": "/appel-offre/auvergne-rhone-alpes/haute-savoie/annecy/1180690/8570",
+    "date_limite": "25/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 0
+   },
+   "1180176": {
+    "id": "1180176",
+    "intitule": "Consultation dans le cadre de la construction d'un bâtiment collectif de 16 logements sur la commune de scionzier - rue du crêtet (74950)",
+    "url": "/appel-offre/auvergne-rhone-alpes/haute-savoie/annecy/1180176/8570",
+    "date_limite": "28/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 0
+   },
+   "1183026": {
+    "id": "1183026",
+    "intitule": "Departement de la savoie : travaux de restructuration du college de bissy a chambery (73) - lot 17 chapes - carrelage - faïence",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/1183026/1716",
+    "date_limite": "15/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1180116": {
+    "id": "1180116",
+    "intitule": "Travaux de menues réparations et d'entretien courant",
+    "url": "/appel-offre/auvergne-rhone-alpes/allier/vichy/1180116/29185",
+    "date_limite": "21/09/2026 à 17h00",
+    "rectificatif": false,
+    "grises": 0
+   },
+   "1182715": {
+    "id": "1182715",
+    "intitule": "Cap metropole spl : travaux de rehabilitation de 2 immeubles situes 3 et 4 place de la liberte a saint-chamond",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/1182715/1716",
+    "date_limite": "12/10/2026 à 11h30",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1181798": {
+    "id": "1181798",
+    "intitule": "Travaux de construction du centre d'incendie et de secours de talloires rive plein soleil",
+    "url": "/appel-offre/auvergne-rhone-alpes/haute-savoie/meythet/1181798/804",
+    "date_limite": "12/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 1
+   },
+   "1181891": {
+    "id": "1181891",
+    "intitule": "Réhabilitation de l'ancien bâtiment des bains de l'espace de la charité en maison de santé pluridisciplinaire",
+    "url": "/appel-offre/auvergne-rhone-alpes/allier/allier/1181891/10548",
+    "date_limite": "02/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1181849": {
+    "id": "1181849",
+    "intitule": "Construction de 4 logements collectifs et d'1 commerce grande rue à chazey-sur-ain (01150).",
+    "url": "/appel-offre/auvergne-rhone-alpes/ain/peronnas/1181849/3889",
+    "date_limite": "05/10/2026 à 19h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1181853": {
+    "id": "1181853",
+    "intitule": "Construction de 14 pavillons groupés le bourg à malafretaz (01340)",
+    "url": "/appel-offre/auvergne-rhone-alpes/ain/peronnas/1181853/3889",
+    "date_limite": "05/10/2026 à 19h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1181652": {
+    "id": "1181652",
+    "intitule": "Restructuration et extension de l'ehpad \"le grand megnaud\" la tour d'auvergne",
+    "url": "/appel-offre/auvergne-rhone-alpes/puy-de-dome/puy-de-dome/1181652/10548",
+    "date_limite": "09/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1182073": {
+    "id": "1182073",
+    "intitule": "Alpes isere habitat : feyzin residence les maures rehabilitation de 80 logements travaux en site occupe",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/1182073/1716",
+    "date_limite": "09/10/2026 à 20h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1181354": {
+    "id": "1181354",
+    "intitule": "Mairie de chalmazel-jeansagniere : travaux de rehabilitation d'un batiment en commerce et logement",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/1181354/1716",
+    "date_limite": "05/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1181360": {
+    "id": "1181360",
+    "intitule": "Habitat et metropole : rehabilitation d'immeubles de logements rue pare et rue masaryk a saint etienne - reconsultation des lots 9-10-13-18",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/1181360/1716",
+    "date_limite": "01/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1180849": {
+    "id": "1180849",
+    "intitule": "Rehabilitation salle polyvalente",
+    "url": "/appel-offre/auvergne-rhone-alpes/allier/allier/1180849/10548",
+    "date_limite": "22/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1180685": {
+    "id": "1180685",
+    "intitule": "Rénovation d'une maison d'habitation sur la commune de verneix (8 lots)",
+    "url": "/appel-offre/auvergne-rhone-alpes/allier/allier/1180685/10548",
+    "date_limite": "23/09/2026 à 18h18",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1180082": {
+    "id": "1180082",
+    "intitule": "Travaux pour l'acquisition-amélioration de 06 logements au 5 rue paul lapie et 11 boulevard gergovia à clermont-ferrand (63000)",
+    "url": "/appel-offre/auvergne-rhone-alpes/puy-de-dome/puy-de-dome/1180082/10548",
+    "date_limite": "30/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1180086": {
+    "id": "1180086",
+    "intitule": "Reamenagement partiel et extension de la marpa de marcillat en combraille",
+    "url": "/appel-offre/auvergne-rhone-alpes/allier/allier/1180086/10548",
+    "date_limite": "24/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1179778": {
+    "id": "1179778",
+    "intitule": "Travaux d'acquisition-amélioration d'un ancien ephad en 25 logements (13 lodges et 12 logements) répartis sur deux bâtiments - rue du moulin à enn",
+    "url": "/appel-offre/auvergne-rhone-alpes/puy-de-dome/puy-de-dome/1179778/10548",
+    "date_limite": "23/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1180623": {
+    "id": "1180623",
+    "intitule": "Actis : construction neuve d'un immeuble collectif 16 logements et 2 locaux d'activite - quartier abbaye",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/1180623/1716",
+    "date_limite": "01/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1179119": {
+    "id": "1179119",
+    "intitule": "Opac savoie : st michel de maurienne st julien montdenis résidence de la tour, rue rené cassin, le grand perron - réhabilitation de 54 logements locatifs",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/1179119/1716",
+    "date_limite": "02/10/2026 à 16h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1179120": {
+    "id": "1179120",
+    "intitule": "Opac savoie : courchevel 1650 (st bon tarentaise) la grande brouve - réhabilitation de 50 logements locatifs - marchés de travaux",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/1179120/1716",
+    "date_limite": "05/10/2026 à 16h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1177864": {
+    "id": "1177864",
+    "intitule": "Restructuration et rénovation énergétique du groupe scolaire de saint-etienne-sur-usson.",
+    "url": "/appel-offre/auvergne-rhone-alpes/puy-de-dome/saint-etienne-sur-usson/1177864/31651",
+    "date_limite": "18/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1177261": {
+    "id": "1177261",
+    "intitule": "Aménagement de logements dans bâtiment existant - ancienne pharmacie de la mine",
+    "url": "/appel-offre/auvergne-rhone-alpes/cantal/cantal/1177261/10548",
+    "date_limite": "21/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1178351": {
+    "id": "1178351",
+    "intitule": "Lyon metropole habitat : lyon (69003) - residence villette d'or - 34 avenue georges pompidou - restructuration d'un ehpad en residence senior de 38 logements avec creation de 2 locaux d'activites",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/1178351/1716",
+    "date_limite": "21/09/2026 à 17h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1177018": {
+    "id": "1177018",
+    "intitule": "Rénovation thermique du relais nordique",
+    "url": "/appel-offre/auvergne-rhone-alpes/ain/giron/1177018/3863",
+    "date_limite": "18/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1177350": {
+    "id": "1177350",
+    "intitule": "Departement de la loire : construction d'un nouveau centre departemental d'entretien et d'exploitation (cd2e) a pelussin.",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/1177350/1716",
+    "date_limite": "24/09/2026 à 16h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-89910": {
+    "id": "26-89910",
+    "intitule": "Travaux de restructuration du collège de bissy à chambéry (73) - lot 17 chapes - carrelage - faïence",
+    "url": "/appel-offre/auvergne-rhone-alpes/savoie/savoie/26-89910",
+    "date_limite": "15/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-89516": {
+    "id": "26-89516",
+    "intitule": "Réalisation d'un ensemble immobilier de 64 logements répartis en 5 bâtiments et stationnements",
+    "url": "/appel-offre/auvergne-rhone-alpes/isere/isere/26-89516",
+    "date_limite": "19/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-89051": {
+    "id": "26-89051",
+    "intitule": "Réhabilitation de l’espace des 4 vents à champagnier",
+    "url": "/appel-offre/auvergne-rhone-alpes/isere/isere/26-89051",
+    "date_limite": "14/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-88827": {
+    "id": "26-88827",
+    "intitule": "25t111 ch le vinatier chlv 111 pierres plantées aménagement d'une maison de santé pluridisciplinaire",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/rhone/26-88827",
+    "date_limite": "19/10/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-88720": {
+    "id": "26-88720",
+    "intitule": "Travaux de construction du centre d'incendie et de secours de talloires rive plein soleil",
+    "url": "/appel-offre/auvergne-rhone-alpes/haute-savoie/haute-savoie/26-88720",
+    "date_limite": "12/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-86761": {
+    "id": "26-86761",
+    "intitule": "Restructuration et extension de l'ehpad \"le grand megnaud\" la tour d'auvergnereconsultation des lots :lot n°8 - cloisons/doublage-faux/plafonds/peinture,lot n°10",
+    "url": "/appel-offre/auvergne-rhone-alpes/puy-de-dome/puy-de-dome/26-86761",
+    "date_limite": "09/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-86486": {
+    "id": "26-86486",
+    "intitule": "Travaux d'aménagement du bâtiment principal lyon faubourg en salle de réunion pour séminaire au rdc (erp) et chambres à l'étage (gîte)",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/rhone/26-86486",
+    "date_limite": "30/09/2026 à 16h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-86076": {
+    "id": "26-86076",
+    "intitule": "Travaux de construction du centre national de pétanque et de jeu provençal « michel desbois » à chomérac. relance des lots n° 01,02,05,07,11,14, 15 et 16 (déclarés sans suite : offres supérieures a...",
+    "url": "/appel-offre/auvergne-rhone-alpes/ardeche/ardeche/26-86076",
+    "date_limite": "09/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-86130": {
+    "id": "26-86130",
+    "intitule": "Travaux de réaménagement des sanitaires de l’entresol et du 1er étage de la préfecture de l’isère 12 place de verdun 38000 grenoble",
+    "url": "/appel-offre/auvergne-rhone-alpes/isere/isere/26-86130",
+    "date_limite": "25/09/2026 à 18h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-85327": {
+    "id": "26-85327",
+    "intitule": "Travaux de rénovation énergétique, de réaménagement et de sécurisation du centre des permis de conduire de st priest (cepc) situé à saint-priest dans le rhône.",
+    "url": "/appel-offre/auvergne-rhone-alpes/ain/ain/26-85327",
+    "date_limite": "30/09/2026 à 16h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-85430": {
+    "id": "26-85430",
+    "intitule": "Sécurisation périmétrique et accessibilité de l'entrée du site de l'erea pellet de villeurbanne (69)",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/rhone/26-85430",
+    "date_limite": "28/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-84368": {
+    "id": "26-84368",
+    "intitule": "Restructuration du bâtiment f1-f2 pour accueillir l'unité d'hébergement \"sas\" à l'idef (institut départemental de l'enfance et de la famille) - 12 lots",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/rhone/26-84368",
+    "date_limite": "05/10/2026 à 17h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-82793": {
+    "id": "26-82793",
+    "intitule": "Construction d'une caserne de gendarmerie et de 14 logements en collectif à romagnat",
+    "url": "/appel-offre/auvergne-rhone-alpes/puy-de-dome/puy-de-dome/26-82793",
+    "date_limite": "25/09/2026 à 16h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-81943": {
+    "id": "26-81943",
+    "intitule": "Réhabilitation d'un local commercial en dojo",
+    "url": "/appel-offre/auvergne-rhone-alpes/isere/isere/26-81943",
+    "date_limite": "21/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-81144": {
+    "id": "26-81144",
+    "intitule": "750 - seve : construction d'un ensemble immobilier de 190 logements répartis dans 4bâtiments et de 54 stationnements en sous-sol.",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/rhone/26-81144",
+    "date_limite": "18/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-78249": {
+    "id": "26-78249",
+    "intitule": "Construction d'un nouveau centre départemental d'entretien et d'exploitation (cd2e) à pelussin",
+    "url": "/appel-offre/auvergne-rhone-alpes/loire/loire/26-78249",
+    "date_limite": "24/09/2026 à 16h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-75733": {
+    "id": "26-75733",
+    "intitule": "Travaux de réhabilitation du bâtiment v120 de l'hôpital de villeneuve de berg",
+    "url": "/appel-offre/auvergne-rhone-alpes/drome/drome/26-75733",
+    "date_limite": "05/10/2026 à 16h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-75934": {
+    "id": "26-75934",
+    "intitule": "Construction de la salle des fêtes",
+    "url": "/appel-offre/auvergne-rhone-alpes/puy-de-dome/puy-de-dome/26-75934",
+    "date_limite": "21/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-74656": {
+    "id": "26-74656",
+    "intitule": "Requalification des squashs du centre nautique intercommunal de crolles en bureaux",
+    "url": "/appel-offre/auvergne-rhone-alpes/isere/isere/26-74656",
+    "date_limite": "28/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-73751": {
+    "id": "26-73751",
+    "intitule": "Aménagement de groupes de vie \"villa ariane\" sur le site du centre départemental de l'enfance et de la famille (cdef) de chamalieres",
+    "url": "/appel-offre/auvergne-rhone-alpes/puy-de-dome/puy-de-dome/26-73751",
+    "date_limite": "14/09/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-73660": {
+    "id": "26-73660",
+    "intitule": "Restructuration et extension du club d'aviron d'aix-les-bains.",
+    "url": "/appel-offre/auvergne-rhone-alpes/savoie/savoie/26-73660",
+    "date_limite": "21/09/2026 à 16h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-73345": {
+    "id": "26-73345",
+    "intitule": "Construction d'un restaurant multi services",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/rhone/26-73345",
+    "date_limite": "30/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-71757": {
+    "id": "26-71757",
+    "intitule": "Maison départementale de l'enfance à bourg les valence - restructuration de la cuisine",
+    "url": "/appel-offre/auvergne-rhone-alpes/drome/drome/26-71757",
+    "date_limite": "21/09/2026 à 11h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-61401": {
+    "id": "26-61401",
+    "intitule": "Travaux d'entretien des sites inserm délégation régionale auvergne rhône-alpes",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/rhone/26-61401",
+    "date_limite": "10/07/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-55408": {
+    "id": "26-55408",
+    "intitule": "Requalification de l'ecole primaire chavanne a saint chamond - lots 2 à 17",
+    "url": "/appel-offre/auvergne-rhone-alpes/loire/loire/26-55408",
+    "date_limite": "03/07/2026 à 16h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-49356": {
+    "id": "26-49356",
+    "intitule": "Rénovation des sanitaires du lac chambon à murol",
+    "url": "/appel-offre/auvergne-rhone-alpes/puy-de-dome/puy-de-dome/26-49356",
+    "date_limite": "15/06/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-49118": {
+    "id": "26-49118",
+    "intitule": "Aménagement d'un relais petite enfance",
+    "url": "/appel-offre/auvergne-rhone-alpes/haute-savoie/haute-savoie/26-49118",
+    "date_limite": "12/06/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-47964": {
+    "id": "26-47964",
+    "intitule": "Réhabilitation d'un bâtiment communal et aménagement des extérieurs - 42190 saint-pierre-la-noailleclassification cpv : 45454100-5 : travaux de restauration (ou de réhabilita",
+    "url": "/appel-offre/auvergne-rhone-alpes/loire/loire/26-47964",
+    "date_limite": "15/06/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-44893": {
+    "id": "26-44893",
+    "intitule": "Réhabilitation de l'établissement bar restaurant chez jeannot",
+    "url": "/appel-offre/auvergne-rhone-alpes/haute-savoie/haute-savoie/26-44893",
+    "date_limite": "17/06/2026 à 17h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-31642": {
+    "id": "26-31642",
+    "intitule": "Rénovation, restructuration et extension du groupe scolaire de saint-paul-en-chablais",
+    "url": "/appel-offre/auvergne-rhone-alpes/haute-savoie/haute-savoie/26-31642",
+    "date_limite": "27/04/2026 à 17h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-28080": {
+    "id": "26-28080",
+    "intitule": "Requalification thermique et architecturale du collège la ponétie",
+    "url": "/appel-offre/auvergne-rhone-alpes/cantal/cantal/26-28080",
+    "date_limite": "22/04/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-21221": {
+    "id": "26-21221",
+    "intitule": "Travaux de construction du centre routier departemental (crd) de voglans (73)",
+    "url": "/appel-offre/auvergne-rhone-alpes/savoie/savoie/26-21221",
+    "date_limite": "09/04/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-18103": {
+    "id": "26-18103",
+    "intitule": "Création d'une unité pédopsychiatrique à dieulefit pour le centre hospitalier drôme vivarais",
+    "url": "/appel-offre/auvergne-rhone-alpes/drome/drome/26-18103",
+    "date_limite": "24/03/2026 à 16h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-16636": {
+    "id": "26-16636",
+    "intitule": "Eaje weill - extension et restructuration",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/rhone/26-16636",
+    "date_limite": "12/03/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-15518": {
+    "id": "26-15518",
+    "intitule": "Vr-dccp-253090 : accord cadre a bons de commande multi-attributaires travaux tous corps d'etat pour les batiments de la vlle de romans-sur-isere",
+    "url": "/appel-offre/auvergne-rhone-alpes/drome/drome/26-15518",
+    "date_limite": "17/03/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-13949": {
+    "id": "26-13949",
+    "intitule": "Groupe scolaire jean de la fontaine - réhabilitation",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/rhone/26-13949",
+    "date_limite": "16/03/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "25-142722": {
+    "id": "25-142722",
+    "intitule": "Construction d'un pôle sportif de pleine nature à lavoine montoncel - phases 2 et 3 : hébergements",
+    "url": "/appel-offre/auvergne-rhone-alpes/allier/allier/25-142722",
+    "date_limite": "26/01/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "25-139406": {
+    "id": "25-139406",
+    "intitule": "Restructuration du groupe scolaire henri barbusse - tranche optionnelle b - ecole maternelle",
+    "url": "/appel-offre/auvergne-rhone-alpes/puy-de-dome/puy-de-dome/25-139406",
+    "date_limite": "23/01/2026 à 17h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "25-139556": {
+    "id": "25-139556",
+    "intitule": "Travaux de création d'une nouvelle déchetterie et d'un quai de transfert",
+    "url": "/appel-offre/auvergne-rhone-alpes/savoie/savoie/25-139556",
+    "date_limite": "23/02/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "25-32559": {
+    "id": "25-32559",
+    "intitule": "Restructuration et rénovation des locaux de l'École supérieure d'art d'annecy alpes (esaaa) (lots 3, 4, 6, 7, 8, 9, 10, 11, 12, 13)",
+    "url": "/appel-offre/auvergne-rhone-alpes/haute-savoie/haute-savoie/25-32559",
+    "date_limite": "12/05/2025 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "00616077-2026": {
+    "id": "00616077-2026",
+    "intitule": "Travaux de construction du centre national de pétanque et de jeu provençal « michel desbois » à chomérac. relance des lots n° 01,02,05,07,11,14, 15 et 16 (déclarés sans suite : offres supérieures au budget alloué).",
+    "url": "/appel-offre/provence-alpes-cote-d-azur/bouches-du-rhone/marseille/00616077-2026",
+    "date_limite": "09/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "00554744-2026": {
+    "id": "00554744-2026",
+    "intitule": "Lyon (69003) - résidence villette d'or - 34 avenue georges pompidou - restructuration d'un ehpad en résidence senior de 38 logements avec création de 2 locaux d'activités",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/00554744-2026",
+    "date_limite": "21/09/2026 à 17h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "00534228-2026": {
+    "id": "00534228-2026",
+    "intitule": "Marché de travaux dans les parties communes et privatives du patrimoine ira 2027-2030",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/00534228-2026",
+    "date_limite": "23/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "00510817-2026": {
+    "id": "00510817-2026",
+    "intitule": "26067ah20-0682 - issoire_chemin de rocpierre_travaux de construction de 72 logements",
+    "url": "/appel-offre/auvergne-rhone-alpes/puy-de-dome/clermont-ferrand/00510817-2026",
+    "date_limite": "18/09/2026 à 14h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-52091": {
+    "id": "26-52091",
+    "intitule": "Restructuration du collège gustave monod à montélimar",
+    "url": "/appel-offre/auvergne-rhone-alpes/drome/drome/26-52091",
+    "date_limite": "29/06/2026 à 11h00",
+    "rectificatif": true,
+    "grises": 4
+   }
+  }
+ },
+ "chape": {
+  "nbResult": 17,
+  "ids": [
+   "1181798",
+   "1181354",
+   "1180849",
+   "1177261",
+   "1178351",
+   "26-89910",
+   "26-48166",
+   "26-89516",
+   "26-88720",
+   "26-86076",
+   "26-84368",
+   "26-82004",
+   "26-81144",
+   "26-79196",
+   "25-142722",
+   "00616077-2026",
+   "00554744-2026"
+  ],
+  "cartes": {
+   "1181798": {
+    "id": "1181798",
+    "intitule": "Travaux de construction du centre d'incendie et de secours de talloires rive plein soleil",
+    "url": "/appel-offre/auvergne-rhone-alpes/haute-savoie/meythet/1181798/804",
+    "date_limite": "12/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 1
+   },
+   "1181354": {
+    "id": "1181354",
+    "intitule": "Mairie de chalmazel-jeansagniere : travaux de rehabilitation d'un batiment en commerce et logement",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/1181354/1716",
+    "date_limite": "05/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1180849": {
+    "id": "1180849",
+    "intitule": "Rehabilitation salle polyvalente",
+    "url": "/appel-offre/auvergne-rhone-alpes/allier/allier/1180849/10548",
+    "date_limite": "22/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1177261": {
+    "id": "1177261",
+    "intitule": "Aménagement de logements dans bâtiment existant - ancienne pharmacie de la mine",
+    "url": "/appel-offre/auvergne-rhone-alpes/cantal/cantal/1177261/10548",
+    "date_limite": "21/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1178351": {
+    "id": "1178351",
+    "intitule": "Lyon metropole habitat : lyon (69003) - residence villette d'or - 34 avenue georges pompidou - restructuration d'un ehpad en residence senior de 38 logements avec creation de 2 locaux d'activites",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/1178351/1716",
+    "date_limite": "21/09/2026 à 17h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-89910": {
+    "id": "26-89910",
+    "intitule": "Travaux de restructuration du collège de bissy à chambéry (73) - lot 17 chapes - carrelage - faïence",
+    "url": "/appel-offre/auvergne-rhone-alpes/savoie/savoie/26-89910",
+    "date_limite": "15/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-48166": {
+    "id": "26-48166",
+    "intitule": "Travaux - agrandissement de la dechetterie de riom et transformation en pole de valorisation, recyclerie et espace economie circulairelot 12a chape - lot 12b carrelage - lot",
+    "url": "/appel-offre/auvergne-rhone-alpes/puy-de-dome/puy-de-dome/26-48166",
+    "date_limite": "16/06/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-89516": {
+    "id": "26-89516",
+    "intitule": "Réalisation d'un ensemble immobilier de 64 logements répartis en 5 bâtiments et stationnements",
+    "url": "/appel-offre/auvergne-rhone-alpes/isere/isere/26-89516",
+    "date_limite": "19/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-88720": {
+    "id": "26-88720",
+    "intitule": "Travaux de construction du centre d'incendie et de secours de talloires rive plein soleil",
+    "url": "/appel-offre/auvergne-rhone-alpes/haute-savoie/haute-savoie/26-88720",
+    "date_limite": "12/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-86076": {
+    "id": "26-86076",
+    "intitule": "Travaux de construction du centre national de pétanque et de jeu provençal « michel desbois » à chomérac. relance des lots n° 01,02,05,07,11,14, 15 et 16 (déclarés sans suite : offres supérieures a...",
+    "url": "/appel-offre/auvergne-rhone-alpes/ardeche/ardeche/26-86076",
+    "date_limite": "09/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-84368": {
+    "id": "26-84368",
+    "intitule": "Restructuration du bâtiment f1-f2 pour accueillir l'unité d'hébergement \"sas\" à l'idef (institut départemental de l'enfance et de la famille) - 12 lots",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/rhone/26-84368",
+    "date_limite": "05/10/2026 à 17h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-82004": {
+    "id": "26-82004",
+    "intitule": "Construction d’une salle de transit des urgences adultes - aménagement de bureaux médicaux et de locaux biotox",
+    "url": "/appel-offre/auvergne-rhone-alpes/loire/loire/26-82004",
+    "date_limite": "18/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-81144": {
+    "id": "26-81144",
+    "intitule": "750 - seve : construction d'un ensemble immobilier de 190 logements répartis dans 4bâtiments et de 54 stationnements en sous-sol.",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/rhone/26-81144",
+    "date_limite": "18/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-79196": {
+    "id": "26-79196",
+    "intitule": "Accord-cadre de travaux tous corps d'état (tce)",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/rhone/26-79196",
+    "date_limite": "25/09/2026 à 14h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "25-142722": {
+    "id": "25-142722",
+    "intitule": "Construction d'un pôle sportif de pleine nature à lavoine montoncel - phases 2 et 3 : hébergements",
+    "url": "/appel-offre/auvergne-rhone-alpes/allier/allier/25-142722",
+    "date_limite": "26/01/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "00616077-2026": {
+    "id": "00616077-2026",
+    "intitule": "Travaux de construction du centre national de pétanque et de jeu provençal « michel desbois » à chomérac. relance des lots n° 01,02,05,07,11,14, 15 et 16 (déclarés sans suite : offres supérieures au budget alloué).",
+    "url": "/appel-offre/provence-alpes-cote-d-azur/bouches-du-rhone/marseille/00616077-2026",
+    "date_limite": "09/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "00554744-2026": {
+    "id": "00554744-2026",
+    "intitule": "Lyon (69003) - résidence villette d'or - 34 avenue georges pompidou - restructuration d'un ehpad en résidence senior de 38 logements avec création de 2 locaux d'activités",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/00554744-2026",
+    "date_limite": "21/09/2026 à 17h00",
+    "rectificatif": false,
+    "grises": 4
+   }
+  }
+ },
+ "chapes": {
+  "nbResult": 14,
+  "ids": [
+   "1180176",
+   "1183026",
+   "1182715",
+   "1181360",
+   "1180623",
+   "1177356",
+   "1176271",
+   "26-89910",
+   "26-81943",
+   "26-81144",
+   "26-73660",
+   "26-55408",
+   "26-49118",
+   "26-7929"
+  ],
+  "cartes": {
+   "1180176": {
+    "id": "1180176",
+    "intitule": "Consultation dans le cadre de la construction d'un bâtiment collectif de 16 logements sur la commune de scionzier - rue du crêtet (74950)",
+    "url": "/appel-offre/auvergne-rhone-alpes/haute-savoie/annecy/1180176/8570",
+    "date_limite": "28/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 0
+   },
+   "1183026": {
+    "id": "1183026",
+    "intitule": "Departement de la savoie : travaux de restructuration du college de bissy a chambery (73) - lot 17 chapes - carrelage - faïence",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/1183026/1716",
+    "date_limite": "15/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1182715": {
+    "id": "1182715",
+    "intitule": "Cap metropole spl : travaux de rehabilitation de 2 immeubles situes 3 et 4 place de la liberte a saint-chamond",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/1182715/1716",
+    "date_limite": "12/10/2026 à 11h30",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1181360": {
+    "id": "1181360",
+    "intitule": "Habitat et metropole : rehabilitation d'immeubles de logements rue pare et rue masaryk a saint etienne - reconsultation des lots 9-10-13-18",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/1181360/1716",
+    "date_limite": "01/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1180623": {
+    "id": "1180623",
+    "intitule": "Actis : construction neuve d'un immeuble collectif 16 logements et 2 locaux d'activite - quartier abbaye",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/1180623/1716",
+    "date_limite": "01/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1177356": {
+    "id": "1177356",
+    "intitule": "Societe dauphinoise pour l'habitat : tignieu jamezieu-oap sud sud-construction de 38 logements locatifs",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/1177356/1716",
+    "date_limite": "21/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1176271": {
+    "id": "1176271",
+    "intitule": "Mairie de violay : construction d'une micro-creche a violay",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/1176271/1716",
+    "date_limite": "30/09/2026 à 18h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-89910": {
+    "id": "26-89910",
+    "intitule": "Travaux de restructuration du collège de bissy à chambéry (73) - lot 17 chapes - carrelage - faïence",
+    "url": "/appel-offre/auvergne-rhone-alpes/savoie/savoie/26-89910",
+    "date_limite": "15/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-81943": {
+    "id": "26-81943",
+    "intitule": "Réhabilitation d'un local commercial en dojo",
+    "url": "/appel-offre/auvergne-rhone-alpes/isere/isere/26-81943",
+    "date_limite": "21/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-81144": {
+    "id": "26-81144",
+    "intitule": "750 - seve : construction d'un ensemble immobilier de 190 logements répartis dans 4bâtiments et de 54 stationnements en sous-sol.",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/rhone/26-81144",
+    "date_limite": "18/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-73660": {
+    "id": "26-73660",
+    "intitule": "Restructuration et extension du club d'aviron d'aix-les-bains.",
+    "url": "/appel-offre/auvergne-rhone-alpes/savoie/savoie/26-73660",
+    "date_limite": "21/09/2026 à 16h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-55408": {
+    "id": "26-55408",
+    "intitule": "Requalification de l'ecole primaire chavanne a saint chamond - lots 2 à 17",
+    "url": "/appel-offre/auvergne-rhone-alpes/loire/loire/26-55408",
+    "date_limite": "03/07/2026 à 16h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-49118": {
+    "id": "26-49118",
+    "intitule": "Aménagement d'un relais petite enfance",
+    "url": "/appel-offre/auvergne-rhone-alpes/haute-savoie/haute-savoie/26-49118",
+    "date_limite": "12/06/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-7929": {
+    "id": "26-7929",
+    "intitule": "Rénovation de deux courts de tennis en moquette aiguilletée sablée",
+    "url": "/appel-offre/auvergne-rhone-alpes/haute-savoie/haute-savoie/26-7929",
+    "date_limite": "24/02/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   }
+  }
+ },
+ "sol": {
+  "nbResult": 34,
+  "ids": [
+   "1180176",
+   "1172656",
+   "1174977",
+   "1180116",
+   "1181891",
+   "1182069",
+   "1179119",
+   "1177864",
+   "1176276",
+   "26-81144",
+   "26-60015",
+   "26-48444",
+   "26-26457",
+   "26-89356",
+   "26-88827",
+   "26-87659",
+   "26-87804",
+   "26-87538",
+   "26-86486",
+   "26-84368",
+   "26-83481",
+   "26-82377",
+   "26-82479",
+   "26-79988",
+   "26-76010",
+   "26-65000",
+   "26-56782",
+   "26-49118",
+   "26-44893",
+   "26-39084",
+   "26-28080",
+   "26-24479",
+   "26-86480",
+   "26-73214"
+  ],
+  "cartes": {
+   "1180176": {
+    "id": "1180176",
+    "intitule": "Consultation dans le cadre de la construction d'un bâtiment collectif de 16 logements sur la commune de scionzier - rue du crêtet (74950)",
+    "url": "/appel-offre/auvergne-rhone-alpes/haute-savoie/annecy/1180176/8570",
+    "date_limite": "28/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 0
+   },
+   "1172656": {
+    "id": "1172656",
+    "intitule": "Accord cadre travaux a bons de commande pour : -travaux (investissement) et travaux d'entretien (fonctionnement)",
+    "url": "/appel-offre/auvergne-rhone-alpes/allier/moulins/1172656/7746",
+    "date_limite": "28/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 0
+   },
+   "1174977": {
+    "id": "1174977",
+    "intitule": "Siel territoire d'energie loire : construction de la centrale photovoltaïque au sol de l'hopital le grand (42 210)",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/1174977/1716",
+    "date_limite": "25/09/2026 à 10h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1180116": {
+    "id": "1180116",
+    "intitule": "Travaux de menues réparations et d'entretien courant",
+    "url": "/appel-offre/auvergne-rhone-alpes/allier/vichy/1180116/29185",
+    "date_limite": "21/09/2026 à 17h00",
+    "rectificatif": false,
+    "grises": 0
+   },
+   "1181891": {
+    "id": "1181891",
+    "intitule": "Réhabilitation de l'ancien bâtiment des bains de l'espace de la charité en maison de santé pluridisciplinaire",
+    "url": "/appel-offre/auvergne-rhone-alpes/allier/allier/1181891/10548",
+    "date_limite": "02/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1182069": {
+    "id": "1182069",
+    "intitule": "Alliade habitat : relance du lot 7-etancheite",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/1182069/1716",
+    "date_limite": "30/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1179119": {
+    "id": "1179119",
+    "intitule": "Opac savoie : st michel de maurienne st julien montdenis résidence de la tour, rue rené cassin, le grand perron - réhabilitation de 54 logements locatifs",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/1179119/1716",
+    "date_limite": "02/10/2026 à 16h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1177864": {
+    "id": "1177864",
+    "intitule": "Restructuration et rénovation énergétique du groupe scolaire de saint-etienne-sur-usson.",
+    "url": "/appel-offre/auvergne-rhone-alpes/puy-de-dome/saint-etienne-sur-usson/1177864/31651",
+    "date_limite": "18/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1176276": {
+    "id": "1176276",
+    "intitule": "Societe dauphinoise pour l'habitat : rehabilitation de 212 logements et d&#8217;un lcr – avenue du vercors – allee du bret - « les buclos » - meylan",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/1176276/1716",
+    "date_limite": "25/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-81144": {
+    "id": "26-81144",
+    "intitule": "750 - seve : construction d'un ensemble immobilier de 190 logements répartis dans 4bâtiments et de 54 stationnements en sous-sol.",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/rhone/26-81144",
+    "date_limite": "18/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-60015": {
+    "id": "26-60015",
+    "intitule": "Installation de modules de stockage de batteries sur le site ifpen de solaize",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/rhone/26-60015",
+    "date_limite": "15/07/2026 à 15h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-48444": {
+    "id": "26-48444",
+    "intitule": "Installation de bornes de recharge supplémentaires pour véhicules électriques et hybrides sur le site ifpen de solaize",
+    "url": "/appel-offre/auvergne-rhone-alpes/ain/ain/26-48444",
+    "date_limite": "12/06/2026 à 15h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-26457": {
+    "id": "26-26457",
+    "intitule": "Travaux courants de voirie - lot 25 - marquage au sol",
+    "url": "/appel-offre/auvergne-rhone-alpes/haute-savoie/haute-savoie/26-26457",
+    "date_limite": "17/04/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-89356": {
+    "id": "26-89356",
+    "intitule": "Extension et réhabilitation du centre hospitalier / ehpad fernand lafont à le cheylard (07)---lots 3-5-7-13-17-18-19",
+    "url": "/appel-offre/auvergne-rhone-alpes/drome/drome/26-89356",
+    "date_limite": "30/10/2026 à 16h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-88827": {
+    "id": "26-88827",
+    "intitule": "25t111 ch le vinatier chlv 111 pierres plantées aménagement d'une maison de santé pluridisciplinaire",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/rhone/26-88827",
+    "date_limite": "19/10/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-87659": {
+    "id": "26-87659",
+    "intitule": "Travaux de confortement du système d'endiguement de villeurbanne saint jean - vaulx-en-velin - 4 lots",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/rhone/26-87659",
+    "date_limite": "09/11/2026 à 17h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-87804": {
+    "id": "26-87804",
+    "intitule": "Agrandissement du centre municipal de santé d'amplepuis",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/rhone/26-87804",
+    "date_limite": "05/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-87538": {
+    "id": "26-87538",
+    "intitule": "Travaux d'amélioration des locaux de la sshn du lycée jean moulin à albertville (73)",
+    "url": "/appel-offre/auvergne-rhone-alpes/savoie/savoie/26-87538",
+    "date_limite": "07/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-86486": {
+    "id": "26-86486",
+    "intitule": "Travaux d'aménagement du bâtiment principal lyon faubourg en salle de réunion pour séminaire au rdc (erp) et chambres à l'étage (gîte)",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/rhone/26-86486",
+    "date_limite": "30/09/2026 à 16h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-84368": {
+    "id": "26-84368",
+    "intitule": "Restructuration du bâtiment f1-f2 pour accueillir l'unité d'hébergement \"sas\" à l'idef (institut départemental de l'enfance et de la famille) - 12 lots",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/rhone/26-84368",
+    "date_limite": "05/10/2026 à 17h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-83481": {
+    "id": "26-83481",
+    "intitule": "Réhabilitation d'une résidence de logements - bat 37 - quartier des alpins sur la commune de bourg saint maurice",
+    "url": "/appel-offre/auvergne-rhone-alpes/savoie/savoie/26-83481",
+    "date_limite": "24/09/2026 à 09h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-82377": {
+    "id": "26-82377",
+    "intitule": "Travaux de restructuration du gymnase du lycée monge (73-chambéry)",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/rhone/26-82377",
+    "date_limite": "28/09/2026 à 18h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-82479": {
+    "id": "26-82479",
+    "intitule": "Travaux de réparation, d'entretien et de réaménagement de bâtiment",
+    "url": "/appel-offre/auvergne-rhone-alpes/isere/isere/26-82479",
+    "date_limite": "22/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-79988": {
+    "id": "26-79988",
+    "intitule": "Restructuration du plateau scientifique du collège le bassenon",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/rhone/26-79988",
+    "date_limite": "18/09/2026 à 16h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-76010": {
+    "id": "26-76010",
+    "intitule": "Travaux sur le parc immobilier de la ville de chambery et son ccas",
+    "url": "/appel-offre/auvergne-rhone-alpes/savoie/savoie/26-76010",
+    "date_limite": "21/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-65000": {
+    "id": "26-65000",
+    "intitule": "Travaux de rafraichissement du bâtiment racamier à guilherand-granges (07500) - centre hospitalier drôme vivarais",
+    "url": "/appel-offre/auvergne-rhone-alpes/drome/drome/26-65000",
+    "date_limite": "18/09/2026 à 16h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-56782": {
+    "id": "26-56782",
+    "intitule": "Réalisation des travaux d'aménagements paysagers des projets inscrits à la ppi",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/rhone/26-56782",
+    "date_limite": "17/07/2026 à 17h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-49118": {
+    "id": "26-49118",
+    "intitule": "Aménagement d'un relais petite enfance",
+    "url": "/appel-offre/auvergne-rhone-alpes/haute-savoie/haute-savoie/26-49118",
+    "date_limite": "12/06/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-44893": {
+    "id": "26-44893",
+    "intitule": "Réhabilitation de l'établissement bar restaurant chez jeannot",
+    "url": "/appel-offre/auvergne-rhone-alpes/haute-savoie/haute-savoie/26-44893",
+    "date_limite": "17/06/2026 à 17h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-39084": {
+    "id": "26-39084",
+    "intitule": "Groupe scolaire et eaje les dahlias - rénovation partielle et création de préaux",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/rhone/26-39084",
+    "date_limite": "18/05/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-28080": {
+    "id": "26-28080",
+    "intitule": "Requalification thermique et architecturale du collège la ponétie",
+    "url": "/appel-offre/auvergne-rhone-alpes/cantal/cantal/26-28080",
+    "date_limite": "22/04/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-24479": {
+    "id": "26-24479",
+    "intitule": "Travaux de réhabilitation de l'ehpad les cèdres 07110 rocher",
+    "url": "/appel-offre/auvergne-rhone-alpes/drome/drome/26-24479",
+    "date_limite": "13/04/2026 à 16h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-86480": {
+    "id": "26-86480",
+    "intitule": "Réfection de l'assainissement - opération de conservation et de restauration de l'abbaye bénédictine à charlieu",
+    "url": "/appel-offre/auvergne-rhone-alpes/loire/loire/26-86480",
+    "date_limite": "30/09/2026 à 16h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-73214": {
+    "id": "26-73214",
+    "intitule": "Travaux de rénovation des installations électriques de l'hôtel du département situé 2 rue charles de gaulle à saint-etienne",
+    "url": "/appel-offre/auvergne-rhone-alpes/loire/loire/26-73214",
+    "date_limite": "23/09/2026 à 16h00",
+    "rectificatif": false,
+    "grises": 4
+   }
+  }
+ },
+ "sols": {
+  "nbResult": 89,
+  "ids": [
+   "1181861",
+   "1182786",
+   "1181317",
+   "1180690",
+   "1180587",
+   "1180176",
+   "1174373",
+   "1182715",
+   "1182110",
+   "1181798",
+   "1181849",
+   "1181853",
+   "1181652",
+   "1181354",
+   "1180936",
+   "1180685",
+   "1180629",
+   "1180082",
+   "1180116",
+   "1179797",
+   "1179778",
+   "1180623",
+   "1177261",
+   "1178351",
+   "1177018",
+   "1177356",
+   "1176271",
+   "26-76012",
+   "26-90420",
+   "26-89516",
+   "26-89358",
+   "26-89356",
+   "26-89051",
+   "26-88720",
+   "26-86761",
+   "26-86076",
+   "26-85327",
+   "26-85430",
+   "26-84617",
+   "26-84368",
+   "26-84035",
+   "26-84280",
+   "26-83481",
+   "26-83191",
+   "26-82793",
+   "26-81943",
+   "26-82004",
+   "26-81144",
+   "26-79591",
+   "26-79196",
+   "26-76010",
+   "26-75733",
+   "26-74775",
+   "26-74130",
+   "26-74656",
+   "26-73751",
+   "26-73660",
+   "26-71757",
+   "26-61401",
+   "26-55408",
+   "26-52091",
+   "26-45436",
+   "26-38371",
+   "26-37839",
+   "26-31642",
+   "26-28080",
+   "26-21221",
+   "26-19425",
+   "26-18103",
+   "26-17704",
+   "26-16636",
+   "26-15518",
+   "26-13949",
+   "26-6319",
+   "26-6297",
+   "25-139406",
+   "25-102428",
+   "26-87659",
+   "00616077-2026",
+   "00615577-2026",
+   "26-83763",
+   "26-82377",
+   "00554744-2026",
+   "00534228-2026",
+   "26-73765",
+   "00510817-2026",
+   "26-38907",
+   "25-32559",
+   "00533790-2026"
+  ],
+  "cartes": {
+   "1181861": {
+    "id": "1181861",
+    "intitule": "Collonges-sous-salève, rte des manessières - \"domaine hemera\" - re consultation de marchés travaux pour la construction d'un ensemble de 54 logements collectifs et 54 garages en sous-sols.(lots 12/13-42l)",
+    "url": "/appel-offre/auvergne-rhone-alpes/haute-savoie/annecy/1181861/8570",
+    "date_limite": "12/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 0
+   },
+   "1182786": {
+    "id": "1182786",
+    "intitule": "Tp2025 - secteur 03 - la melitte annecy et fpa parmelan annecy - consultation entreprises",
+    "url": "/appel-offre/auvergne-rhone-alpes/haute-savoie/annecy/1182786/8570",
+    "date_limite": "30/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 0
+   },
+   "1181317": {
+    "id": "1181317",
+    "intitule": "Travaux de rehabilitation 0682 – « résidence logitop grand angle » - 118 logements travaux axés sur les économies d'énergies 74160 archamps travaux en site occupé",
+    "url": "/appel-offre/auvergne-rhone-alpes/haute-savoie/annecy/1181317/8570",
+    "date_limite": "30/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 0
+   },
+   "1180690": {
+    "id": "1180690",
+    "intitule": "Tp 2026- multi-lots -- multi-sites -- travaux en sites occupes - consultation entreprises",
+    "url": "/appel-offre/auvergne-rhone-alpes/haute-savoie/annecy/1180690/8570",
+    "date_limite": "25/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 0
+   },
+   "1180587": {
+    "id": "1180587",
+    "intitule": "Travaux de remise en état des logements vides et occupés et d'entretien des parties communes",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/1180587/9017",
+    "date_limite": "19/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 0
+   },
+   "1180176": {
+    "id": "1180176",
+    "intitule": "Consultation dans le cadre de la construction d'un bâtiment collectif de 16 logements sur la commune de scionzier - rue du crêtet (74950)",
+    "url": "/appel-offre/auvergne-rhone-alpes/haute-savoie/annecy/1180176/8570",
+    "date_limite": "28/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 0
+   },
+   "1174373": {
+    "id": "1174373",
+    "intitule": "Réhabilitation du service hématologie du bâtiment 3b nord du centre leon berard",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/1174373/10616",
+    "date_limite": "25/09/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 0
+   },
+   "1182715": {
+    "id": "1182715",
+    "intitule": "Cap metropole spl : travaux de rehabilitation de 2 immeubles situes 3 et 4 place de la liberte a saint-chamond",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/1182715/1716",
+    "date_limite": "12/10/2026 à 11h30",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1182110": {
+    "id": "1182110",
+    "intitule": "Travaux de rehabilitation interieure des 13 logements de la brigade de gendarmerie de murat (15300)",
+    "url": "/appel-offre/auvergne-rhone-alpes/cantal/cantal/1182110/10548",
+    "date_limite": "05/10/2026 à 10h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1181798": {
+    "id": "1181798",
+    "intitule": "Travaux de construction du centre d'incendie et de secours de talloires rive plein soleil",
+    "url": "/appel-offre/auvergne-rhone-alpes/haute-savoie/meythet/1181798/804",
+    "date_limite": "12/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 1
+   },
+   "1181849": {
+    "id": "1181849",
+    "intitule": "Construction de 4 logements collectifs et d'1 commerce grande rue à chazey-sur-ain (01150).",
+    "url": "/appel-offre/auvergne-rhone-alpes/ain/peronnas/1181849/3889",
+    "date_limite": "05/10/2026 à 19h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1181853": {
+    "id": "1181853",
+    "intitule": "Construction de 14 pavillons groupés le bourg à malafretaz (01340)",
+    "url": "/appel-offre/auvergne-rhone-alpes/ain/peronnas/1181853/3889",
+    "date_limite": "05/10/2026 à 19h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1181652": {
+    "id": "1181652",
+    "intitule": "Restructuration et extension de l'ehpad \"le grand megnaud\" la tour d'auvergne",
+    "url": "/appel-offre/auvergne-rhone-alpes/puy-de-dome/puy-de-dome/1181652/10548",
+    "date_limite": "09/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1181354": {
+    "id": "1181354",
+    "intitule": "Mairie de chalmazel-jeansagniere : travaux de rehabilitation d'un batiment en commerce et logement",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/1181354/1716",
+    "date_limite": "05/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1180936": {
+    "id": "1180936",
+    "intitule": "Renouvellement du revêtement synthétique du terrain de football situé 450 avenue charles de gaulle à lagnieu",
+    "url": "/appel-offre/auvergne-rhone-alpes/ain/lagnieu/1180936/5184",
+    "date_limite": "30/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 0
+   },
+   "1180685": {
+    "id": "1180685",
+    "intitule": "Rénovation d'une maison d'habitation sur la commune de verneix (8 lots)",
+    "url": "/appel-offre/auvergne-rhone-alpes/allier/allier/1180685/10548",
+    "date_limite": "23/09/2026 à 18h18",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1180629": {
+    "id": "1180629",
+    "intitule": "Mairie st bonnet de mure : travaux de renovation et de reamenagement de l&#8217;aire de jeux du parc de la mairie et de ses abords",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/1180629/1716",
+    "date_limite": "05/10/2026 à 17h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1180082": {
+    "id": "1180082",
+    "intitule": "Travaux pour l'acquisition-amélioration de 06 logements au 5 rue paul lapie et 11 boulevard gergovia à clermont-ferrand (63000)",
+    "url": "/appel-offre/auvergne-rhone-alpes/puy-de-dome/puy-de-dome/1180082/10548",
+    "date_limite": "30/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1180116": {
+    "id": "1180116",
+    "intitule": "Travaux de menues réparations et d'entretien courant",
+    "url": "/appel-offre/auvergne-rhone-alpes/allier/vichy/1180116/29185",
+    "date_limite": "21/09/2026 à 17h00",
+    "rectificatif": false,
+    "grises": 0
+   },
+   "1179797": {
+    "id": "1179797",
+    "intitule": "Construction d'une garderie et la rénovation thermique de l'école élémentaire et des logements - lots 1.11.12.14",
+    "url": "/appel-offre/auvergne-rhone-alpes/ain/corbonod/1179797/30499",
+    "date_limite": "21/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 0
+   },
+   "1179778": {
+    "id": "1179778",
+    "intitule": "Travaux d'acquisition-amélioration d'un ancien ephad en 25 logements (13 lodges et 12 logements) répartis sur deux bâtiments - rue du moulin à enn",
+    "url": "/appel-offre/auvergne-rhone-alpes/puy-de-dome/puy-de-dome/1179778/10548",
+    "date_limite": "23/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1180623": {
+    "id": "1180623",
+    "intitule": "Actis : construction neuve d'un immeuble collectif 16 logements et 2 locaux d'activite - quartier abbaye",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/1180623/1716",
+    "date_limite": "01/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1177261": {
+    "id": "1177261",
+    "intitule": "Aménagement de logements dans bâtiment existant - ancienne pharmacie de la mine",
+    "url": "/appel-offre/auvergne-rhone-alpes/cantal/cantal/1177261/10548",
+    "date_limite": "21/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1178351": {
+    "id": "1178351",
+    "intitule": "Lyon metropole habitat : lyon (69003) - residence villette d'or - 34 avenue georges pompidou - restructuration d'un ehpad en residence senior de 38 logements avec creation de 2 locaux d'activites",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/1178351/1716",
+    "date_limite": "21/09/2026 à 17h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1177018": {
+    "id": "1177018",
+    "intitule": "Rénovation thermique du relais nordique",
+    "url": "/appel-offre/auvergne-rhone-alpes/ain/giron/1177018/3863",
+    "date_limite": "18/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1177356": {
+    "id": "1177356",
+    "intitule": "Societe dauphinoise pour l'habitat : tignieu jamezieu-oap sud sud-construction de 38 logements locatifs",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/1177356/1716",
+    "date_limite": "21/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "1176271": {
+    "id": "1176271",
+    "intitule": "Mairie de violay : construction d'une micro-creche a violay",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/1176271/1716",
+    "date_limite": "30/09/2026 à 18h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-76012": {
+    "id": "26-76012",
+    "intitule": "Annecy-le-vieux - travaux de construction de la maison d'action publique et internationale (mapi) - lot n°12 revêtements de sols souples",
+    "url": "/appel-offre/auvergne-rhone-alpes/haute-savoie/haute-savoie/26-76012",
+    "date_limite": "14/09/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-90420": {
+    "id": "26-90420",
+    "intitule": "Travaux de rafraichissement des salles de reunion du palais",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/rhone/26-90420",
+    "date_limite": "12/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-89516": {
+    "id": "26-89516",
+    "intitule": "Réalisation d'un ensemble immobilier de 64 logements répartis en 5 bâtiments et stationnements",
+    "url": "/appel-offre/auvergne-rhone-alpes/isere/isere/26-89516",
+    "date_limite": "19/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-89358": {
+    "id": "26-89358",
+    "intitule": "Extension et réhabilitation du centre hospitalier / ehpad fernand lafont à le cheylard (07)---lots 1-2-4-6-8-9-10-11-13-14-15-16-20-21-22",
+    "url": "/appel-offre/auvergne-rhone-alpes/drome/drome/26-89358",
+    "date_limite": "30/10/2026 à 16h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-89356": {
+    "id": "26-89356",
+    "intitule": "Extension et réhabilitation du centre hospitalier / ehpad fernand lafont à le cheylard (07)---lots 3-5-7-13-17-18-19",
+    "url": "/appel-offre/auvergne-rhone-alpes/drome/drome/26-89356",
+    "date_limite": "30/10/2026 à 16h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-89051": {
+    "id": "26-89051",
+    "intitule": "Réhabilitation de l’espace des 4 vents à champagnier",
+    "url": "/appel-offre/auvergne-rhone-alpes/isere/isere/26-89051",
+    "date_limite": "14/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-88720": {
+    "id": "26-88720",
+    "intitule": "Travaux de construction du centre d'incendie et de secours de talloires rive plein soleil",
+    "url": "/appel-offre/auvergne-rhone-alpes/haute-savoie/haute-savoie/26-88720",
+    "date_limite": "12/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-86761": {
+    "id": "26-86761",
+    "intitule": "Restructuration et extension de l'ehpad \"le grand megnaud\" la tour d'auvergnereconsultation des lots :lot n°8 - cloisons/doublage-faux/plafonds/peinture,lot n°10",
+    "url": "/appel-offre/auvergne-rhone-alpes/puy-de-dome/puy-de-dome/26-86761",
+    "date_limite": "09/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-86076": {
+    "id": "26-86076",
+    "intitule": "Travaux de construction du centre national de pétanque et de jeu provençal « michel desbois » à chomérac. relance des lots n° 01,02,05,07,11,14, 15 et 16 (déclarés sans suite : offres supérieures a...",
+    "url": "/appel-offre/auvergne-rhone-alpes/ardeche/ardeche/26-86076",
+    "date_limite": "09/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-85327": {
+    "id": "26-85327",
+    "intitule": "Travaux de rénovation énergétique, de réaménagement et de sécurisation du centre des permis de conduire de st priest (cepc) situé à saint-priest dans le rhône.",
+    "url": "/appel-offre/auvergne-rhone-alpes/ain/ain/26-85327",
+    "date_limite": "30/09/2026 à 16h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-85430": {
+    "id": "26-85430",
+    "intitule": "Sécurisation périmétrique et accessibilité de l'entrée du site de l'erea pellet de villeurbanne (69)",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/rhone/26-85430",
+    "date_limite": "28/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-84617": {
+    "id": "26-84617",
+    "intitule": "Travaux de construction d'un nouveau lycée à gex (01) - lots principaux",
+    "url": "/appel-offre/auvergne-rhone-alpes/ain/ain/26-84617",
+    "date_limite": "23/11/2026 à 14h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-84368": {
+    "id": "26-84368",
+    "intitule": "Restructuration du bâtiment f1-f2 pour accueillir l'unité d'hébergement \"sas\" à l'idef (institut départemental de l'enfance et de la famille) - 12 lots",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/rhone/26-84368",
+    "date_limite": "05/10/2026 à 17h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-84035": {
+    "id": "26-84035",
+    "intitule": "Rénovation énergétique du bâtiment a de l’iut gratte-ciel. opération intégrant les travaux d’amélioration énergétique du bâtiment",
+    "url": "/appel-offre/auvergne-rhone-alpes/ain/ain/26-84035",
+    "date_limite": "05/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-84280": {
+    "id": "26-84280",
+    "intitule": "Marché de travaux pour l’aménagement de la salle n°10 (loop-x). chu de clermont-ferrand",
+    "url": "/appel-offre/auvergne-rhone-alpes/puy-de-dome/puy-de-dome/26-84280",
+    "date_limite": "08/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-83481": {
+    "id": "26-83481",
+    "intitule": "Réhabilitation d'une résidence de logements - bat 37 - quartier des alpins sur la commune de bourg saint maurice",
+    "url": "/appel-offre/auvergne-rhone-alpes/savoie/savoie/26-83481",
+    "date_limite": "24/09/2026 à 09h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-83191": {
+    "id": "26-83191",
+    "intitule": "Relance du marché de mise aux normes des locaux de sûreté du commissariat de montauban (82)",
+    "url": "/appel-offre/provence-alpes-cote-d-azur/bouches-du-rhone/bouches-du-rhone/26-83191",
+    "date_limite": "21/09/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-82793": {
+    "id": "26-82793",
+    "intitule": "Construction d'une caserne de gendarmerie et de 14 logements en collectif à romagnat",
+    "url": "/appel-offre/auvergne-rhone-alpes/puy-de-dome/puy-de-dome/26-82793",
+    "date_limite": "25/09/2026 à 16h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-81943": {
+    "id": "26-81943",
+    "intitule": "Réhabilitation d'un local commercial en dojo",
+    "url": "/appel-offre/auvergne-rhone-alpes/isere/isere/26-81943",
+    "date_limite": "21/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-82004": {
+    "id": "26-82004",
+    "intitule": "Construction d’une salle de transit des urgences adultes - aménagement de bureaux médicaux et de locaux biotox",
+    "url": "/appel-offre/auvergne-rhone-alpes/loire/loire/26-82004",
+    "date_limite": "18/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-81144": {
+    "id": "26-81144",
+    "intitule": "750 - seve : construction d'un ensemble immobilier de 190 logements répartis dans 4bâtiments et de 54 stationnements en sous-sol.",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/rhone/26-81144",
+    "date_limite": "18/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-79591": {
+    "id": "26-79591",
+    "intitule": "Travaux d’extension et de réaménagement de la maison du don site de metz-tessy",
+    "url": "/appel-offre/auvergne-rhone-alpes/haute-savoie/haute-savoie/26-79591",
+    "date_limite": "30/10/2026 à 00h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-79196": {
+    "id": "26-79196",
+    "intitule": "Accord-cadre de travaux tous corps d'état (tce)",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/rhone/26-79196",
+    "date_limite": "25/09/2026 à 14h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-76010": {
+    "id": "26-76010",
+    "intitule": "Travaux sur le parc immobilier de la ville de chambery et son ccas",
+    "url": "/appel-offre/auvergne-rhone-alpes/savoie/savoie/26-76010",
+    "date_limite": "21/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-75733": {
+    "id": "26-75733",
+    "intitule": "Travaux de réhabilitation du bâtiment v120 de l'hôpital de villeneuve de berg",
+    "url": "/appel-offre/auvergne-rhone-alpes/drome/drome/26-75733",
+    "date_limite": "05/10/2026 à 16h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-74775": {
+    "id": "26-74775",
+    "intitule": "Restructuration et extension de l'unité de soins critiques des hôpitaux drôme nord",
+    "url": "/appel-offre/auvergne-rhone-alpes/drome/drome/26-74775",
+    "date_limite": "02/10/2026 à 16h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-74130": {
+    "id": "26-74130",
+    "intitule": "Rénovation des locaux du service propreté urbaine de la ville de bourg-lès-valence",
+    "url": "/appel-offre/auvergne-rhone-alpes/drome/drome/26-74130",
+    "date_limite": "18/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-74656": {
+    "id": "26-74656",
+    "intitule": "Requalification des squashs du centre nautique intercommunal de crolles en bureaux",
+    "url": "/appel-offre/auvergne-rhone-alpes/isere/isere/26-74656",
+    "date_limite": "28/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-73751": {
+    "id": "26-73751",
+    "intitule": "Aménagement de groupes de vie \"villa ariane\" sur le site du centre départemental de l'enfance et de la famille (cdef) de chamalieres",
+    "url": "/appel-offre/auvergne-rhone-alpes/puy-de-dome/puy-de-dome/26-73751",
+    "date_limite": "14/09/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-73660": {
+    "id": "26-73660",
+    "intitule": "Restructuration et extension du club d'aviron d'aix-les-bains.",
+    "url": "/appel-offre/auvergne-rhone-alpes/savoie/savoie/26-73660",
+    "date_limite": "21/09/2026 à 16h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-71757": {
+    "id": "26-71757",
+    "intitule": "Maison départementale de l'enfance à bourg les valence - restructuration de la cuisine",
+    "url": "/appel-offre/auvergne-rhone-alpes/drome/drome/26-71757",
+    "date_limite": "21/09/2026 à 11h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-61401": {
+    "id": "26-61401",
+    "intitule": "Travaux d'entretien des sites inserm délégation régionale auvergne rhône-alpes",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/rhone/26-61401",
+    "date_limite": "10/07/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-55408": {
+    "id": "26-55408",
+    "intitule": "Requalification de l'ecole primaire chavanne a saint chamond - lots 2 à 17",
+    "url": "/appel-offre/auvergne-rhone-alpes/loire/loire/26-55408",
+    "date_limite": "03/07/2026 à 16h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-52091": {
+    "id": "26-52091",
+    "intitule": "Restructuration du collège gustave monod à montélimar",
+    "url": "/appel-offre/auvergne-rhone-alpes/drome/drome/26-52091",
+    "date_limite": "29/06/2026 à 11h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-45436": {
+    "id": "26-45436",
+    "intitule": "Mise en accessibilité pmr et aménagement de salles de classe du r+2 - collège saint cernin",
+    "url": "/appel-offre/auvergne-rhone-alpes/cantal/cantal/26-45436",
+    "date_limite": "08/06/2026 à 17h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-38371": {
+    "id": "26-38371",
+    "intitule": "Relance lots 03, 04 et 05 - aménagement des vestiaires du centre routier départemental de vic sur cère",
+    "url": "/appel-offre/auvergne-rhone-alpes/cantal/cantal/26-38371",
+    "date_limite": "19/05/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-37839": {
+    "id": "26-37839",
+    "intitule": "Requalification thermique du collège val de cère à laroquebrou",
+    "url": "/appel-offre/auvergne-rhone-alpes/cantal/cantal/26-37839",
+    "date_limite": "28/05/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-31642": {
+    "id": "26-31642",
+    "intitule": "Rénovation, restructuration et extension du groupe scolaire de saint-paul-en-chablais",
+    "url": "/appel-offre/auvergne-rhone-alpes/haute-savoie/haute-savoie/26-31642",
+    "date_limite": "27/04/2026 à 17h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-28080": {
+    "id": "26-28080",
+    "intitule": "Requalification thermique et architecturale du collège la ponétie",
+    "url": "/appel-offre/auvergne-rhone-alpes/cantal/cantal/26-28080",
+    "date_limite": "22/04/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-21221": {
+    "id": "26-21221",
+    "intitule": "Travaux de construction du centre routier departemental (crd) de voglans (73)",
+    "url": "/appel-offre/auvergne-rhone-alpes/savoie/savoie/26-21221",
+    "date_limite": "09/04/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-19425": {
+    "id": "26-19425",
+    "intitule": "Marché de travaux : construction de 2 pistes de padels",
+    "url": "/appel-offre/auvergne-rhone-alpes/drome/drome/26-19425",
+    "date_limite": "18/03/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-18103": {
+    "id": "26-18103",
+    "intitule": "Création d'une unité pédopsychiatrique à dieulefit pour le centre hospitalier drôme vivarais",
+    "url": "/appel-offre/auvergne-rhone-alpes/drome/drome/26-18103",
+    "date_limite": "24/03/2026 à 16h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-17704": {
+    "id": "26-17704",
+    "intitule": "Villa gillet - travaux de restructuration",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/rhone/26-17704",
+    "date_limite": "19/03/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-16636": {
+    "id": "26-16636",
+    "intitule": "Eaje weill - extension et restructuration",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/rhone/26-16636",
+    "date_limite": "12/03/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-15518": {
+    "id": "26-15518",
+    "intitule": "Vr-dccp-253090 : accord cadre a bons de commande multi-attributaires travaux tous corps d'etat pour les batiments de la vlle de romans-sur-isere",
+    "url": "/appel-offre/auvergne-rhone-alpes/drome/drome/26-15518",
+    "date_limite": "17/03/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-13949": {
+    "id": "26-13949",
+    "intitule": "Groupe scolaire jean de la fontaine - réhabilitation",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/rhone/26-13949",
+    "date_limite": "16/03/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-6319": {
+    "id": "26-6319",
+    "intitule": "Mediatheque marceline desbordes valmore - réaménagement intérieur",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/rhone/26-6319",
+    "date_limite": "25/02/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-6297": {
+    "id": "26-6297",
+    "intitule": "Relocalisation du foyer de l'enfance le passadou à vals pres le puy - lots 1 à 13",
+    "url": "/appel-offre/auvergne-rhone-alpes/haute-loire/haute-loire/26-6297",
+    "date_limite": "27/02/2026 à 16h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "25-139406": {
+    "id": "25-139406",
+    "intitule": "Restructuration du groupe scolaire henri barbusse - tranche optionnelle b - ecole maternelle",
+    "url": "/appel-offre/auvergne-rhone-alpes/puy-de-dome/puy-de-dome/25-139406",
+    "date_limite": "23/01/2026 à 17h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "25-102428": {
+    "id": "25-102428",
+    "intitule": "Pôle social sportif et culturel mermoz - construction - relance",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/rhone/25-102428",
+    "date_limite": "23/10/2025 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "26-87659": {
+    "id": "26-87659",
+    "intitule": "Travaux de confortement du système d'endiguement de villeurbanne saint jean - vaulx-en-velin - 4 lots",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/rhone/26-87659",
+    "date_limite": "09/11/2026 à 17h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "00616077-2026": {
+    "id": "00616077-2026",
+    "intitule": "Travaux de construction du centre national de pétanque et de jeu provençal « michel desbois » à chomérac. relance des lots n° 01,02,05,07,11,14, 15 et 16 (déclarés sans suite : offres supérieures au budget alloué).",
+    "url": "/appel-offre/provence-alpes-cote-d-azur/bouches-du-rhone/marseille/00616077-2026",
+    "date_limite": "09/10/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "00615577-2026": {
+    "id": "00615577-2026",
+    "intitule": "Réhabilitation thermique et rénovation de la chaufferie sur la copropriété « les myrtilles » à annecy (74960)",
+    "url": "/appel-offre/auvergne-rhone-alpes/haute-savoie/annecy/00615577-2026",
+    "date_limite": "25/09/2026 à 17h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-83763": {
+    "id": "26-83763",
+    "intitule": "Travaux de d’aménagement de l’entrée nord de l’agglomération de la commune de saint-pourçain-sur-sioule",
+    "url": "/appel-offre/auvergne-rhone-alpes/allier/allier/26-83763",
+    "date_limite": "28/09/2026 à 17h30",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-82377": {
+    "id": "26-82377",
+    "intitule": "Travaux de restructuration du gymnase du lycée monge (73-chambéry)",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/rhone/26-82377",
+    "date_limite": "28/09/2026 à 18h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "00554744-2026": {
+    "id": "00554744-2026",
+    "intitule": "Lyon (69003) - résidence villette d'or - 34 avenue georges pompidou - restructuration d'un ehpad en résidence senior de 38 logements avec création de 2 locaux d'activités",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/00554744-2026",
+    "date_limite": "21/09/2026 à 17h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "00534228-2026": {
+    "id": "00534228-2026",
+    "intitule": "Marché de travaux dans les parties communes et privatives du patrimoine ira 2027-2030",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/lyon/00534228-2026",
+    "date_limite": "23/09/2026 à 12h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-73765": {
+    "id": "26-73765",
+    "intitule": "Travaux de reamenagement des ateliers pour le transfert de l’activite chaussee et rheologie du site du cerema de toulouse",
+    "url": "/appel-offre/occitanie/haute-garonne/haute-garonne/26-73765",
+    "date_limite": "31/12/2026 à 00h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "00510817-2026": {
+    "id": "00510817-2026",
+    "intitule": "26067ah20-0682 - issoire_chemin de rocpierre_travaux de construction de 72 logements",
+    "url": "/appel-offre/auvergne-rhone-alpes/puy-de-dome/clermont-ferrand/00510817-2026",
+    "date_limite": "18/09/2026 à 14h00",
+    "rectificatif": false,
+    "grises": 4
+   },
+   "26-38907": {
+    "id": "26-38907",
+    "intitule": "Travaux d'entretien dans le cadre de la réalisation de projet d'infrastructures de transport",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/rhone/26-38907",
+    "date_limite": "19/05/2026 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "25-32559": {
+    "id": "25-32559",
+    "intitule": "Restructuration et rénovation des locaux de l'École supérieure d'art d'annecy alpes (esaaa) (lots 3, 4, 6, 7, 8, 9, 10, 11, 12, 13)",
+    "url": "/appel-offre/auvergne-rhone-alpes/haute-savoie/haute-savoie/25-32559",
+    "date_limite": "12/05/2025 à 12h00",
+    "rectificatif": true,
+    "grises": 4
+   },
+   "00533790-2026": {
+    "id": "00533790-2026",
+    "intitule": "Estk - travaux d'effacement des gares de péage",
+    "url": "/appel-offre/auvergne-rhone-alpes/rhone/jonage/00533790-2026",
+    "date_limite": "01/10/2026 à 00h00",
+    "rectificatif": true,
+    "grises": 4
+   }
+  }
+ }
+}

@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block titre %}Confirmer la suppression — Mes plateformes{% endblock %}
+{% block contenu %}
+<p><a href="/compte/plateformes">← Mes plateformes</a></p>
+<section class="carte">
+  <h1>Retirer les identifiants {{ p.nom }} ?</h1>
+  <p class="alerte">Les identifiants chiffrés de <b>{{ utilisateur.entreprise_nom }}</b> pour {{ p.nom }} ({{ etat.login_masque }}) seront retirés de l'application.</p>
+  <p class="discret">Le compte sur la plateforme elle-même n'est pas touché ; aucune connexion réseau n'est effectuée ; le profil métier reste inchangé.</p>
+  <form method="post" action="/compte/plateformes/{{ p.code }}/supprimer" class="lancement">
+    <input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="confirmer" value="1">
+    <button class="bouton danger" type="submit">Retirer les identifiants</button>
+    <a class="bouton" href="/compte/plateformes">Annuler</a>
+  </form>
+</section>
+{% endblock %}

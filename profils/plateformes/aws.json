@@ -1,0 +1,17 @@
+{
+  "code": "aws",
+  "nom": "AWS Solutions (awsolutions.fr) — API de recherche authentifiée + avis publics",
+  "base_url": "https://awsolutions.fr",
+  "api_prefixe": "/apiSelenee/",
+  "realm": "selenee",
+  "client_id": "selenee-web",
+  "delai_requetes_s": 1.5,
+  "taille_page": 50,
+  "region_serveur": "84",
+  "domaine_serveur": ["Travaux"],
+  "mots_serveur": ["carrelage", "faience", "chape", "sols"],
+  "cpv_serveur": ["45430000", "45431000", "45262321", "44112200", "45432100"],
+  "mode_liste": "deux_recherches_temporaires_separees_mots_puis_cpv",
+  "authentification": "Keycloak OpenID Connect, grant password, jeton Bearer en mémoire (AWS_SOLUTIONS_LOGIN / AWS_SOLUTIONS_PASSWORD dans .env)",
+  "note": "Paramètres codés dans src/ao_collecte/aws/plateforme.py ; ce fichier documente la configuration (audit du 19/09/2026, architecture validée le 19/09/2026, connecteur validé par le propriétaire le 19/09/2026). Application React + API JSON (pas Atexo MPE). Collecte : jeton Keycloak → POST apiSearch/searchConsultations ×2 (A : objet/detailsLots/refAcheteur/referenceAWS = mots serveur, logique OU, accents/pluriels/casse normalisés par le serveur, jamais « sol » (infixe : isolation, solution) ; B : must_CPV codes exacts, OU entre codes, couvre CPV principal et CPV des lots ; jamais mots + CPV dans la même requête = ET) × domaine Travaux × localisation_region 84 (lieux d'exécution = 12 départements du profil) × minDateExp/maxDatePub = maintenant → union dédoublonnée par referenceAWS (uuid en secours) → avis publics HTML (marches-publics.info / sites AWS) pour les candidats nouveaux, à signature de liste modifiée (date limite, objet, référence, lots, rectifie, annule) ou jamais lus → lots (numéro, intitulé, description, lieu, CPV), CPV principal, lieu principal NUTS, procédure, rectificatifs « Au lieu de / Lire » → ProfilMetier v2 inchangé → suivi SQLite générique. 45432100 = présélection serveur seulement (mesure d'utilité dans stats.mesure_45432100), le profil métier global reste inchangé. Vérification unitaire (criteres.referenceAWS, sans dates) des actives connues absentes. Jamais RC, DCE, question, dépôt, correspondance, notification, profil, entreprise, abonnements. Aucune fréquence de scan décidée."
+}

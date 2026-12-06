@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block titre %}Campagnes — AO-SCAN{% endblock %}
+{% block contenu %}
+<div class="page-entete"><div><h1>Campagnes</h1>
+<p class="sous-titre">Une campagne = un lancement de recherche sur les plateformes (bouton, ligne de commande, plus tard planificateur). Les scans réalisés avant l'application sont rattachés à des campagnes « scan CLI ».</p></div></div>
+{% if not campagnes %}<p class="vide">Aucune campagne.</p>{% else %}
+<div class="tableau-conteneur">
+<table class="tableau">
+  <thead><tr><th>#</th><th>Démarrée</th><th>État</th><th>Profil</th><th>Déclencheur</th><th>Plateformes</th><th class="num">Nouveaux</th><th class="num">Modifiés</th><th class="num">Identiques</th><th class="num">Clôturés</th><th class="num">Erreurs</th></tr></thead>
+  <tbody>
+  {% for c in campagnes %}{% set b = c.bilan or {} %}
+    <tr><td><a href="/campagnes/{{ c.id }}">#{{ c.id }}</a></td><td>{{ c.demarre_le|datetime }}</td><td><span class="badge {{ c.etat_classe }}">{{ c.etat_libelle }}</span></td>
+      <td>{{ c.profil or '—' }}</td><td>{{ c.declencheur_libelle }}</td><td>{{ c.plateformes_libelles }}</td>
+      <td class="num">{{ b.nouveaux|nombre }}</td><td class="num">{{ ((b.modifies or 0) + (b.reapparus or 0)) if b else '—' }}</td><td class="num">{{ b.identiques|nombre }}</td><td class="num">{{ b.clotures|nombre }}</td>
+      <td class="num">{% if c.nb_erreurs %}<span class="badge erreur">{{ c.nb_erreurs }}</span>{% else %}0{% endif %}</td></tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+{% endif %}
+{% endblock %}

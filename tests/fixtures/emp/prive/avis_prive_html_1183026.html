@@ -1,0 +1,2695 @@
+
+<style type="text/css">
+    .banner-email-duplicate {
+        position: relative;
+        background: #c9302c;
+        color: #ffffff;
+        padding: 14px 20px;
+        text-align: center;
+        font-size: 14px;
+        font-family: Arial, Helvetica, sans-serif;
+        letter-spacing: 0.2px;
+        box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+        z-index: 999;
+    }
+
+    .banner-email-duplicate a {
+        color: #ffffff;
+        text-decoration: underline;
+        font-weight: bold;
+    }
+
+    .banner-email-duplicate a:hover {
+        opacity: 0.85;
+    }
+
+    @media screen and (max-width: 640px) {
+        .banner-email-duplicate {
+            font-size: 13px;
+            padding: 12px 14px;
+        }
+    }
+</style>
+
+
+<style type="text/css">
+    .banner-switch-auth {
+        position: relative;
+        padding: 14px 20px;
+        text-align: center;
+        font-size: 14px;
+        font-family: Arial, Helvetica, sans-serif;
+        letter-spacing: 0.2px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+        z-index: 999;
+        color: #ffffff;
+    }
+
+    .banner-switch-auth-warning {
+        background: linear-gradient(135deg, #f0ad4e 0%, #ec971f 100%);
+    }
+
+    .banner-switch-auth-success {
+        background: linear-gradient(135deg, #5cb85c 0%, #449d44 100%);
+    }
+
+    .banner-switch-auth a {
+        color: #ffffff;
+        cursor: pointer;
+        border-radius: 3px;
+    }
+
+    .banner-switch-auth a:hover {
+        opacity: 0.92;
+        text-decoration: none;
+    }
+</style>
+
+    <div class="banner-switch-auth banner-switch-auth-warning">
+        Depuis le 24 juin 2026, un nouveau mode de connexion est en place.        <a href="/societe/index.php?rub=verify_auth_information">Merci de vérifier et de valider vos informations de connexion</a>
+    </div>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+
+        "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<HTML>
+
+<HEAD>
+
+    <TITLE>Espace entreprise</TITLE>
+
+
+
+    <!-- Google Tag Manager 2024 -->
+
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+
+                new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+
+            j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+
+            'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+
+        })(window,document,'script','dataLayer','GTM-P9XV86SX');</script>
+
+    <!-- End Google Tag Manager -->
+
+
+
+    <link rel="SHORTCUT ICON" href="/societe/images/dematis.ico"/>
+
+    <link rel="Stylesheet" type="text/css" href="/societe/common/list.css"/>
+
+    <script language="javascript" src="/societe/fonction/script_ent.js"></script>
+
+    <script language="javascript" src="/societe/fonction/script_ajax.js"></script>
+
+
+
+    <script type="text/javascript" src="/common/JQuery/js/jquery-1.5.1.min.js"></script>
+
+    <script type="text/javascript" src="/common/JQuery/js/jquery-ui-1.8.13.custom.min.js"></script>
+
+    <script type="text/javascript" src="/common/JQuery/js/jquery.ui.datepicker-fr.js"></script>
+
+    <link href="/common/JQuery/css/custom-theme/jquery-ui-1.8.13.custom.css" media="screen" rel="stylesheet"
+
+          type="text/css"/>
+
+    <link href='https://fonts.googleapis.com/css?family=Lato:400,700' rel='stylesheet' type='text/css'>
+
+    <script type="text/javascript" src="/common/JQuery/js/jquery.simpletooltip-min.js"></script>
+
+    <script type="text/javascript" src="/common/JQuery/js/jquery-validate/jquery.validate.js"></script>
+
+    <script type="text/javascript" src="/common/JQuery/js/jquery-validate/additional-methods.js"></script>
+
+    <script type="text/javascript" src="/common/JQuery/js/jquery-validate/localization/messages_fr.js"></script>
+
+    <script type="text/javascript" src="/common/JQuery/js/jquery.base64.js"></script>
+
+
+
+        <STYLE TYPE="text/css">
+
+        <!--
+
+        /*
+
+                   TD.rech {
+
+                       font-family:Arial; font-style:normal; font-size:11px; background-repeat:
+
+                   no-repeat;
+
+                   }
+
+                   */
+
+        -->
+
+    </STYLE>
+
+    
+
+</HEAD>
+
+
+
+<BODY LINK="333399" VLINK="333399" ALINK="333399"
+
+      style="width: 995px; height: 100%; margin: 0">
+
+<!-- Google Tag Manager (noscript) 2024 -->
+
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P9XV86SX"
+
+                  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+<!-- End Google Tag Manager (noscript) -->
+
+<script type='text/javascript' src='/common/wz_tooltip.js'></script>
+
+<script type="text/javascript">
+
+
+
+
+
+    $(document).ready(function () {
+
+
+
+
+
+        $("#fermerBannierePub").click(function () {
+
+            $.ajax({
+
+                type: "POST",
+
+                url: "/membre/common/ajaxSetInSessionFlagPubClose.php",
+
+                data: "idSociete=000000",
+
+                success: function () {
+
+                    $("#bannierePub").slideUp("slow");
+
+                }
+
+            });
+
+        });
+
+        $("#bannierePub").hide();
+
+
+
+        $("#fermerBannierePub2").click(function () {
+
+            $.ajax({
+
+                type: "POST",
+
+                url: "/membre/common/ajaxSetInSessionFlagPubClose2.php",
+
+                success: function () {
+
+                    $("#bannierePub2").slideUp("slow");
+
+                }
+
+            });
+
+        });
+
+        $("#bannierePub2").hide();
+
+
+
+        $('#bannierePub').slideDown('slow');
+
+        $('#bannierePub2').slideDown('slow');
+
+
+
+    });
+
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!--<div id="show_modal" style="width:95%;" title="IMPORTANT : Information" align="left">
+
+
+
+        <p style="font-weight: 400;font-family: 'Lato','Helvetica Neue',arial, sans-serif;line-height: 1.3;-webkit-font-smoothing: antialiased;color: #5e6c76;display: block;font-size: 17px;">
+
+
+
+            <br/><br/>Chers utilisateurs,<br><br>
+
+            <u>14/03/2021 - Incident OVH du 10 mars 2021</u> :<br>
+
+            A la suite de l'incendie ayant impacté notre hébergeur et l'accès à nos services, la plateforme est désormais opérationnelle.<br><br>
+
+
+
+            Les procédures sur lesquelles vous n'avez pas pu déposer vos offres ou candidatures du fait de l'indisponibilité de la plateforme ont
+
+            fait ou vont faire l'objet d'un prolongement de la date de remise des offres par les acheteurs.
+
+            Le cas échéant nous vous invitons à contacter directement l'acheteur ou à nous contacter via le tchat.<br><br>
+
+
+
+            Par précaution, si vous avez téléchargé un DCE au cours de la journée du 9 mars, nous vous invitons à réitérer cette opération et à vérifier les
+
+            dépôts que vous avez pu réaliser ce même jour.<br><br>
+
+
+
+            L'Equipe Dematis.
+
+        </p>
+
+    </div>
+
+
+
+    <script language="javascript">
+
+        $(document).ready(function () {
+
+            $("#show_modal").dialog({
+
+                modal: true,
+
+                resizable: false,
+
+                autoOpen: true,
+
+                width: 650,
+
+                height: 545,
+
+                open: function (event, ui) {
+
+                    $('.ui-widget-overlay').bind('click', function () {
+
+                        $("#show_modal").dialog('close');
+
+                    });
+
+                },
+
+                buttons: {
+
+                    "Fermer": function () {
+
+                        $(this).dialog("close");
+
+                    }
+
+                }
+
+            });
+
+        });
+
+    </script>-->
+
+    
+
+
+
+
+
+
+
+<TABLE WIDTH="995px" CELLPADDING="0" CELLSPACING="0" BORDER="0">
+
+    <TR>
+
+                <TD
+
+                BACKGROUND="/bandeau_partenaire_entreprise_49_125"
+
+                height="49" VALIGN="bottom" align="right">            <table>
+
+                <tr>
+
+                    <td style="color: #000000;">
+
+                                        <span
+
+                                                OnMouseOver="this.T_WIDTH=300;return escape('Vous pouvez modifier votre adresse e-mail depuis  la page <i>« Mon compte / Mes coordonnées »</i>.')">                                            Bienvenue
+
+                                              [NOM MASQUÉ]<b>[NOM MASQUÉ] [NOM MASQUÉ]</b> <b><font
+
+                                                        color="#3A8BCA">(email@masque.invalid)</font></b></span>
+
+
+
+                    </td>
+
+                </tr>
+
+            </table>
+
+
+
+        </TD>
+
+    </TR>
+
+    <TR>
+
+        <TD VALIGN="top"><!-- <img src="/societe/images/bandeau-entreprise49.jpg">-->
+
+                <style type="text/css">
+
+        .OKmenu {
+
+            font-family: Arial;
+
+            text-align: left;
+
+            font-size: 12px;
+
+            display: block;
+
+            width: 150px;
+
+            height: 20px;
+
+            padding-top: 8px;
+
+            padding-left: 10px;
+
+            margin-left: 0px;
+
+            color: #666666;
+
+            background-color: none;
+
+            text-decoration: none;
+
+            font-weight: bold;
+
+            border-bottom: 1px solid #DDDDDD;
+
+            border-left: 1px solid #FFFFFF;
+
+            border-right: 1px solid #FFFFFF;
+
+        }
+
+
+
+        .OKmenu:hover {
+
+            font-family: Arial;
+
+            text-align: left;
+
+            font-size: 12px;
+
+            display: block;
+
+            width: 150px;
+
+            height: 20px;
+
+            padding-top: 8px;
+
+            padding-left: 10px;
+
+            margin-left: 0px;
+
+            color: #000000;
+
+            background-color: #F2F2F2;
+
+            text-decoration: none;
+
+            font-weight: bold;
+
+            border-bottom: 1px solid #CCCCCC;
+
+            border-left: 1px solid #EEEEEE;
+
+            border-right: 1px solid #EEEEEE;
+
+        }
+
+
+
+        .profile-menu {
+
+            position: relative;
+
+            display: inline-block;
+
+        }
+
+
+
+        .profile-trigger {
+
+            cursor: pointer;
+
+            padding: 4px 10px;
+
+            background: #fff;
+
+
+
+            border-left: 1px solid #d8e3ec;
+
+            border-bottom: 1px solid #d8e3ec;
+
+            border-top: 0;
+
+            border-right: 0;
+
+
+
+            border-radius: 0 0 0 18px;
+
+        }
+
+
+
+        .profile-trigger img {
+
+            max-width: 20px;
+
+            vertical-align: middle;
+
+        }
+
+
+
+        .profile-chevron {
+
+            display: inline-block;
+
+            width: 0;
+
+            height: 0;
+
+            margin-left: 6px;
+
+            vertical-align: middle;
+
+            border-left: 4px solid transparent;
+
+            border-right: 4px solid transparent;
+
+            border-top: 5px solid #3a8bca;
+
+        }
+
+
+
+        .profile-dropdown {
+
+            display: none;
+
+            position: absolute;
+
+            right: 0;
+
+            top: 100%;
+
+            background: #ffffff;
+
+            border: 1px solid #e5eaf0;
+
+            border-radius: 10px;
+
+            min-width: 210px;
+
+            z-index: 9999;
+
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+
+            overflow: hidden;
+
+        }
+
+
+
+        .profile-menu:hover .profile-dropdown {
+
+            display: block;
+
+        }
+
+
+
+        .profile-dropdown a {
+
+            display: block;
+
+            padding: 11px 14px;
+
+            color: #263238;
+
+            text-decoration: none;
+
+            text-align: left;
+
+            font-size: 12px;
+
+            font-weight: 600;
+
+            background: #ffffff;
+
+        }
+
+
+
+        .profile-dropdown a:hover {
+
+            background: #f4f8fb;
+
+            color: #3a8bca;
+
+        }
+
+
+
+        .logout-button-field {
+
+            color: #d64545 !important;
+
+            border-top: 1px solid #eef2f5;
+
+        }
+
+
+
+        .environment-popup {
+
+            display: none;
+
+            position: absolute;
+
+            right: 0;
+
+            top: 42px;
+
+            width: 390px;
+
+            background: #ffffff;
+
+            border: 1px solid #e5eaf0;
+
+            border-radius: 14px;
+
+            z-index: 10000;
+
+            box-shadow: 0 18px 45px rgba(0, 0, 0, 0.18);
+
+            text-align: left;
+
+            overflow: hidden;
+
+        }
+
+
+
+        .environment-popup-header {
+
+            background: #3a8bca;
+
+            color: #ffffff;
+
+            padding: 14px 16px;
+
+            font-weight: bold;
+
+            font-size: 14px;
+
+        }
+
+
+
+        .environment-close {
+
+            float: right;
+
+            color: #ffffff;
+
+            text-decoration: none;
+
+            font-weight: bold;
+
+            font-size: 13px;
+
+            line-height: 18px;
+
+            width: 22px;
+
+            height: 22px;
+
+            text-align: center;
+
+            border-radius: 50%;
+
+            background: rgba(255, 255, 255, 0.18);
+
+        }
+
+
+
+        .environment-close:hover {
+
+            color: #ffffff !important;
+
+            background: rgba(255, 255, 255, 0.30);
+
+            text-decoration: none;
+
+        }
+
+
+
+        .environment-popup-body {
+
+            padding: 12px;
+
+            background: #f7f9fb;
+
+        }
+
+
+
+        .environment-card {
+
+            display: flex;
+
+            align-items: center;
+
+            padding: 12px;
+
+            border: 1px solid #e7edf3;
+
+            border-radius: 10px;
+
+            margin-bottom: 10px;
+
+            color: #263238;
+
+            text-decoration: none;
+
+            background: #ffffff;
+
+        }
+
+
+
+        .environment-card:hover {
+
+            background: #f4f8fb;
+
+            border-color: #c9ddea;
+
+            text-decoration: none;
+
+        }
+
+
+
+        .environment-icon {
+
+            width: 30px;
+
+            height: 30px;
+
+            vertical-align: top;
+
+            margin-right: 10px;
+
+        }
+
+
+
+        .environment-info {
+
+            display: inline-block;
+
+            width: 310px;
+
+        }
+
+
+
+        .environment-partner {
+
+            display: block;
+
+            font-weight: bold;
+
+            color: #263238;
+
+            font-size: 13px;
+
+        }
+
+
+
+        .environment-societe {
+
+            display: block;
+
+            color: #5d6d7e;
+
+            font-size: 12px;
+
+            margin-top: 3px;
+
+        }
+
+
+
+        .environment-id {
+
+            display: block;
+
+            color: #8a99a8;
+
+            font-size: 11px;
+
+            margin-top: 5px;
+
+        }
+
+    </style>
+
+
+
+    <TABLE CELLPADDING="0" CELLSPACING="0" background="/societe/images/fond_titre_menu.jpg" height="24" style="width: 995px; border-bottom: 1px solid #AAAAAA;" BORDER="0">
+
+        <TR>
+
+            <TD WIDTH="90px" style="border-right:1px solid #EEEEEE;padding-left:4px"><table cellpadding=0 cellspacing=0 border=0 height=19 width=81 onmouseover="this.background='/societe/images/bouton_a.png'" onmouseout="this.background=''"><tr><td>&nbsp;</td><td align=right><img src='/societe/images/accueil-a.png' border="0"></td><td>&nbsp;</td><td align='center' ><A border=0 class="connect_from_md5" connect_from_md5_url="index.php?rub=rech_complete" HREF="index.php?rub=rech_complete" style="color:#003399;font-weight:bold; text-decoration:none">&nbsp;ACCUEIL</A></td></tr></table></TD><TD WIDTH="145px" style="border-right:1px solid #EEEEEE;"><A border="0" CLASS="catmenu connect_from_md5" connect_from_md5_url="index.php?rub=moncompte" HREF="./index.php?rub=moncompte" onMouseOver="this.T_BGCOLOR='#FFFFFF';this.T_BORDERWIDTH=0;this.T_STICKY=true;this.T_FIX = [90, 74];this.T_WIDTH=158;return escape('<table cellpadding=\'0\' cellspacing=\'0\' border=\'0\' bgcolor=\'\' background=\'/societe/images/fond_menu.jpg\' width=\'150\'><tr><td><A connect_from_md5_url=\'index.php?rub=profil\' class=\'OKmenu connect_from_md5\' HREF=\'./index.php?rub=profil\'>Mes coordonnées</A></td></tr><tr><td><A class=\'OKmenu\' HREF=\'./index.php?rub=fiche\'>Ma fiche annuaire</A></td></tr><tr><td><A class=\'OKmenu\' HREF=\'./index.php?rub=certificat\'>Certificat</A></td></tr><tr><td><A connect_from_md5_url=\'index.php?rub=historique\' class=\'OKmenu connect_from_md5\' HREF=\'./index.php?rub=historique\'>Historique</A></td></tr><tr><td><A connect_from_md5_url=\'index.php?rub=historiqueConnexions\' class=\'OKmenu connect_from_md5\' HREF=\'./index.php?rub=HistoriqueConnexions\'>Historique de connexions</A></td></tr></table>');"><img src=/societe/images/puce1.png border='0'>&nbsp;MON COMPTE</A></TD><TD WIDTH="160px" style="border-right:1px solid #EEEEEE;"><A border="0" connect_from_md5_url="index.php?rub=menumesdocuments" CLASS="catmenu connect_from_md5" HREF="./index.php?rub=menumesdocuments" onMouseOver="this.T_BGCOLOR='#FFFFFF';this.T_BORDERWIDTH=0;this.T_STICKY=true;this.T_FIX = [222, 74];this.T_WIDTH=158;return escape('<table cellpadding=\'0\' cellspacing=\'0\' border=\'0\' bgcolor=\'\' background=\'/societe/images/fond_menu.jpg\' width=\'150\'><tr><td><A connect_from_md5_url=\'index.php?rub=formulaire\' class=\'OKmenu connect_from_md5\' HREF=\'./index.php?rub=formulaire\'>Mes formulaires</A></td></tr><tr><td><A connect_from_md5_url=\'index.php?rub=mes_attestations\' class=\'OKmenu connect_from_md5\' HREF=\'./index.php?rub=mes_attestations\'>Mes attestations</A></td></tr><tr><td><A connect_from_md5_url=\'index.php?rub=autres_documents\' class=\'OKmenu connect_from_md5\' HREF=\'./index.php?rub=autres_documents\'>Autres documents</A></td></tr></table>');"><img src=/societe/images/puce1.png border='0'>&nbsp;MES DOCUMENTS</A></TD><TD WIDTH="175px" style="border-right:1px solid #EEEEEE;"><A border="0" connect_from_md5_url="index.php?rub=menumesconcurrents" CLASS="catmenu connect_from_md5" HREF="./index.php?rub=menumesconcurrents" onMouseOver=";this.T_BGCOLOR='#FFFFFF';this.T_BORDERWIDTH=0;this.T_STICKY=true;this.T_FIX = [382, 74];this.T_WIDTH=158;return escape('<table cellpadding=\'0\' cellspacing=\'0\' border=\'0\' bgcolor=\'\' background=\'/societe/images/fond_menu.jpg\' width=\'150\'><tr><td><A connect_from_md5_url=\'index.php?rub=mes_concurrents_par_mots_cles\' class=\'OKmenu connect_from_md5\' HREF=\'./index.php?rub=mes_concurrents_par_mots_cles\'>Triés par mot clés</A></td></tr><tr><td><A connect_from_md5_url=\'index.php?rub=mes_concurrents_par_concurrents\' class=\'OKmenu connect_from_md5\' HREF=\'./index.php?rub=mes_concurrents_par_concurrents\'>Triés par attributaire</A></td></tr></table>');"><img src=/societe/images/puce1.png border='0'>&nbsp;MES CONCURRENTS</A></TD><TD WIDTH="70px" style="border-right:1px solid #EEEEEE;"><A border="0" connect_from_md5_url="index.php?rub=aide" CLASS="catmenu connect_from_md5" HREF="./index.php?rub=aide" onMouseOver="this.T_BGCOLOR='#FFFFFF';this.T_BORDERWIDTH=0;this.T_STICKY=true;this.T_FIX = [558, 74];this.T_WIDTH=158;return escape('<table cellpadding=\'0\' cellspacing=\'0\' border=\'0\' bgcolor=\'\' background=\'/societe/images/fond_menu.jpg\' width=\'150\'><tr><td><A connect_from_md5_url=\'index.php?rub=autoTest\' class=\'OKmenu connect_from_md5\' HREF=\'./index.php?rub=autoTest\'>Prérequis</A></td></tr><tr><td><A connect_from_md5_url=\'index.php?rub=faq\' class=\'OKmenu connect_from_md5\' HREF=\'./index.php?rub=faq\'>Questions fréquentes</A></td></tr><tr><td><A connect_from_md5_url=\'index.php?rub=tutoriel\' class=\'OKmenu connect_from_md5\' HREF=\'./index.php?rub=tutoriel\'>Tutoriels vidéo</A></td></tr><tr><td><A connect_from_md5_url=\'index.php?rub=guide\' class=\'OKmenu connect_from_md5\' HREF=\'./index.php?rub=guide\'>Guides</A></td></tr><tr><td><A connect_from_md5_url=\'index.php?rub=logiciels\' class=\'OKmenu connect_from_md5\' HREF=\'./index.php?rub=logiciels\'>Logiciels</A></td></tr><tr><td><A connect_from_md5_url=\'index.php?rub=parrainer_ami\' class=\'OKmenu connect_from_md5\' HREF=\'./index.php?rub=parrainer_ami\'>Parrainer un ami</A></td></tr></table>');"><img src=/societe/images/puce1.png border='0'>&nbsp;AIDE</A></TD>                <TD WIDTH="15px" style="border-right:1px solid #EEEEEE;text-align: center">
+
+                    <a style="float:left;margin-left: 10px;text-decoration: none" href="./index.php?rub=centre_messagerie">
+
+                                                    <img border="0" src="/common/centre_messagerie/images/enveloppe_vide.gif" style="float:right;margin-right:10px" />
+
+                            </a>
+
+                </td>
+
+                
+
+            <TD VALIGN="middle" width="160px" align="center">
+
+                                </TD>
+
+
+
+
+
+            <TD VALIGN="middle" align="center" width="200px">
+
+                <table cellpadding="0" cellspacing="0" border="0" width="100%">
+
+                    <tr>
+
+                        <td>&nbsp;</td>
+
+                        <td style="text-align: left;color: #000000;">
+
+                            <b>18/09/2026 - 22:56</b>
+
+                        </td>
+
+
+
+                        <td style="position: relative; text-align: end;">
+
+                            <div class="profile-menu">
+
+                                <div class="profile-trigger">
+
+                                    <img src="/societe/images/profil_user.png" border="0" style="vertical-align:middle;">
+
+                                    <span class="profile-chevron"></span>
+
+                                </div>
+
+
+
+                                <div class="profile-dropdown">
+
+                                    <a href="javascript:void(0);" id="change-environment-link" style="display:none;" onclick="return showEnvironmentPopup();">
+
+                                        Changer d'environnement
+
+                                    </a>
+
+
+
+                                    <a class="logout-button-field" href="?delog=1" >
+
+                                        Se déconnecter
+
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+
+
+                            <div id="environment-popup" class="environment-popup" style="display:none;">
+
+                                <div class="environment-popup-header">
+
+                                    <span>Changer d'environnement</span>
+
+                                    <a href="javascript:void(0);" onclick="return closeEnvironmentPopup();" class="environment-close">X</a>
+
+                                </div>
+
+
+
+                                <div class="environment-popup-body" id="environment-popup-body">
+
+                                    <div class="environment-loading">Chargement...</div>
+
+                                </div>
+
+                            </div>
+
+                        </td>
+
+                    </tr>
+
+                </table>
+
+            </TD>
+
+        </TR>
+
+    </TABLE>
+
+    <div style="float: right"></div>
+
+<script type="text/javascript">
+
+    var environmentsLoaded = false;
+
+
+
+    function loadAvailableEnvironments() {
+
+        var xhr;
+
+
+
+        if (window.XMLHttpRequest) {
+
+            xhr = new XMLHttpRequest();
+
+        } else {
+
+            xhr = new ActiveXObject('Microsoft.XMLHTTP');
+
+        }
+
+
+
+        xhr.onreadystatechange = function () {
+
+            if (xhr.readyState === 4 && xhr.status === 200) {
+
+                var body = document.getElementById('environment-popup-body');
+
+                var link = document.getElementById('change-environment-link');
+
+
+
+                if (!body || !link) {
+
+                    return;
+
+                }
+
+
+
+                if (xhr.responseText && xhr.responseText !== 'EMPTY') {
+
+                    body.innerHTML = xhr.responseText;
+
+                    link.style.display = 'block';
+
+                    environmentsLoaded = true;
+
+                } else {
+
+                    link.style.display = 'none';
+
+                }
+
+            }
+
+        };
+
+
+
+        xhr.open('GET', '/societe/include/available_environments.php', true);
+
+        xhr.send(null);
+
+    }
+
+
+
+    function showEnvironmentPopup() {
+
+        var popup = document.getElementById('environment-popup');
+
+
+
+        if (!popup) {
+
+            return false;
+
+        }
+
+
+
+        popup.style.display = 'block';
+
+
+
+        return false;
+
+    }
+
+
+
+    function closeEnvironmentPopup() {
+
+        var popup = document.getElementById('environment-popup');
+
+
+
+        if (!popup) {
+
+            return false;
+
+        }
+
+
+
+        popup.style.display = 'none';
+
+
+
+        return false;
+
+    }
+
+
+
+    if (window.addEventListener) {
+
+        window.addEventListener('load', loadAvailableEnvironments, false);
+
+    } else if (window.attachEvent) {
+
+        window.attachEvent('onload', loadAvailableEnvironments);
+
+    } else {
+
+        window.onload = loadAvailableEnvironments;
+
+    }
+
+</script>
+
+</TD>
+
+    </TR>
+
+</TABLE>
+
+
+
+
+
+
+
+<!--  PUB  -->
+
+
+
+
+
+<TABLE style="width: 995px;position: relative;" BORDER="0">
+
+    <TR>
+
+        <TD>
+
+
+
+<table width="995px" border="0" cellspacing="0" cellpadding="0">
+
+        <tr>
+
+        <td height="26">
+
+                        <img  src="/images/puce_offre.gif">
+
+            <A
+
+                href="#"
+
+                onclick="javascript:window.open('archives_news.php', null, 'toolbar=0,scrollbars=1,location=0,statusbar=0,menubar=0,resizable=1,width=600,height=300,left=250,top=130');"
+
+                onMouseOver="this.T_WIDTH = 170;
+
+                        return escape('Toutes les dernières actualités et fonctionalités liées au site')">
+
+                    <font color="red"><b>Report : Nouveau mode de connexion à partir du 3 juin 2026</b></font>            </A>
+
+                        <BR><img  src="/images/puce_offre.gif"><A href="boncommande/Presentation-E-marchespublics.pdf" target="_blank">Télécharger la documentation</A>
+
+            <!--
+
+            BL 196
+
+            Supprimer le bon de commande veille qui est sur cette page détinitivement.
+
+            /societe/index.php?rub=alertes_valide&id_veille=####
+
+            RLE
+
+            Done
+
+            -->
+
+
+
+            <!--ENLEVER LA CONDITION QUI EMPECHE AFFICHAGE DU LIEN VEILLE ELARGIE-->
+
+            
+
+            <br><br>
+
+        </td>
+
+        <td align="right" valign="top" style="padding-right:6px; color: #21459A; font-size:12px;">
+
+                        <span style="font-weight:bold;color:green">Identifiant EMP: ######</span>
+
+                    </td>
+
+    </tr>
+
+</table>
+
+
+
+
+
+<script language="javascript">
+
+    function selection_puce(choix, puce_selection)
+
+    {
+
+        if (choix == 'recherche_manuel')
+
+        {
+
+            var array = new Array("text_tout", "text_travau", "text_fourniture", "text_service");
+
+            var add = array.length;
+
+        }
+
+        if (choix == '1')
+
+        {
+
+            var array = new Array("p_encours", "p_terminees", "p_supprimees");
+
+            var add = array.length;
+
+        }
+
+        if (choix == '2')
+
+        {
+
+            var array = new Array("c_parution", "c_departement", "c_source");
+
+            var add = array.length;
+
+        }
+
+
+
+
+
+        for (var i = 0; i < add; i++)
+
+        {
+
+            valeur = array[i];
+
+            if (valeur != puce_selection)
+
+            {
+
+                document.getElementById(valeur).style.color = '#0033CC';
+
+                document.getElementById(valeur).style.fontWeight = '';
+
+                document.getElementById(valeur).style.textDecoration = 'none';
+
+            } else
+
+            {
+
+                document.getElementById(valeur).style.textDecoration = 'underline';
+
+                document.getElementById(valeur).style.color = '#0033CC';
+
+                document.getElementById(valeur).style.fontWeight = 'bold';
+
+            }
+
+        }
+
+    }
+
+
+
+    function charge(valeur)
+
+    {
+
+        if (valeur == 1)
+
+        {
+
+            document.getElementById('chargement').innerHTML = '<img src="/societe/images/ajax-loader.gif" style="border:1px solid #999999">';
+
+        } else
+
+        {
+
+            document.getElementById('chargement').innerHTML = '';
+
+        }
+
+        document.getElementById('chargement').innerHTML = '';
+
+    }
+
+</script>
+
+
+
+<script language="javascript">
+
+    moisX = ["", "Janvier", "Fevrier", "Mars", "Avril", "Mai", "Juin", "Juillet", "Aout", "Septembre", "Octobre", "Novembre", "Decembre"];
+
+    JourM = ["Di", "Lu", "Ma", "Me", "Je", "Ve", "Sa"];
+
+
+
+    var fermable_microcal = true;
+
+    var select_old = null;
+
+
+
+    var startWeek = 0;//debut de la semaine 0=dim,1=lun,...
+
+    var jourPause = {0: true, 6: true}; //jour de pause de la semaine
+
+    var jourFeriee = {"1-1": "jour an", "1-5": "fête du travail", "8-5": "armistice", "14-7": "fête nationale", "15-8": "ascencion", "1-11": "armistice", "11-11": "toussain", "25-12": "noel"};
+
+
+
+    //structure la date
+
+    function strucDate(dateX)
+
+    {
+
+        return {"pos": dateX.getDay(), "jour": dateX.getDate(), "mois": dateX.getMonth() + 1, "annee": dateX.getFullYear()};
+
+    }
+
+
+
+
+
+    var dateS = strucDate(new Date());//date Selectionné
+
+    var dnow = strucDate(new Date());//date actuelle
+
+
+
+
+
+    //retourne le ième jour du 1er du mois
+
+    function premJourMois(mois, annee)
+
+    {
+
+        return (new Date(annee, mois - 1, 1).getDay());
+
+    }
+
+    //retourne le jour max du mois
+
+    function JmaxMois(mois, annee)
+
+    {
+
+        return (new Date(annee, mois, 0).getDate());
+
+    }
+
+
+
+
+
+    /* Test une date si elle est correct...spécial killer*/
+
+    function testTypeDate(dateEntree)
+
+    {
+
+        tst = false;
+
+        try
+
+        {
+
+            rc = dateEntree.split("/");
+
+            nd = new Date(rc[2], (rc[1] - 1), rc[0]);
+
+            tst = (rc[2] > 1800 && rc[2] < 2200 && rc[2] == nd.getFullYear() && rc[1] == (nd.getMonth() + 1) && rc[0] == nd.getDate());
+
+        } catch (e) {
+
+        }
+
+        return tst;
+
+    }
+
+
+
+    //selection de la zone avec la souris
+
+    function choix(koi, code)
+
+    {
+
+        if (code)
+
+        {
+
+            select_old = koi.style.background;
+
+            koi.style.background = '#c0c0FF';
+
+        } else
+
+        {
+
+            koi.style.background = select_old;
+
+        }
+
+    }
+
+
+
+
+
+    function testTravail(oldX, xx, jj, mm, aa)
+
+    {
+
+        styleX = "font-family:Tahoma;font-size:10px;text-align:center;";
+
+        styleX += (oldX) ? "" : "color:#e0e0e0;";
+
+        styleX += "cursor:pointer;border-right:1px #e0e0e0 solid;border-bottom:1px #e0e0e0 solid;";
+
+        if (jourPause[xx] || jourFeriee[jj + "-" + mm] != null)
+
+            styleX += "background:#f0f0f0;";
+
+        if (jj == dnow.jour && mm == dnow.mois && aa == dnow.annee)
+
+            styleX += "border:1px red solid;";
+
+        return styleX;
+
+    }
+
+
+
+    //test si année bissextile
+
+    function bissextile(annee) {
+
+        return (annee % 4 == 0 && annee % 100 != 0 || annee % 400 == 0);
+
+    }
+
+
+
+    //Retourne le nombre de jour depuis le 1er janvier (num de semaine)
+
+    function nbJAnnee(dateX) {
+
+        var nb_mois = [, 0, 31, 59, 90, 120, 151, 181, 212, 243, 273, 304, 334];
+
+        j = dateX.jour;
+
+        m = dateX.mois;
+
+        a = dateX.annee;
+
+        nb = nb_mois[m] + j - 1;
+
+        if (bissextile(a) && m > 2)
+
+            nb++;
+
+        return nb;
+
+    }
+
+
+
+    //affiche le calendrier
+
+    function view_microcal(actif, ki, source, mxS, axS)
+
+    {
+
+
+
+
+
+        if (actif)
+
+        {
+
+            //decalage du mois su on clique sur -/+
+
+            if (mxS != -1)
+
+            {
+
+                clearTimeout(cc);
+
+                document.getElementById(ki).focus();
+
+                fermable_microcal = true;
+
+                dateS.mois = mxS;
+
+                dateS.annee = axS;
+
+                if (dateS.mois < 1) {
+
+                    dateS.annee--;
+
+                    dateS.mois += 12;
+
+                }
+
+                if (dateS.mois > 12) {
+
+                    dateS.annee++;
+
+                    dateS.mois -= 12;
+
+                }
+
+            }
+
+            //init
+
+            Dstart = (premJourMois(dateS.mois, dateS.annee) + 7 - startWeek) % 7;
+
+            jmaxi = JmaxMois(dateS.mois, dateS.annee);
+
+            jmaxiAvant = JmaxMois((dateS.mois - 1), dateS.annee);
+
+            //si on veux ajouter le numero de la semaine ...
+
+            //idxWeek=parseInt(nbJAnnee(strucDate(new Date(dateS.mois+'-01-'+dateS.annee)))/7,10)+1;
+
+
+
+            ymaxi = parseInt((jmaxi + Dstart + 1) / 7, 10);
+
+
+
+            //generation du tableau
+
+            //--entête
+
+            htm = "<table width='160' style='border:1px solid #555555'><tr style='font-size:10px;font-family:Tahoma;text-align:center;'>";
+
+            htm += "<td style='cursor:pointer;' onclick=\"view_microcal(true,'" + ki + "','" + source + "'," + (dateS.mois - 1) + "," + dateS.annee + ");\">-</td>";
+
+            htm += "<td colspan='5'> <b> " + moisX[dateS.mois] + "</b>&nbsp;" + dateS.annee + "</td>";
+
+            htm += "<td style='cursor:hand;' onclick=\"view_microcal(true,'" + ki + "','" + source + "'," + (dateS.mois + 1) + "," + dateS.annee + ")\">+</td></tr>";
+
+            //--corps
+
+            htm += "<tr>";
+
+            //affichage des jours DLMMJVS
+
+            for (x = 0; x < 7; x++)
+
+                htm += "<td style='font-size:10px;font-family:Tahoma;'><b>" + JourM[(x + startWeek) % 7] + "</b></td>";
+
+            htm += "</tr>"
+
+
+
+
+
+            //------------------------
+
+            for (y = 0; y <= ymaxi; y++)
+
+            {
+
+                htm += "<tr>";
+
+                for (x = 0; x < 7; x++)
+
+                {
+
+                    idxP = y * 7 + x - Dstart + 1; //numero du jour
+
+                    aa = dateS.annee;
+
+                    xx = (x + startWeek) % 7;
+
+                    //jour du mois précedent
+
+                    if (idxP <= 0)
+
+                    {
+
+                        jj = idxP + jmaxiAvant;
+
+                        mm = dateS.mois - 1;
+
+                        if (mm == 0)
+
+                        {
+
+                            mm = 12;
+
+                            aa--;
+
+                        }
+
+                        htm += "<td style='" + testTravail(false, xx, jj, mm, aa) + "' onmouseover='choix(this,true)' onmouseout='choix(this,false)' onclick=\"" + ki + ".value='" + ((jj < 10) ? "0" : "") + jj + "/" + ((mm < 10) ? "0" : "") + mm + "/" + aa + "';" + ki + ".style.color='black';\">" + jj + "</td>";
+
+                    } else if (idxP > jmaxi) //jour du mois suivant
+
+                    {
+
+                        jj = idxP - jmaxi;
+
+                        mm = dateS.mois + 1;
+
+                        if (mm == 13)
+
+                        {
+
+                            mm = 1;
+
+                            aa++;
+
+                        }
+
+
+
+                        htm += "<td style='" + testTravail(false, xx, jj, mm, aa) + "' onmouseover='choix(this,true)' onmouseout='choix(this,false)' onclick=\"document.getElementById('" + ki + "').value='" + ((jj < 10) ? "0" : "") + jj + "/" + ((mm < 10) ? "0" : "") + mm + "/" + aa + "';document.getElementById('" + ki + "').style.color='black';\">" + jj + "</td>";
+
+                    } else //jour du mois en cours
+
+                    {
+
+                        jj = idxP;
+
+                        mm = dateS.mois;
+
+                        htm += "<td style='" + testTravail(true, xx, jj, mm, aa) + "' onmouseover='choix(this,true)' onmouseout='choix(this,false)' onclick=\"document.getElementById('" + ki + "').value='" + ((jj < 10) ? "0" : "") + jj + "/" + ((mm < 10) ? "0" : "") + mm + "/" + aa + "';document.getElementById('" + ki + "').style.color='black';\">" + jj + "</td>";
+
+                    }
+
+                }
+
+                htm += "</tr>"
+
+            }//-------------------------
+
+            htm += "</table>"
+
+            //affiche le tableau
+
+            document.getElementById(source).innerHTML = htm;
+
+            document.getElementById(source).style.visibility = "";
+
+        } else
+
+        {
+
+            //ferme le calendrier
+
+            if (fermable_microcal)
+
+                cc = setTimeout("document.getElementById('" + source + "').style.visibility='hidden'", 500);
+
+        }
+
+    }
+
+
+
+</script>
+
+
+
+
+
+
+
+<script language="javascript">
+
+    $(document).ready(function () {
+
+        var id_partenaire = 49;
+
+        var pref_height = 'auto';
+
+        if (id_partenaire != 101)
+
+            pref_height = 'auto';
+
+
+
+        //JQuery_1_8_13
+
+                $("#connexion_dialog").dialog({
+
+            modal: true,
+
+            resizable: false,
+
+            autoOpen: false,
+
+            width: 550,
+
+            height: pref_height,
+
+            buttons: {
+
+                Fermer: function () {
+
+                    $(this).dialog("close");
+
+                }
+
+            }
+
+        });
+
+        $('.ui-dialog-title-connexion_dialog').css('font-size', 13);
+
+        $('.ui-dialog-content').css('font-size', 13);
+
+
+
+        
+
+            });
+
+
+
+</script>
+
+
+
+<style>
+
+    #connexion_dialog {
+
+        text-align: center;
+
+        padding: 25px 30px !important;
+
+    }
+
+
+
+    #connexion_dialog .connexion-message {
+
+        font-size: 15px;
+
+        line-height: 22px;
+
+        color: #444;
+
+        margin-bottom: 25px;
+
+    }
+
+
+
+    #connexion_dialog .connexion-button {
+
+        display: inline-block;
+
+        padding: 10px 24px;
+
+        background: #b63827;
+
+        color: #fff;
+
+        font-size: 14px;
+
+        font-weight: bold;
+
+        text-decoration: none;
+
+        border-radius: 4px;
+
+    }
+
+
+
+    #connexion_dialog .connexion-button:hover {
+
+        background: #922d20;
+
+        color: #fff;
+
+    }
+
+</style>
+
+
+
+<div id="connexion_dialog" title="Accès aux fonctionnalités avancées" style="display:none">
+
+
+
+    <div class="connexion-message">
+
+        Pour accéder aux fonctionnalités avancées,<br />
+
+        connectez-vous à votre espace privatif sécurisé.
+
+    </div>
+
+
+
+    <a id="connexion_new_auth"
+
+       class="connexion-button"
+
+       href="/acces_membre_entreprise"
+
+       target="_blank">
+
+        Me connecter
+
+    </a>
+
+
+
+</div>
+
+
+
+<table cellpadding="0" cellspacing="0" border="0">
+
+    <tr>
+
+        <td id="onglet_recherche_complete" connect_from_md5_url="index.php?rub=rech_complete" class="connect_from_md5 onglet_blanc" height="37" width="104" align="center" onclick="document.location.href='index.php?rub=rech_complete'">Recherche manuelle</td>
+
+            
+
+        <td style="" id="onglet_profil_veille" connect_from_md5_url="index.php?rub=profil_veille" class="connect_from_md5 onglet_blanc" width="104" align="center" onclick="document.location.href='index.php?rub=profil_veille'">Mon profil de veille</td>
+
+
+
+        <td id="onglet_veille_flash" connect_from_md5_url="index.php?rub=rech_auto" class="connect_from_md5 onglet_ciel" width="104" align="center" onclick="document.location.href='index.php?rub=rech_auto'">Recherche automatique</td>
+
+        <td id="onglet_alerte_recues" connect_from_md5_url="index.php?rub=alertes_recues" class="connect_from_md5 onglet_blanc" width="104" align="center" onclick="document.location.href='index.php?rub=alertes_recues'">Mes alertes reçues</td>
+
+
+
+        <td id="onglet_selection_marches" connect_from_md5_url="index.php?rub=mes_marches&r=4" class="connect_from_md5 onglet_blanc" width="104" align="center" onclick="document.location.href='index.php?rub=mes_marches&r=4'">Mes favoris</td>
+
+                <td id="onglet_accords_cadres" connect_from_md5_url="index.php?rub=accord_cadre" class="connect_from_md5 onglet_blanc" width="104"align="center" onclick="document.location.href='index.php?rub=accord_cadre'">Mes procédures<br />spécifiques</td>
+
+
+
+                    <!-- ONGLET COFFRE-ATTESTATIONS -->
+
+            <td id="onglet_coffre_attestations" connect_from_md5_url="index.php?rub=coffre_attestations" class="connect_from_md5
+
+                onglet_blanc" width="104" align="center"
+
+                onclick="document.location.href='index.php?rub=coffre_attestations'">
+
+                Coffre<br>Attestations
+
+            </td>
+
+                    <td><input type="hidden" style="width:30px" id="readyState" value="2" /><div id="chargement" style="overflow:scroll;display:none">---</div></td>
+
+    </tr>
+
+</table>
+
+
+
+
+
+<div class="bandeau_ciel" style="height: 14px;"></div>
+
+<script>
+
+
+
+                       $(document).ready(function () {
+
+                           $('#loadingBdc').hide();
+
+                           $('#bdc').click(function () {
+
+
+
+                               // Afficher le loading, puis le cacher au bout de 5 scdes.
+
+                               $('#loadingBdc').show();
+
+                               setTimeout(function () {
+
+                                   $('#loadingBdc').hide();
+
+                               }, 4000);
+
+
+
+                               // Disable le bouton de téléchargement du BC, pendant 5 scdes.
+
+                               $('#bdc').hide();
+
+                               setTimeout(function () {
+
+                                   $('#bdc').show();
+
+                               }, 4000);
+
+
+
+                           });
+
+                       });
+
+
+
+</script>
+
+
+<table border="0" cellspacing="0" cellpadding="0" width="80%" style="padding-left:8px">
+							<TR>
+								<td><BR>
+									<div style="width:100%; border-bottom:1px solid #CC0000; padding:2px"><img src="/societe/images/puce_tri.png" /> <b style="color:#003399;font-size:13px">&nbsp;Avis de publicité :</b><BR><BR></div></td>
+							</tr>
+							<tr>
+								<TD><table border='0' cellspacing='5' cellpadding='0' width='100%' style='padding-top:5px;'><tr><td><input type='button' value='<< Retour' onclick='history.go(-1);'></td><td align='right'><a href="#" onClick = "window.open('memo_pop.php?id_avis=1183026','Commentaire','height=350px,width=490px');this.src='https://private.e-marchespublics.com/societe/images/logo_memo2.gif'">Mémo</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="avis_1183026.html?ong=auto">Avis</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style="color: #999999">Questions&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span><a href="index.php?ong=auto&avis=1183026&rub=formulaire">Formulaires</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="index.php?ong=auto&avis=1183026&rub=journal">Historique</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+	</td></tr></table>
+	<!--startprint--><BR><TABLE WIDTH="100%" CELLPADDING=2 CELLSPACING=0 BORDER=0>
+							<TR><TD class="titre_AAPC" width='220'>Objet du marché</TD><TD COLSPAN=6 class="titre_AAPC"><B>Le Tout Lyon - Departement de la savoie : Travaux de restructuration du college de bissy a chambery (73) - lot 17 chapes - carrelage - faïence</B></TD></TR><TR class="color_AAPC"><TD>Type procédure</TD><TD COLSPAN=6>Avis d'appel public à concurrence (Proc.Adapt.)</TD></TR><TR><TD>Référence</TD><TD COLSPAN=6></TD></TR><TR class="color_AAPC"><TD>Identifiant système</TD><TD COLSPAN=6>1183026</TD></TR><TR><TD>Catégorie</TD><TD COLSPAN=6>Travaux</TD></TR><TR class="color_AAPC"><TD VALIGN=TOP>Date envoi publication</TD><TD COLSPAN=4>17/09/2026</TD><TD COLSPAN=2>Source : https://sudest-marchespublics.com</TD></TR><TR><TD HEIGHT=15 COLSPAN=4>&nbsp;</TD></TR><TR><TD colspan="7"></td></tr><TR><TD class="titre_AAPC" colspan="7">Annonce<div style='float:right;cursor:pointer' id='forward'>&nbsp;&nbsp;&nbsp;<img style='margin-top:10px;width:30px' src='/common/images/sendmail_icon.png'/></div><div style='float:right' onmouseover="Tip('Fonctionnalité réservée aux abonnés')"  onmouseout='UnTip() '>&nbsp;&nbsp;&nbsp;<img style='margin-top:6px;width:28px' src='/common/images/pdf_icon.png'/></div><div style='float:right;cursor:pointer' onclick='doPrint()'><img style='margin-top:6px;width:28px' src='/common/images/print_icon.png'/></div></TD></TR></table>            <table WIDTH="100%" CELLPADDING=2 CELLSPACING=0 BORDER=0 id="annonce">
+                <thead>
+                <tr>
+                    <th id="detail">&nbsp;</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <td><BR>
+                        <SPAN class="textepetit"> <body text="#000000" bgcolor="#ffffff"><div class="rendu-live col2"><div class="mdc-render-logo"><img alt="logo" src="data:image/jpeg;base64,/9j/4QAYRXhpZgAASUkqAAgAAAAAAAAAAAAAAP/sABFEdWNreQABAAQAAABkAAD/4QOeaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLwA8P3hwYWNrZXQgYmVnaW49Iu+7vyIgaWQ9Ilc1TTBNcENlaGlIenJlU3pOVGN6a2M5ZCI/PiA8eDp4bXBtZXRhIHhtbG5zOng9ImFkb2JlOm5zOm1ldGEvIiB4OnhtcHRrPSJBZG9iZSBYTVAgQ29yZSA3LjEtYzAwMCA3OS5kYWJhY2JiLCAyMDIxLzA0LzE0LTAwOjM5OjQ0ICAgICAgICAiPiA8cmRmOlJERiB4bWxuczpyZGY9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkvMDIvMjItcmRmLXN5bnRheC1ucyMiPiA8cmRmOkRlc2NyaXB0aW9uIHJkZjphYm91dD0iIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RSZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtbG5zOnhtcD0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLyIgeG1wTU06T3JpZ2luYWxEb2N1bWVudElEPSJhZG9iZTpkb2NpZDpwaG90b3Nob3A6MTBkZjhlNTAtZGRhOC0xMWQ5LTkzMDYtYWU2YTlkMmI1N2EyIiB4bXBNTTpEb2N1bWVudElEPSJ4bXAuZGlkOkNCMzAxQzkxNUY3ODExRUU4OThBOUJBQTNDNTZENjRFIiB4bXBNTTpJbnN0YW5jZUlEPSJ4bXAuaWlkOkNCMzAxQzkwNUY3ODExRUU4OThBOUJBQTNDNTZENjRFIiB4bXA6Q3JlYXRvclRvb2w9IkFkb2JlIFBob3Rvc2hvcCBDQyAyMDE3IChNYWNpbnRvc2gpIj4gPHhtcE1NOkRlcml2ZWRGcm9tIHN0UmVmOmluc3RhbmNlSUQ9InhtcC5paWQ6NGFhNzc3YTAtNTUyOC00MDU1LWFlZWQtZjBmODM2NTRlODUxIiBzdFJlZjpkb2N1bWVudElEPSJhZG9iZTpkb2NpZDpwaG90b3Nob3A6Y2Y4NjVkN2YtMDQ0My00ZDQxLTljMGUtOTFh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"></div><div class="mdc-render-annonce"><div class="mdc-render-texte_interligne"><span class="mdc-render-titre_mp">Avis d'appel public à la concurrence</span><br class="mdc-render-linebreak"><strong>DÉPARTEMENT DE LA SAVOIE</strong><br class="mdc-render-linebreak">LE POUVOIR ADJUDICATEUR<br class="mdc-render-linebreak">Château des Ducs de Savoie<br class="mdc-render-linebreak">CS 31802<br class="mdc-render-linebreak">73018 CHAMBERY<br class="mdc-render-linebreak">Tél : 0X XX XX XX XX<br class="mdc-render-linebreak">SIRET 22730001900014<br class="mdc-render-linebreak"><strong><strong>Référence acheteur :</strong></strong> 24MG040-5<br class="mdc-render-linebreak">L'avis implique un marché public<br class="mdc-render-linebreak"><strong>Objet : TRAVAUX DE RESTRUCTURATION DU COLLEGE DE BISSY A CHAMBERY (73) - LOT 17 CHAPES - CARRELAGE - FAÏENCE</strong><br class="mdc-render-linebreak"><strong>Procédure :</strong> Procédure adaptée<br class="mdc-render-linebreak"><strong>Forme du marché :</strong> Prestation divisée en lots : oui<br class="mdc-render-linebreak"><strong>Lot N° 17 -</strong> Chapes - carrelage - faïence<br class="mdc-render-linebreak"><strong>Critères d'attribution :</strong> Offre économiquement la plus avantageuse appréciée en fonction des critères énoncés dans le cahier des charges (règlement de la consultation, lettre d'invitation ou document descriptif).<br class="mdc-render-linebreak"><strong>Dépôt dématérialisé :</strong> Activé<br class="mdc-render-linebreak"><strong>Remise des offres :</strong><br class="mdc-render-linebreak"><strong><span class="mdc-render-centre">15/10/26 à 12h00 au plus tard.</span><br class="mdc-render-linebreak">Envoi à la publication le :</strong> 17/09/2026<br class="mdc-render-linebreak">Les dépôts de plis doivent être impérativement remis par voie dématérialisée.<br class="mdc-render-linebreak">Cette consultation bénéficie du Service DUME.<br class="mdc-render-linebreak">Pour retrouver cet avis intégral, accéder au DCE, poser des questions à l'acheteur, déposer un pli, allez sur <a href="http://www.savoie.fr/marches-publics" target="_blank">http://www.savoie.fr/marches-publics</a></div></div><div class="style-numero"><MP58529></div></div></body></SPAN><BR><BR></td>
+                </tr>
+                </tbody>
+            </table>
+            </TD>
+            </TR>
+            </TABLE>
+            <!--endprint-->
+            <div id="div_mail_forward" style="font-size: 11px">
+    Envoyer cette annonce à un collègue ou un ami.<br>
+    (Indiquer ici une adresse e-mail : <span style="color: blue">email@masque.invalid</span> .
+    Votre adresse e-mail sera en expéditeur).<br><br>
+    <input type="text" size="35" id="mail_forward"/>
+</div>
+<div id="div_redirection_lien_profond" style="font-size: 11px">
+    <br/>
+    Vous allez quitter www.e-marchespublics.com et être redirigé.<br/><br/>
+    Merci pour votre visite.
+</div>
+
+<script type="text/javascript">
+    function doPrint() {
+        bdhtml = window.document.body.innerHTML;
+        sprnstr = "<!--startprint-->";
+        eprnstr = "<!--endprint-->";
+        prnhtml = bdhtml.substr(bdhtml.indexOf(sprnstr) + 17);
+        prnhtml = prnhtml.substring(0, prnhtml.indexOf(eprnstr));
+        window.document.body.innerHTML = prnhtml;
+        window.print();
+        window.document.body.innerHTML = bdhtml;
+    }
+
+    $(document).ready(function () {
+        $('#div_mail_forward').dialog({
+            autoOpen: false,
+            modal: true,
+            width: 350,
+            buttons: {
+                Envoyer: function () {
+
+                    //Validation
+                    $(".error").remove();
+                    var hasError = false;
+                    var emailReg = /^([\w-\.]+@([\w-]+\.)+[\w-]{2,4})?$/;
+                    var emailaddressVal = $("#mail_forward").val();
+                    if (emailaddressVal == '') {
+                        $("#mail_forward").after('<div class="error"><br><br><span class="ui-state-error ">Veuillez entrer une adresse e-mail.</span></div>');
+                        hasError = true;
+                    }
+                    else if (!emailReg.test(emailaddressVal)) {
+                        $("#mail_forward").after('<div class="error"><br><br><span class="ui-state-error ">Veuillez entrer une adresse e-mail valide.</span></div>');
+                        hasError = true;
+                    }
+                    if (hasError == true) {
+                        return false;
+                    }
+
+
+                    //Envoi
+                    $.ajax({
+                        type: "POST",
+                        url: "/societe/avis_1183026.html",
+                        data: "forward_mail=1&mail=" + $('#mail_forward').val() + "&id_avis_send=1183026&annonce_html=" + escape($('#annonce').html()),
+                        success: function () {
+                            alert("L'e-mail a bien été envoyé.");
+                            $('#div_mail_forward').dialog('close');
+                        },
+                        error: function () {
+                            alert("Une erreur s'est produite lors de l'envoi de l'e-mail.");
+                            $('#div_mail_forward').dialog('close');
+                        }
+
+                    });
+                }
+            }
+        });
+        $('#div_redirection_lien_profond').dialog({
+            autoOpen: false,
+            modal: true,
+            width: 400,
+            height: 200,
+            buttons: {
+                Annuler: function () {
+                    $(this).dialog("close");
+                },
+                Confirmer: function () {
+                    $(this).dialog("close");
+                    window.open($(this).data("lien_profond"));
+                }
+            }
+        });
+        $('.makepdf').live('click', function () {
+            $.ajax({
+                type: "POST",
+                url: "/societe/avis_1183026.html",
+                data: "makepdfavis=1&id_procedure=1183026&annonce_html=" + escape($('#annonce').html()),
+                success: function () {
+                    window.open("/societe/include/avis.php?id_procedure=1183026&getpdfavis=1");
+                }
+
+            });
+        });
+        $('#forward').live('click', function () {
+            $('#div_mail_forward').dialog('open');
+            $('.ui-button-text').css('font-size', '11px');
+        });
+        $(".lien_profond").live('click', function (e) {
+            e.preventDefault();
+            $('#div_redirection_lien_profond').data("lien_profond", $(this).attr("lien_profond"));
+            $('#div_redirection_lien_profond').dialog("open");
+        });
+        $(".ui-button-text").css("font-size", "11px");
+        $(".set_favori").click(function (e) {
+            var favori = $(this);
+            e.preventDefault();
+            $.ajax({
+                async: false,
+                type: "POST",
+                url: "set_favori.php",
+                data: id_procedure = "id_procedure=" + $(this).attr("id_procedure") + "&action=" + $(this).attr("action"),
+                success: function (data) {
+                    if (favori.attr("action") == "add") {
+                        favori.attr("action", "del");
+                        favori.html("Supprimer cette procédure de mes favoris");
+                    } else if (favori.attr("action") == "del") {
+                        favori.attr("action", "add");
+                        favori.html("Mettre en favori ce marché");
+                    }
+                }
+            });
+        });
+    });
+</script>
+
+                <div id="dce_express_never_ordered_dialog" title="DCExpress">
+
+            <div style="text-align:center">
+
+                <br /><br />
+
+                Ce dossier n'est pas disponible sur notre plate-forme.
+
+                <br /><br />
+
+                Dematis vous propose d'aller récupérer ce dossier pour vous.
+
+                <br /><br /><br />
+
+                <img src="/societe/images/dce_express_option_payante.png" />
+
+
+
+
+
+
+
+                <br /><br /><br />
+
+                <button id="fermer">Fermer</button>&nbsp;&nbsp;
+
+                <button id="dce_express_never_ordered_contact">Voir les tarifs</button>
+
+                <br /><br />
+
+            </div>
+
+        </div>
+
+        <script language="javascript">
+
+            $(document).ready(function() {
+
+                $("#dce_express_never_ordered_dialog").dialog({
+
+                    modal: true,
+
+                    resizable: false,
+
+                    autoOpen: false,
+
+                    width: 550,
+
+                    height: 375,
+
+                    open: function() {
+
+                        $('#fermer').blur();
+
+                        $('#dce_express_never_ordered_contact').focus();}
+
+                });
+
+                $("#dce_express_never_ordered_contact").click(function() {
+
+                     $.ajax({
+
+                        async: false,
+
+                        type: "POST",
+
+                        url: "/societe/dce_express/actionsAjax.php",
+
+                        data: "addClick=1&id_societe=000000",
+
+                        success: function(data) {
+
+                             window.open('../../societe/boncommande/BDC DCExpress.pdf','_blank');
+
+                            $("#dce_express_never_ordered_dialog").dialog("close");
+
+                        }
+
+                    });
+
+
+
+                });
+
+                $("#fermer").click(function(){
+
+                    $("#dce_express_never_ordered_dialog").dialog("close");
+
+                });
+
+            });
+
+
+
+        </script>
+
+                        <div id="dce_express_credit_available_dialog" title="Aidez-moi à récupérer ce DCE sur le web!">
+
+            <div>
+
+                <br />
+
+                <div style="float:right;">Crédit restant DCExpress : <span id="dce_express_credit_available"></span></div>
+
+                <div style="clear:both"></div>
+
+                <br />
+
+                <span style="font-weight:bold">Comment ça marche?</span><br />
+
+                <span style="font-style: italic">
+
+                    A compter de votre demande, les équipes Dematis se chargent de récupérer tous les éléments du DCE sur le site web de l'acheteur public ou sur sa plateforme.
+
+                    Dès réception (2 heures ou 24 heures selon demande), nous vous prévenons par mail, ainsi que par un voyant
+
+                    lumineux sur votre interface. Les fichiers se trouveront alors derrière le lien DCE habituel de la plateforme.<br />
+
+                    <br />
+
+                    Si vous envisagez de répondre à ce marché, nous vous recommandons de vous tenir informé sur les éventuelles modifications qui pourraient intervenir en cours de consultation.<br />
+
+                    <br />
+
+                    <u>Rappel</u> : si le DCE n'est disponible que sous une forme papier, ou s'il nécessite un paiement, Dematis ne pourra pas le récupérer.<br />
+
+                    <br /><br />
+
+                </span>
+
+                <div style="float:left;margin-left:50px"><button class="dce_express_order" delivery_time="2h">Je demande ce DCE en <span style="font-weight:bold;color:red">2</span> heures (2 crédits)</button><br /><div style="margin-left:50px">(Jours ouvrés de 8h00 à 17h00)</div></div>
+
+                <div style="float:left;margin-left:50px"><button class="dce_express_order" delivery_time="24h">Je demande ce DCE en <span style="font-weight:bold;color:red">24</span> heures (1 crédit)</button><br /><div style="margin-left:55px">(Hors weekends ou jours fériés)</div></div>
+
+            </div>
+
+        </div>
+
+        <script language="javascript">
+
+            $(document).ready(function() {
+
+                $("#dce_express_credit_available_dialog").dialog({
+
+                    modal: true,
+
+                    resizable: false,
+
+                    autoOpen: false,
+
+                    width: 850,
+
+                    height: 400
+
+                });
+
+                $(".dce_express_order").click(function() {
+
+                    var id_procedure = $("#dce_express_credit_available_dialog").data("id_procedure");
+
+                    if ($(this).attr("delivery_time") == "2h" && $("#dce_express_credit_available_dialog").data("credit") == "1")
+
+                        $("#dce_express_credit_insufficient_dialog").dialog("open");
+
+                    else {
+
+                        $.ajax({
+
+                            async: false,
+
+                            type: "POST",
+
+                            url: "/societe/dce_express/actionsAjax.php",
+
+                            data: "order=1&delivery_time=" + $(this).attr("delivery_time") + "&id_societe=000000&id_procedure=" + id_procedure,
+
+                            success: function(data) {
+
+                                $("#dce_express_credit_available_dialog").dialog("close");
+
+                                $("#dce_express_confirmation").dialog({title: "Aidez-moi à récupérer ce DCE sur le web!", width: 700, height: 225})
+
+                                $("#dce_express_confirmation").children("div").html('<br /><br /><span style="color:blue;font-weight: bold">Votre demande est enregistrée</span><br /><br /><span  style="font-style:italic">Nous vous préviendrons dès que votre DCE sera disponible sur votre espace.</span>');
+
+                                $("#dce_express_confirmation").dialog("open");
+
+                                $(".dce_express_link[id_procedure=" + id_procedure + "]").children("img").attr("src", "/societe/images/dce_express_brown.jpg");
+
+                                $(".dce_express_link[id_procedure=" + id_procedure + "]").attr("etat", "1");
+
+                            }
+
+                        });
+
+                    }
+
+                })
+
+            })
+
+        </script>
+
+                        <div id="dce_express_credit_sold_out_dialog" title="Aidez-moi à récupérer ce DCE sur le web">
+
+            <div style="text-align: center">
+
+                <br /><br />
+
+                <span style="color:red;font-weight:bold">Oups, votre crédit est épuisé!</span><br /><br />
+
+                <span style="font-style:italic">Vous pouvez recharger votre crédit rapidement.</span><br />
+
+                <br /> <br />
+
+                <button id="dce_express_credit_sold_out_contact">Contactez-moi pour recharger mon crédit</button>
+
+                <br /><br />
+
+            </div>
+
+        </div>
+
+        <script language="javascript">
+
+            $(document).ready(function() {
+
+                $("#dce_express_credit_sold_out_dialog").dialog({
+
+                    modal: true,
+
+                    resizable: false,
+
+                    autoOpen: false,
+
+                    width: 500,
+
+                    height: 220
+
+                });
+
+                $("#dce_express_credit_sold_out_contact").click(function() {
+
+                    $.ajax({
+
+                        async: false,
+
+                        type: "POST",
+
+                        url: "/societe/dce_express/actionsAjax.php",
+
+                        data: "sold_out=1&id_societe=000000&id_procedure=" + $("#dce_express_credit_sold_out_dialog").data("id_procedure"),
+
+                        success: function(data) {
+
+                            $("#dce_express_credit_sold_out_dialog").dialog("close");
+
+                            $("#dce_express_confirmation").dialog({title: "Rechargement de crédit", width: 400, height: 250})
+
+                            $("#dce_express_confirmation").children("div").html('<br /><br /><span style="color:blue;font-weight: bold">Votre demande a bien été prise en compte.</span><br /><br />Un conseiller va vous contacter rapidement.<br /><br />');
+
+                            $("#dce_express_confirmation").dialog("open")
+
+                        }
+
+                    });
+
+                });
+
+            })
+
+        </script>
+
+                        <div id="dce_express_credit_insufficient_dialog" title="Aidez-moi à récupérer ce DCE sur le web">
+
+            <div style="text-align: center">
+
+                <br /><br />
+
+                <span style="color:red;font-weight:bold">Oups, votre crédit est insuffisant<br />pour récupérer le DCE en 2 heures</span><br />
+
+                <br /><span style="font-style:italic">Vous pouvez recharger votre crédit rapidement.</span><br />
+
+                <br /> <br />
+
+                <button id="dce_express_credit_insufficient_contact">Contactez-moi pour recharger mon crédit</button>
+
+                <br /><br />
+
+            </div>
+
+        </div>
+
+        <script language="javascript">
+
+            $(document).ready(function() {
+
+                $("#dce_express_credit_insufficient_dialog").dialog({
+
+                    modal: true,
+
+                    resizable: false,
+
+                    autoOpen: false,
+
+                    width: 500,
+
+                    height: 235
+
+                });
+
+                $("#dce_express_credit_insufficient_contact").click(function() {
+
+                    $.ajax({
+
+                        async: false,
+
+                        type: "POST",
+
+                        url: "/societe/dce_express/actionsAjax.php",
+
+                        data: "insufficient=1&id_societe=000000&id_procedure=" + $("#dce_express_credit_available_dialog").data("id_procedure"),
+
+                        success: function(data) {
+
+                            $("#dce_express_credit_insufficient_dialog").dialog("close");
+
+                            $("#dce_express_confirmation").dialog({title: "Rechargement de crédit", width: 400, height: 250})
+
+                            $("#dce_express_confirmation").children("div").html('<br /><br /><span style="color:blue;font-weight: bold">Votre demande a bien été prise en compte.</span><br /><br />Un conseiller va vous contacter rapidement.<br /><br />');
+
+                            $("#dce_express_confirmation").dialog("open");
+
+                            $("#dce_express_credit_available_dialog").dialog("close");
+
+                        }
+
+                    });
+
+                });
+
+            })
+
+        </script>
+
+                        <script language="javascript">
+
+            $(document).ready(function() {
+
+                $("button").button();
+
+                $(".dce_express_link").click(function(e) {
+
+                    e.preventDefault();
+
+                    var etat = $(this).attr("etat");
+
+                    var id_procedure = $(this).attr("id_procedure");
+
+                    if (etat == 1 || etat == 3)
+
+                        $("#dce_express_waiting").dialog("open");
+
+                    else if (etat == 2) {
+
+
+
+                    }
+
+                    else if (etat == 0) {
+
+                        $.ajax({
+
+                            async: true,
+
+                            type: "POST", url: "/societe/dce_express/actionsAjax.php",
+
+                            data: "get_order_message=1&id_societe=000000",
+
+                            success: function(data) {
+
+                                var datas = jQuery.parseJSON(data);
+
+                                var dialog = null;
+
+                                if (datas.credit == "never_ordered")
+
+                                    dialog = "#dce_express_never_ordered_dialog";
+
+                                else if (datas.credit == "sold_out")
+
+                                    dialog = "#dce_express_credit_sold_out_dialog";
+
+                                else if (datas.credit == "available") {
+
+                                    dialog = "#dce_express_credit_available_dialog";
+
+                                    var point = "crédit";
+
+                                    var num = parseInt(datas.num);
+
+                                    if (num > 1)
+
+                                        point = "crédits";
+
+                                    else if (num == 1) {
+
+                                        //$(".dce_express_order[delivery_time=2h]").button({disabled: true})
+
+                                    }
+
+                                    $("#dce_express_credit_available").html('<span style="color:blue;font-weight:bold">' + num + '</span> ' + point);
+
+                                    $(dialog).data("credit", num);
+
+                                }
+
+                                $(dialog).dialog("open");
+
+                                $(dialog).data("id_procedure", id_procedure);
+
+                                $(dialog).data("etat", etat);
+
+                            }
+
+                        });
+
+                    }
+
+                    else if (etat == 4)
+
+                        $("#dce_express_non_dispo").dialog("open");
+
+                })
+
+            });
+
+        </script>
+
+                        <div id="dce_express_confirmation">
+
+            <div style="text-align: center">
+
+
+
+            </div>
+
+        </div>
+
+        <script language="javascript">
+
+            $(document).ready(function() {
+
+                $("#dce_express_confirmation").dialog({
+
+                    modal: true,
+
+                    resizable: false,
+
+                    autoOpen: false,
+
+                    width: 550,
+
+                    height: 250,
+
+                    buttons: {
+
+                        Fermer: function() {
+
+                            $(this).dialog("close");
+
+                        }
+
+                    }
+
+                });
+
+            });
+
+        </script>
+
+                        <div id="dce_express_waiting" title="Récupération du DCE par les équipes Dematis en cours">
+
+            <span style="font-style: italic"><br />
+
+                Les équipes Dematis sont en train de récupérer tous les éléments du DCE sur le site web de l'acheteur public ou sur sa plateforme.<br /><br />
+
+                Dès réception (2 heures ou 24 heures selon commande), nous vous prévenons par mail, ainsi que par un voyant
+
+                lumineux sur votre interface. Les fichiers se trouveront alors derrière le lien DCE habituel de la plateforme.<br />
+
+                <br /><br />
+
+            </span>
+
+        </div>
+
+        <script language="javascript">
+
+            $(document).ready(function() {
+
+                $("#dce_express_waiting").dialog({
+
+                    modal: true,
+
+                    resizable: false,
+
+                    autoOpen: false,
+
+                    width: 550,
+
+                    height: 275,
+
+                    buttons: {
+
+                        Fermer: function() {
+
+                            $(this).dialog("close");
+
+                        }
+
+                    }
+
+                });
+
+            });
+
+        </script>
+
+                        <div id="dce_express_non_dispo" title="DCE non disponible sur le WEB">
+
+            <span style="font-style: italic"><br />
+
+                Ce DCE n'est pas disponible sur le WEB.<br /><br />
+
+                Nous vous suggérons de vous rapprocher de l'acheteur.<br />
+
+                <br /><br />
+
+            </span>
+
+        </div>
+
+        <script language="javascript">
+
+            $(document).ready(function() {
+
+                $("#dce_express_non_dispo").dialog({
+
+                    modal: true,
+
+                    resizable: false,
+
+                    autoOpen: false,
+
+                    width: 550,
+
+                    height: 275,
+
+                    buttons: {
+
+                        Fermer: function() {
+
+                            $(this).dialog("close");
+
+                        }
+
+                    }
+
+                });
+
+            });
+
+        </script>
+
+                <script language="javascript">
+    $(document).ready(function () {
+        $('.ui-dialog-title').css('font-size', 13);
+        $('.ui-button-text').css('font-size', 13);
+        $('.ui-dialog-content').css('font-size', 13);
+    });
+</script>
+
+
+    <!-- CHAT -->
+    <!--Start of Tawk.to Script-->
+    <script type="text/javascript">
+        var Tawk_API = Tawk_API || {}, Tawk_LoadStart = new Date();
+
+        Tawk_API.onLoad = function () {
+            Tawk_API.setAttributes({
+                'Entreprise': "Al\\\'l flor",
+                'Id-societe': '000000',
+                'Id-usersociete': '413474',
+                'ABONNEMENT': 'GRATUIT'
+            }, function (error) {
+            });
+        };
+        (function () {
+            var s1 = document.createElement("script"), s0 = document.getElementsByTagName("script")[0];
+            s1.async = true;
+            s1.src = 'https://embed.tawk.to/56050687552804f233ccd180/default';
+            s1.charset = 'UTF-8';
+            s1.setAttribute('crossorigin', '*');
+            s0.parentNode.insertBefore(s1, s0);
+        })();
+    </script>
+    <!--End of Tawk.to Script-->
+    
+
+<BR>
+
+</TD>
+
+</TR>
+
+<TR>
+
+    <TD ALIGN="center">
+
+        <HR>
+
+        Copyright 2003-2026 - <a href="https://www.dematis.com/cgu/" target="_blank">Mentions légales</A>
+
+        - fourni par <a href="https://site.dematis.com" target="_blank">Dematis</A>
+
+    </TD>
+
+</TR>
+
+</TABLE>
+
+
+
+<!-- Marqueur ATINTERNET -->
+
+<!--<script type="text/javascript">
+
+
+
+xtnv = document;        //parent.document or top.document or document         
+
+xtsd = "https://logc406";
+
+xtsite = "559042";
+
+xtn2 = "";        // level 2 site ID
+
+xtpage = "";        //page name (with the use of :: to create chapters)
+
+xtdi = "";        //implication degree
+
+xt_multc = "";		//all the xi indicators (like "&x1=...&x2=....&x3=...")
+
+xt_an = "";        //user ID
+
+xt_ac = "";        //category ID
+
+//do not modify below
+
+if (window.xtparam!=null){window.xtparam+="&ac="+xt_ac+"&an="+xt_an+xt_multc;}
+
+else{window.xtparam="&ac="+xt_ac+"&an="+xt_an+xt_multc;};
+
+//
+
+</script>
+
+<script type="text/javascript" src="common/js/atinternet/xtcore.js"></script>
+
+<noscript>
+
+<img width="1" height="1" alt="" src="https://logc406.xiti.com/hit.xiti?s=559042&s2=&p=&di=&an=&ac=" >
+
+</noscript> -->
+
+</body>
+
+</html>

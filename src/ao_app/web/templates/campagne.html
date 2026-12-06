@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block titre %}Campagne #{{ c.id }} — AO-SCAN{% endblock %}
+{% block contenu %}
+<p><a href="/campagnes">← Campagnes</a></p>
+{% if live %}
+<section class="carte">{% set campagne = live %}{% include "_progression.html" %}</section>
+{% else %}
+<section class="carte">
+  <div class="ligne-titre"><h1>Campagne #{{ c.id }} <span class="badge {{ c.etat_classe }}">{{ c.etat_libelle }}</span></h1>
+    <span class="discret">démarrée le {{ c.demarre_le|datetime }}{% if c.termine_le %} · terminée le {{ c.termine_le|datetime }}{% endif %} · profil {{ c.profil }} · {{ c.declencheur_libelle }}</span></div>
+  {% if c.message %}<p class="discret">{{ c.message }}</p>{% endif %}
+  {% set comptes = c.lignes|selectattr('compte')|list %}{% if comptes %}<p class="discret petit">Comptes plateformes : {% for l in comptes if l.code in ('aws', 'emp') %}{{ l.nom }} = {{ l.compte }}{% if l.connexion %} ({{ l.connexion }}){% endif %}{% if not loop.last %} ; {% endif %}{% endfor %}</p>{% endif %}
+  <div class="tableau-conteneur"><table class="tableau progression">
+    <thead><tr><th>Plateforme</th><th>État</th><th>Compte</th><th class="num">Examinés</th><th class="num">Retenus</th><th class="num">Nouveaux</th><th class="num">Modifiés</th><th class="num">Identiques</th><th class="num">Clôturés</th><th class="num">Disparus</th><th class="num">Erreurs</th><th class="num">Requêtes</th><th>Durée</th><th>Liste complète</th><th>Scan</th></tr></thead>
+    <tbody>
+    {% for l in c.lignes %}{% set s = l.stats or {} %}
+      <tr id="{% if l.scan %}scan-{{ l.scan.id }}{% endif %}"><td class="nom">{{ l.nom }}</td><td><span class="badge {{ l.etat_classe }}">{{ l.symbole }} {{ l.etat_libelle }}</span>{% if l.message %}<div class="petit discret">{{ l.message }}</div>{% endif %}</td>
+        <td class="discret petit">{{ l.compte or '' }}{% if l.connexion %} · {{ l.connexion }}{% endif %}</td>
+        <td class="num">{{ s.examines|nombre }}</td><td class="num">{{ s.retenus|nombre }}</td><td class="num">{{ s.nouveaux|nombre }}</td><td class="num">{{ s.modifies|nombre }}</td><td class="num">{{ s.identiques|nombre }}</td><td class="num">{{ s.clotures|nombre }}</td><td class="num">{{ s.disparus|nombre }}</td><td class="num">{{ s.erreurs|nombre }}</td><td class="num">{{ s.requetes|nombre }}</td><td>{{ s.duree_s|duree }}</td>
+        <td>{% if l.scan %}{{ 'oui' if l.scan.liste_complete else 'NON — clôtures non évaluées' }}{% else %}—{% endif %}</td>
+        <td>{% if l.scan %}#{{ l.scan.id }} <span class="discret petit">{{ l.scan.fichier_sortie or '' }}</span>{% endif %}</td></tr>
+    {% endfor %}
+    </tbody>
+  </table></div>
+  {% if c.bilan %}{% set b = c.bilan %}
+  <div class="resume {{ 'ok' if c.etat == 'terminee' else 'attention' }}"><strong>Bilan</strong> — {{ b.plateformes_terminees }} plateforme(s) analysée(s)
+    <ul class="chiffres"><li><b>{{ b.nouveaux }}</b> nouveaux</li><li><b>{{ b.modifies + b.reapparus }}</b> modifiés</li><li><b>{{ b.identiques }}</b> déjà connus</li><li><b>{{ b.clotures }}</b> clôturés</li><li><b>{{ b.disparus }}</b> disparus</li><li><b>{{ b.erreurs }}</b> erreurs</li></ul></div>
+  {% endif %}
+</section>
+{% endif %}
+
+<section class="carte">
+  <div class="ligne-titre"><h2>Erreurs et avertissements</h2>
+    <span><a class="bouton secondaire" href="/campagnes/{{ c.id }}/rapport.json">Voir le rapport (JSON nettoyé)</a>
+      <button class="bouton secondaire" disabled title="Aucun fournisseur IA configuré dans cette version — analyse sur demande explicite uniquement, jamais pendant un scan">Analyser avec l'IA</button></span></div>
+  {% if not c.erreurs and not c.avertissements %}<p class="discret">Aucune erreur ni avertissement.</p>{% else %}
+  <div class="tableau-conteneur"><table class="tableau"><thead><tr><th>Horodatage</th><th>Plateforme</th><th>Niveau</th><th>Étape</th><th>AO</th><th>HTTP</th><th>Type</th><th>Message</th><th>URL</th><th>Source</th></tr></thead><tbody>
+  {% for e in c.erreurs + c.avertissements %}
+    <tr><td>{{ e.horodatage|datetime }}</td><td>{{ e.plateforme|plateforme if e.plateforme else '—' }}</td><td><span class="badge {{ 'erreur' if e.niveau == 'erreur' else 'attention' }}">{{ e.niveau }}</span></td><td>{{ e.etape or '—' }}</td>
+      <td>{% if e.cle %}<a href="/ao/{{ e.cle }}">{{ e.cle }}</a>{% else %}—{% endif %}</td><td>{{ e.code_http|nombre }}</td><td>{{ e.type_erreur or '—' }}</td><td class="petit message-ev">{{ e.message }}</td><td class="petit">{{ e.url or '—' }}</td><td class="discret">{{ e.source }}</td></tr>
+  {% endfor %}
+  </tbody></table></div>{% endif %}
+  {% set infos = c.evenements|selectattr('niveau', 'equalto', 'info')|list %}
+  {% if infos %}<details><summary>Journal des étapes ({{ infos|length }})</summary><ul class="petit journal">{% for e in infos %}<li>{{ e.horodatage|datetime }} · {{ e.plateforme }} · {{ e.etape }} · {{ e.message }}</li>{% endfor %}</ul></details>{% endif %}
+</section>
+{% endblock %}
+{% block scripts %}<script src="/static/app.js"></script>{% endblock %}

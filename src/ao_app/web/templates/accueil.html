@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{% block titre %}Recherche — AO-SCAN{% endblock %}
+{% block contenu %}
+<div class="grille-accueil">
+  <section class="carte">
+    <h1>Recherche</h1>
+    {% if profil %}
+    <div class="profil-bloc">
+      <div class="profil-titre">Profil métier</div>
+      <div class="profil-entreprise">{{ utilisateur.entreprise_nom }}</div>
+      <div class="profil-nom">{{ profil.libelle_court }}</div>
+      <dl class="resume-profil">
+        <dt>Mots métier</dt><dd>{{ profil.mots_cles|join(', ') }}</dd>
+        <dt>CPV</dt><dd>{{ profil.cpv|join(', ') }}</dd>
+        <dt>Type de marché</dt><dd>{{ profil.categorie or 'toutes catégories' }}</dd>
+        <dt>Zone</dt><dd>{{ profil.departements|length }} départements ({{ profil.zone }})</dd>
+        <dt>Plateformes</dt><dd>{{ ordre|length }} — {% for code, nom in ordre %}{{ nom }}{% if not loop.last %} → {% endif %}{% endfor %}</dd>
+      </dl>
+      <a class="discret" href="/profil/{{ profil.code }}">Voir le profil complet</a>
+    </div>
+    <form method="post" action="/campagnes" class="lancement">
+      <input type="hidden" name="csrf" value="{{ csrf }}">
+      {# profil métier = celui de l'entreprise (base centrale), jamais un choix du navigateur : champ informatif, ignoré par le serveur #}
+      <input type="hidden" name="profil" value="{{ profil.code }}">
+      <button class="bouton principal grand" type="submit" {% if campagne_en_cours or campagne_ailleurs %}disabled{% endif %}>▶ Lancer la recherche</button>
+      {% if campagne_en_cours %}<span class="discret">Une campagne est déjà en cours.</span>
+      {% elif campagne_ailleurs %}<span class="discret">Une campagne d'une autre entreprise est en cours : les plateformes sont occupées.</span>
+      {% else %}<span class="discret">Interroge les {{ ordre|length }} plateformes l'une après l'autre (plusieurs minutes), en lecture seule.</span>{% endif %}
+    </form>
+    {% else %}
+    <div class="message erreur">{{ erreur_profil or "Aucun profil métier trouvé dans profils/metiers/." }}</div>
+    {% endif %}
+  </section>
+
+  <section class="carte compteurs">
+    <h2>État de la base</h2>
+    <ul class="tuiles">
+      <li><a href="/ao?etat=actifs"><b>{{ compteurs.actifs }}</b><span>AO actifs</span></a></li>
+      <li><a href="/ao?etat=nouveaux"><b>{{ compteurs.nouveaux }}</b><span>nouveaux (dernière campagne)</span></a></li>
+      <li><a href="/ao?etat=modifies"><b>{{ compteurs.modifies }}</b><span>modifiés (dernière campagne)</span></a></li>
+      <li><a href="/ao?etat=tous"><b>{{ compteurs.retenus }}</b><span>AO retenus connus</span></a></li>
+    </ul>
+    {% if compteurs.derniere_campagne %}
+      {% set d = compteurs.derniere_campagne %}
+      <p>Dernière campagne : <a href="/campagnes/{{ d.id }}">#{{ d.id }}</a> le {{ d.demarre_le|datetime }} — <span class="badge {{ 'ok' if d.etat == 'terminee' else 'attention' }}">{{ d.etat|replace('_', ' ') }}</span>
+      {% if d.declencheur == 'retro' %}<span class="discret">(scan CLI antérieur à l'application)</span>{% endif %}</p>
+    {% else %}<p class="discret">Aucune campagne enregistrée.</p>{% endif %}
+  </section>
+</div>
+
+{% if campagne %}
+<section class="carte">
+  {% include "_progression.html" %}
+</section>
+{% endif %}
+{% endblock %}
+{% block scripts %}<script src="/static/app.js"></script>{% endblock %}

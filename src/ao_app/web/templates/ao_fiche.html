@@ -1,0 +1,193 @@
+{% extends "base.html" %}
+{% block titre %}{{ ao.intitule }} — AO-SCAN{% endblock %}
+{% block contenu %}
+{% set d = ao.donnees %}{% set p = ao.profil %}
+<p><a href="/ao">← Appels d'offres</a></p>
+<div class="entete-fiche">
+  <h1>{{ ao.intitule|surligner(ao.signal.formes) }}</h1>
+  <div class="badges"><span class="badge {{ ao.statut_classe }}">{{ ao.statut_libelle }}</span> <span class="badge {{ ao.niveau_classe }}">{{ ao.niveau_libelle }}</span>
+    {% if ao.retenu and ao.signal.code == 'confirme' %}<span class="badge ok" title="{{ ao.signal.titre }}">✓ {{ ao.signal.libelle }}</span>
+    {% elif ao.retenu and ao.signal.code == 'a_verifier_serveur' %}<span class="badge attention" title="{{ ao.signal.titre }}">? {{ ao.signal.libelle }}</span>{% endif %}
+    {% if ao.rectificatif %}<span class="badge attention">Rectificatif annoncé</span>{% endif %}{% if ao.modification_detectee %}<span class="badge modifie">Modification détectée</span>{% endif %}
+    {% if not ao.retenu %}<span class="badge neutre">Non retenu par le profil</span>{% endif %}
+    {% if ao.decision %}<span class="badge decision {{ ao.decision }}" title="Décision manuelle du {{ ao.decision_depuis|datetime }}">{{ ao.decision_libelle }}{% if ao.na %} — pas intéressé{% endif %}</span>{% endif %}
+    {% if ao.note or ao.note_couleur %}<span class="badge note {{ ao.note_couleur or 'sans-couleur' }}" title="Note enregistrée">Note</span>{% endif %}
+    {% if ao.telecharge %}<span class="badge telecharge" title="Statut manuel du {{ ao.telecharge_depuis|datetime }}">Téléchargé</span>{% if ao.telecharge_modifie_depuis %}<span class="badge attention" title="Modifié après le téléchargement : vérifier le dossier">modifié depuis le téléchargement</span>{% endif %}{% endif %}</div>
+  <div class="discret">{{ ao.plateforme_libelle }} · réf. {{ ao.reference or '—' }} · {{ d.procedure_libelle or d.procedure or '—' }} · {{ d.categorie or '—' }}{% if d.type_avis %} · {{ d.type_avis }}{% endif %} · clé <code>{{ ao.cle }}</code></div>
+  <div class="actions">
+    {% if ao.url_fiche %}<a class="bouton principal" href="{{ ao.url_fiche }}" target="_blank" rel="noopener noreferrer"><svg class="ico" aria-hidden="true"><use href="#i-externe"/></svg>Ouvrir sur la plateforme</a>{% endif %}
+    {% if d.url_avis and d.url_avis != ao.url_fiche %}<a class="bouton secondaire" href="{{ d.url_avis }}" target="_blank" rel="noopener noreferrer">Avis public ↗</a>{% endif %}
+    {% for code, lib in decisions.items() %}{% if ao.decision == code %}
+    <form method="post" action="/ao/{{ ao.cle }}/{{ 'na' if code == 'na' else 'decision/' ~ code }}/retirer" class="inline"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="bouton actif" type="submit">Retirer le statut {{ lib }}</button></form>
+    {% else %}
+    <form method="post" action="/ao/{{ ao.cle }}/{{ 'na' if code == 'na' else 'decision/' ~ code }}" class="inline"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="bouton" type="submit" title="{{ 'Je ne suis pas intéressé par cet appel d\'offres' if code == 'na' else 'Suivi interne AO-SCAN : rien n\'est envoyé à la plateforme' }}">Marquer {{ lib }}</button></form>
+    {% endif %}{% endfor %}
+    {% if ao.telecharge %}
+    <form method="post" action="/ao/{{ ao.cle }}/telecharge/retirer" class="inline"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="bouton" type="submit">Retirer le statut Téléchargé</button></form>
+    {% else %}
+    <form method="post" action="/ao/{{ ao.cle }}/telecharge" class="inline"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="bouton" type="submit" title="Marquer le dossier comme déjà récupéré — ne télécharge rien">Marquer Téléchargé</button></form>
+    {% endif %}
+  </div>
+  {% if ao.telecharge %}<p class="discret petit">Statut manuel Téléchargé depuis le {{ ao.telecharge_depuis|datetime }} (version {{ ao.telecharge_version }} de la consultation, version courante {{ ao.versions|length }}) : l'AO sort d'Actifs / Nouveaux mais reste dans Modifiés, Téléchargés, Clôturés et Tous ; une modification ultérieure est signalée « modifié depuis le téléchargement » sans effacer ce statut.</p>{% endif %}
+  {% if ao.na %}<p class="discret petit">Statut manuel N/A depuis le {{ ao.na_depuis|datetime }} : l'AO reste suivi techniquement par les scans (statut ci-dessus), mais n'apparaît plus dans Actifs / Nouveaux / Modifiés.</p>{% endif %}
+  {% if ao.a_repondre %}<p class="discret petit">Statut manuel « À répondre » depuis le {{ ao.decision_depuis|datetime }} : suivi interne AO-SCAN (onglet À répondre) — aucune réponse n'est déposée sur la plateforme par l'application.</p>{% endif %}
+  {% if ao.depose %}<p class="discret petit">Statut manuel « Déposé » depuis le {{ ao.decision_depuis|datetime }} : l'AO sort d'Actifs / Nouveaux mais reste dans Modifiés, Déposés, Clôturés et Tous. État de suivi interne : AO-SCAN n'a rien déposé sur la plateforme.</p>{% endif %}
+</div>
+
+<section class="carte note-ao" id="note-ao">
+  <h2>Commentaire / Note <span class="discret">(personnelle, jamais modifiée par un scan)</span></h2>
+  <div class="nom-repertoire" id="nom-repertoire">
+    <label for="nom-repertoire-valeur"><b>Nom du répertoire</b> <span class="discret">(proposition calculée depuis l'AO — à copier pour créer vous-même le dossier sur votre PC ; rien n'est créé ni enregistré)</span></label>
+    <div class="nom-repertoire-ligne">
+      <input type="text" id="nom-repertoire-valeur" value="{{ ao.nom_repertoire }}" readonly spellcheck="false" title="Sélectionner puis Ctrl+C, ou bouton Copier">
+      <button type="button" class="bouton" id="nom-repertoire-copier">Copier</button>
+      <span class="discret petit" id="nom-repertoire-etat" aria-live="polite"></span>
+    </div>
+  </div>
+  <form method="post" action="/ao/{{ ao.cle }}/note" id="form-note" data-cle="{{ ao.cle }}">
+    <input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="retour" value="/ao/{{ ao.cle }}">
+    <textarea name="texte" id="note-texte" rows="4" maxlength="4000" placeholder="Votre note sur cet appel d'offres…">{{ ao.note }}</textarea>
+    <div class="note-couleurs" role="radiogroup" aria-label="Couleur de la note">
+      {% for c in couleurs %}<label class="couleur {{ c or 'aucune' }}"><input type="radio" name="couleur" value="{{ c }}" {% if (ao.note_couleur or '') == c %}checked{% endif %}> <span class="pastille"></span>{{ {'': 'aucune', 'jaune': 'jaune', 'rouge': 'rouge', 'vert': 'vert', 'bleu': 'bleu'}[c] }}</label>{% endfor %}
+    </div>
+    <div class="actions">
+      <button class="bouton principal" type="submit" name="action" value="enregistrer">Enregistrer la note</button>
+      <button class="bouton" type="submit" name="action" value="supprimer" id="note-supprimer" {% if not ao.note and not ao.note_couleur %}disabled{% endif %}>Supprimer la note</button>
+      <span class="note-etat discret petit" id="note-etat">{% if ao.note_mis_a_jour_le %}enregistrée le {{ ao.note_mis_a_jour_le|datetime }}{% endif %}</span>
+    </div>
+  </form>
+</section>
+
+{% if ao.rectificatif or ao.origine or ao.rectificatifs_lies or ao.titre_rectificatif %}
+<section class="carte">
+  <h2>Appel d'offres d'origine</h2>
+  {% if ao.origine %}
+    <p><span class="badge attention">Rectificatif</span> de : <a href="/ao/{{ ao.origine.cle }}"><b>{{ ao.origine.intitule }}</b></a> — {{ ao.origine.plateforme_libelle }}
+      <span class="discret">(avis n° {{ ao.origine.numero_avis }} de l'origine, correspondance exacte ; date limite {{ ao.origine.date_limite|date }})</span></p>
+  {% elif ao.rectificatif %}
+    <p>Cette consultation <b>est</b> l'appel d'offres d'origine : le rectificatif y est rattaché (voir « Rectificatifs et avis » ci-dessous).</p>
+    {% if not ao.rectificatifs_lies %}<p class="discret">Aucun rectificatif n'a été collecté comme consultation distincte.</p>{% endif %}
+  {% else %}
+    <p>Aucun AO d'origine n'a pu être identifié.</p>
+    <p class="discret">Le titre évoque un rectificatif, mais aucune correspondance exacte (numéro d'avis) n'existe dans la base ; aucune association approximative n'est faite.</p>
+  {% endif %}
+  {% if ao.rectificatifs_lies %}
+    <p>Rectificatif(s) collecté(s) comme consultation(s) distincte(s) et rattaché(s) à cet AO d'origine :</p>
+    <ul>{% for r in ao.rectificatifs_lies %}<li><a href="/ao/{{ r.cle }}">{{ r.intitule }}</a> — {{ r.plateforme_libelle }} <span class="discret">(avis n° {{ r.numero_avis }})</span></li>{% endfor %}</ul>
+  {% endif %}
+</section>
+{% endif %}
+
+<div class="colonnes">
+<section class="carte">
+  <h2>Consultation</h2>
+  <dl class="fiche">
+    <dt>Objet</dt><dd>{{ (d.objet or ao.intitule)|surligner(ao.signal.formes) }}</dd>
+    <dt>Acheteur</dt><dd>{{ ao.acheteur }}{% if d.organisme_nom and d.organisme_nom != ao.acheteur %} — {{ d.organisme_nom }}{% endif %}{% if d.entite_achat %}<div class="discret">{{ d.entite_achat }}</div>{% endif %}{% if d.organisme_siren %}<div class="discret">SIREN {{ d.organisme_siren }}{% if d.organisme_code_postal %} · CP acheteur {{ d.organisme_code_postal }}{% endif %}</div>{% endif %}</dd>
+    <dt>Publication</dt><dd>{{ d.date_publication|datetime }}</dd>
+    <dt>Date limite</dt><dd>{{ ao.date_limite|datetime }}{% if ao.jours_restants is not none %} <span class="{{ 'alerte' if ao.jours_restants < 0 else 'discret' }}">({{ ao.jours_restants|jours }})</span>{% endif %}</dd>
+    {% if d.date_limite_questions %}<dt>Limite questions</dt><dd>{{ d.date_limite_questions|datetime }}</dd>{% endif %}
+    <dt>Lieu</dt><dd>{{ ao.lieu }}{% if ao.departements %}<div class="discret">codes : {{ ao.departements|join(', ') }}{% if ao.zone %} · zone {{ ao.zone }}{% endif %}</div>{% endif %}</dd>
+    <dt>CPV consultation</dt><dd>{{ d.cpv|join(', ') if d.cpv else '—' }}</dd>
+    <dt>Lots</dt><dd>{% if d.nb_lots is not none %}{{ d.nb_lots }}{% if d.nb_lots == 0 %} (marché unique){% endif %}{% else %}—{% endif %}{% if p.detail_lots_connu %} <span class="discret">· détail des lots lu</span>{% elif d.nb_lots %} <span class="discret">· détail des lots non lu</span>{% endif %}</dd>
+    <dt>Documents</dt><dd>RC {{ d.taille_rc or '—' }} · DCE {{ d.taille_dce or '—' }}{% if d.taille_complement %} · complément {{ d.taille_complement }}{% endif %}{% if d.nb_questions is not none %} · {{ d.nb_questions }} question(s){% endif %}
+      {% if d.dce %}<ul class="petit">{% for x in d.dce %}<li>{{ x.nom }} {% if x.taille %}({{ x.taille }}){% endif %} {{ x.date or '' }}</li>{% endfor %}</ul>{% endif %}
+      <div class="discret">Téléchargement du DCE : <b>{{ ao.dce_etat|replace('_', ' ') }}</b> — fonction non disponible dans cette version.</div></dd>
+  </dl>
+</section>
+
+<section class="carte">
+  <h2>Pourquoi cet AO est {{ 'retenu' if ao.retenu else 'examiné' }}</h2>
+  {% if ao.retenu %}
+  <dl class="fiche resume-signal">
+    <dt>Statut</dt><dd>{% if ao.signal.code == 'confirme' %}<span class="badge ok">✓ {{ ao.signal.libelle }}</span>
+      {% elif ao.signal.code == 'a_verifier_serveur' %}<span class="badge attention">? {{ ao.signal.libelle }}</span>
+      {% elif ao.signal.code == 'a_confirmer' %}<span class="badge attention">{{ ao.signal.libelle }}</span>{% else %}—{% endif %}</dd>
+    {% if mots_recherche %}<dt>Mot(s) utilisé(s) pour la recherche</dt>
+      <dd>{{ mots_recherche|join(', ') }} <span class="discret petit">(mots du profil envoyés aux plateformes — ce ne sont pas des mots détectés dans cet AO)</span></dd>{% endif %}
+    <dt>Signal métier retrouvé dans l'AO</dt>
+    <dd>{% if ao.signal.termes or ao.signal.cpv %}{{ (ao.signal.termes + ao.signal.cpv)|join(', ') }}
+      {% else %}<b>Aucun dans les données disponibles</b>{% endif %}</dd>
+    <dt>Lots</dt><dd>{% if ao.signal.lots_disponibles %}{{ d.lots|length }} lot(s) connu(s){% if ao.lots_pertinents %} · {{ ao.lots_pertinents|length }} pertinent(s){% endif %}
+      {% else %}<b>Détail des lots non disponible</b> <span class="discret petit">(la plateforme ne l'a pas fourni à AO-SCAN)</span>{% endif %}</dd>
+    <dt>Explication</dt><dd>{{ ao.signal.explication_longue }}</dd>
+  </dl>
+  {% endif %}
+  <dl class="fiche">
+    <dt>Profil</dt><dd>{{ p.profil or '—' }}</dd>
+    {% if ao.regle %}<dt>Décision</dt><dd><b>{{ ao.decision_profil }}</b> <span class="discret">(qualification par lot v3 · {{ p.qualification }}{% if p.analyse_complete %} · analyse complète{% else %} · analyse incomplète{% endif %})</span>
+      {% if p.mots_forts_trouves %}<div class="discret petit">forts : {{ p.mots_forts_trouves|join(', ') }}</div>{% endif %}
+      {% if p.conditionnels_trouves %}<div class="discret petit">conditionnels : {{ p.conditionnels_trouves|join(', ') }}</div>{% endif %}
+      {% if p.hors_scope_trouves %}<div class="discret petit">hors scope : {{ p.hors_scope_trouves|join(', ') }}</div>{% endif %}</dd>{% endif %}
+    {% if ao.qualification_v3 %}<dt>Règle v3</dt><dd><span class="badge {{ 'ok' if ao.qualification_v3.correspond else 'attention' }}">{{ 'retenu' if ao.qualification_v3.correspond else 'non retenu' }}</span> {{ ao.qualification_v3.decision }}
+      <div class="discret petit">classement d'origine conservé (AO retenu avant la qualification par lot du 21/09/2026) · verdict v3 du {{ ao.qualification_v3.evalue_le|datetime }}{% if ao.qualification_v3.raisons_rejet %} · {{ ao.qualification_v3.raisons_rejet|join(' ; ') }}{% endif %}</div></dd>{% endif %}
+    <dt>Critères</dt><dd>{{ ao.raison }} <span class="discret">({{ p.criteres|join(', ') if p.criteres else 'aucun' }})</span></dd>
+    <dt>Niveau</dt><dd><span class="badge {{ ao.niveau_classe }}">{{ ao.niveau_libelle }}</span>{% if p.match_source %} <span class="discret">source : {{ p.match_source|join(', ') }}</span>{% endif %}{% if p.decouverte %} <span class="discret">· découverte AWS : {{ p.decouverte }}</span>{% endif %}</dd>
+    <dt>Mots détectés <span class="discret petit">(dans l'AO)</span></dt><dd>{% if ao.mots_trouves %}{{ ao.mots_trouves|join(', ') }}{% if ao.mots_fuzzy %} <span class="badge attention">fuzzy : {{ ao.mots_fuzzy|join(', ') }}</span>{% endif %}{% else %}—{% endif %}
+      {% if p.champs_source %}<div class="discret petit">{% for m, ch in p.champs_source.items() %}{{ m }} ← {{ ch|join(', ') }}{% if not loop.last %} ; {% endif %}{% endfor %}</div>{% endif %}</dd>
+    <dt>CPV trouvés</dt><dd>{% if p.cpv_trouves %}{% for x in p.cpv_trouves %}<div>{{ x.code }} <span class="discret">({{ x.source }} → {{ x.criteres|join(', ') }})</span></div>{% endfor %}{% else %}—{% endif %}</dd>
+    <dt>Lots correspondants</dt><dd>{% if ao.lots_pertinents %}{% for l in ao.lots_pertinents %}<div>{% if l.numero %}<b>{{ l.numero }}</b> {% endif %}{{ l.intitule|surligner(ao.signal.formes) }}{% if l.statut == 'conditionnel' %} <span class="badge attention" title="Signal conditionnel (sols…) : listé grâce à un autre lot répondable">conditionnel</span>{% endif %}</div>{% endfor %}{% else %}—{% endif %}</dd>
+    <dt>Zone</dt><dd>{{ p.zone or '—' }}{% if p.lieux_inconnus %} <span class="discret">(lieu non renseigné)</span>{% endif %}</dd>
+    {% if ao.sols_seulement %}<dt>Marqueur</dt><dd><span class="badge attention">SOLS SEULEMENT</span> {% if ao.regle %}signal conditionnel seul (« sols » / CPV générique), sans aucun terme fort{% else %}retenu uniquement par le mot « sols »{% endif %}</dd>{% endif %}
+    {% if p.raisons_rejet %}<dt>Raisons de rejet</dt><dd>{{ p.raisons_rejet|join(' ; ') }}</dd>{% endif %}
+    <dt>Première détection</dt><dd>{{ ao.premiere_detection_le|datetime }}</dd>
+    <dt>Dernière vérification</dt><dd>{{ ao.derniere_observation_le|datetime }} · version {{ ao.version }} · état {{ ao.etat }}</dd>
+  </dl>
+</section>
+</div>
+
+<section class="carte">
+  <h2>Lots {% if d.lots %}({{ d.lots|length }}){% endif %}</h2>
+  {% if d.lots %}
+  {% set pertinents = ao.lots_pertinents|map(attribute='intitule')|list %}
+  <div class="tableau-conteneur"><table class="tableau lots"><thead><tr><th>N°</th><th>Intitulé</th><th>Description</th><th>CPV</th><th>Lieu</th><th></th>{% if ao.lots_evalues %}<th>Qualification</th>{% endif %}</tr></thead><tbody>
+  {% for l in d.lots %}{% set ev = ao.lots_evalues.get(l.intitule) if ao.lots_evalues else none %}<tr class="{% if l.intitule in pertinents %}pertinent{% endif %}"><td>{{ l.numero or '' }}</td><td>{{ l.intitule|surligner(ao.signal.formes) }}</td><td class="discret">{{ (l.description or '')|surligner(ao.signal.formes) }}</td><td>{{ l.cpv|join(', ') if l.cpv else '—' }}</td><td>{{ l.lieu or '—' }}</td><td>{% if l.intitule in pertinents %}★{% endif %}</td>
+    {% if ao.lots_evalues %}<td class="petit">{% if ev %}<span class="badge {{ ev.classe }}">{{ ev.libelle }}</span>{% if ev.forts %} {{ ev.forts|join(', ') }}{% endif %}{% if ev.cpv_forts %} CPV {{ ev.cpv_forts|join(', ') }}{% endif %}{% if ev.conditionnels %} <span class="discret">cond. {{ ev.conditionnels|join(', ') }}</span>{% endif %}{% if ev.cpv_generiques %} <span class="discret">CPV gén. {{ ev.cpv_generiques|join(', ') }}</span>{% endif %}{% if ev.bloquants %} <span class="discret">hors scope : {{ ev.bloquants|join(', ') }}</span>{% endif %}{% else %}—{% endif %}</td>{% endif %}</tr>{% endfor %}
+  </tbody></table></div>
+  {% else %}<p class="discret">Aucun détail de lot connu — <b>détail des lots non disponible</b> : la plateforme ne l'a pas fourni à AO-SCAN
+    {% if ao.signal.serveur_seul %}(la pertinence de cet AO n'a donc pas pu être vérifiée localement){% endif %}.</p>{% endif %}
+</section>
+
+<section class="carte">
+  <h2>Rectificatifs et avis</h2>
+  {% set comp = d.complement or {} %}
+  {% if d.avis %}<ul>{% for a in d.avis %}<li>{{ a.type or 'avis' }} {% if a.numero %}n° {{ a.numero }}{% endif %} {% if a.date %}— {{ a.date }}{% endif %}{% if a.rectificatif %} <span class="badge attention">rectificatif</span>{% endif %}</li>{% endfor %}</ul>{% endif %}
+  {% if comp.rectificatifs %}<ul>{% for r in comp.rectificatifs %}<li>{{ r }}</li>{% endfor %}</ul>{% endif %}
+  {% if comp.url_rectificatif %}<p><a href="{{ comp.url_rectificatif }}" target="_blank" rel="noopener noreferrer">Rectificatif publié sur la plateforme ↗</a></p>{% endif %}
+  {% if comp.annule %}<p class="alerte">Consultation annulée (indication de la plateforme).</p>{% endif %}
+  {% if not d.avis and not comp.rectificatifs and not comp.url_rectificatif %}<p class="discret">Aucun rectificatif annoncé par la plateforme{% if ao.plateforme in ('ain', 'place') %} (non exposé publiquement sur cette plateforme : voir l'historique des modifications){% endif %}.</p>{% endif %}
+</section>
+
+<section class="carte">
+  <h2>Historique</h2>
+  <h3>Versions</h3>
+  <ul class="petit">{% for v in ao.versions %}<li>v{{ v.version }} — scan #{{ v.scan_id }} — {{ v.observe_le|datetime }} — sources {{ v.sources_json }}</li>{% endfor %}</ul>
+  <h3>Modifications</h3>
+  {% if ao.changements %}
+  <div class="tableau-conteneur"><table class="tableau"><thead><tr><th>Version</th><th>Champ</th><th>Avant</th><th>Après</th><th>Détail</th><th>Détecté le</th></tr></thead><tbody>
+  {% for c in ao.changements %}<tr><td>v{{ c.version_avant }} → v{{ c.version_apres }}</td><td>{{ c.champ }}{% if c.rectificatif_possible %} <span class="badge attention" title="champ typique d'un rectificatif">!</span>{% endif %}</td>
+    <td class="petit">{{ c.avant if c.avant is string else c.avant|json }}</td><td class="petit">{{ c.apres if c.apres is string else c.apres|json }}</td>
+    <td class="petit">{% if c.detail %}{% if c.detail.ajoutes %}ajoutés : {{ c.detail.ajoutes|join(' | ') }}{% endif %}{% if c.detail.retires %} retirés : {{ c.detail.retires|join(' | ') }}{% endif %}{% endif %}</td><td>{{ c.detecte_le|datetime }}</td></tr>{% endfor %}
+  </tbody></table></div>
+  {% else %}<p class="discret">Aucune modification détectée depuis la première détection.</p>{% endif %}
+  <h3>Observations (statut à chaque scan)</h3>
+  <div class="tableau-conteneur"><table class="tableau"><thead><tr><th>Scan</th><th>Campagne</th><th>Date</th><th>Statut</th><th>Détail</th></tr></thead><tbody>
+  {% for o in ao.observations %}<tr><td>#{{ o.scan_id }}</td><td>{% if o.campagne_id %}<a href="/campagnes/{{ o.campagne_id }}">#{{ o.campagne_id }}</a>{% endif %}</td><td>{{ o.collecte_le|datetime }}</td><td>{{ o.statut }}</td><td class="petit">{{ o.detail or '' }}</td></tr>{% endfor %}
+  </tbody></table></div>
+</section>
+
+{% if ao.doublons_probables %}
+<section class="carte"><h2>Doublons probables sur d'autres plateformes <span class="discret">(suggestion, non fusionnée)</span></h2>
+  <ul>{% for x in ao.doublons_probables %}<li><a href="/ao/{{ x.cle }}" target="_blank" rel="noopener noreferrer" title="Ouvrir la fiche du doublon dans un nouvel onglet">{{ x.intitule }}</a> — {{ x.plateforme_libelle }} <span class="discret">({{ x.motif }})</span></li>{% endfor %}</ul></section>
+{% endif %}
+
+<section class="carte">
+  <h2>Diagnostic</h2>
+  <h3>Journal d'examen <span class="discret">(vu par le connecteur → retenu / rejeté)</span></h3>
+  {% if ao.examens %}<div class="tableau-conteneur"><table class="tableau"><thead><tr><th>Scan</th><th>Date</th><th>Source serveur</th><th>Décision</th><th>Critères</th><th>Niveau</th><th>Zone</th><th>Raisons de rejet</th></tr></thead><tbody>
+  {% for x in ao.examens %}<tr><td>#{{ x.scan_id }}</td><td>{{ x.collecte_le|datetime }}</td><td>{{ x.source_serveur }}</td><td>{{ 'retenu' if x.correspond else 'rejeté' }}</td><td class="petit">{{ x.criteres_json }}</td><td>{{ x.niveau or '—' }}</td><td>{{ x.zone or '—' }}</td><td class="petit">{{ x.raisons_rejet_json }}</td></tr>{% endfor %}
+  </tbody></table></div>{% else %}<p class="discret">Aucun examen journalisé (consultation vue avant la mise en place du journal).</p>{% endif %}
+  {% if ao.evenements %}<h3>Événements liés</h3><ul class="petit">{% for e in ao.evenements %}<li>{{ e.horodatage|datetime }} · {{ e.niveau }} · {{ e.etape }} · {{ e.message }}</li>{% endfor %}</ul>{% endif %}
+</section>
+{% endblock %}
+{% block scripts %}<script src="/static/nom_repertoire.js"></script>{% endblock %}

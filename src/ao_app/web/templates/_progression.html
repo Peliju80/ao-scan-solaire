@@ -1,0 +1,51 @@
+{# Progression d'une campagne — rendu serveur, ré-actualisé par /static/app.js (polling) tant que la campagne est en cours. #}
+{% set etats = {"en_attente": ("○", "En attente", "neutre"), "en_cours": ("●", "En cours", "encours"), "termine": ("✓", "Terminé", "ok"),
+                "erreur": ("✕", "Erreur", "erreur"), "non_lance": ("–", "Non lancé", "neutre")} %}
+<div id="progression" data-campagne="{{ campagne.id }}" data-en-cours="{{ 1 if campagne.en_cours else 0 }}">
+  <div class="ligne-titre">
+    <h2>Campagne #{{ campagne.id }} <span class="badge {{ 'encours' if campagne.en_cours else 'neutre' }}" id="campagne-etat">{{ campagne.etat|replace('_', ' ') }}</span></h2>
+    <span class="discret">démarrée le {{ campagne.demarre_le|datetime }}{% if campagne.termine_le %} · terminée le {{ campagne.termine_le|datetime }}{% endif %}
+      · profil {{ campagne.profil }} · {{ campagne.declencheur }}</span>
+  </div>
+  {% set comptes = campagne.plateformes|selectattr('compte')|list %}{% if comptes %}<p class="discret petit" id="comptes-plateformes">Comptes plateformes : {% for p in comptes if p.code in ('aws', 'emp') %}{{ p.nom }} = {{ p.compte }}{% if p.connexion %} ({{ p.connexion }}){% endif %}{% if not loop.last %} ; {% endif %}{% endfor %}</p>{% endif %}
+  {% if campagne.demandee %}<div class="message attention" id="attente-lanceur">En attente du lanceur : la campagne a été enregistrée ; elle sera exécutée par la tâche planifiée du serveur (aucune recherche ne tourne dans le processus Web). Cette page s'actualise automatiquement.</div>{% endif %}
+  {% if campagne.arret_demande and campagne.en_cours %}<div class="message attention">Arrêt demandé : la plateforme en cours termine son travail, les suivantes ne seront pas lancées.</div>{% endif %}
+  <div class="tableau-conteneur"><table class="tableau progression">
+    <thead><tr><th>Plateforme</th><th>État</th><th>Compte</th><th class="num">Examinés</th><th class="num">Retenus</th><th class="num">Nouveaux</th><th class="num">Modifiés</th><th class="num">Identiques</th><th class="num">Erreurs</th><th class="num">Requêtes</th><th>Durée</th><th>Détail</th></tr></thead>
+    <tbody id="progression-lignes">
+    {% for p in campagne.plateformes %}
+      {% set s = p.stats or {} %}{% set e = etats.get(p.etat, ("?", p.etat, "neutre")) %}
+      <tr class="etat-{{ p.etat }}">
+        <td class="nom">{{ p.nom }}</td>
+        <td><span class="badge {{ e[2] }}">{{ e[0] }} {{ e[1] }}</span></td>
+        <td class="discret petit">{{ p.compte or '' }}{% if p.connexion %} · {{ p.connexion }}{% endif %}</td>
+        <td class="num">{{ s.examines|nombre }}</td><td class="num">{{ s.retenus|nombre }}</td><td class="num">{{ s.nouveaux|nombre }}</td>
+        <td class="num">{{ s.modifies|nombre }}</td><td class="num">{{ s.identiques|nombre }}</td><td class="num">{{ s.erreurs|nombre }}</td>
+        <td class="num">{{ (p.requetes if p.requetes is not none else s.requetes)|nombre }}</td>
+        <td>{{ s.duree_s|duree }}</td>
+        <td class="discret detail">{{ p.message or p.derniere_etape or '' }}{% if p.scan_id %} <a href="/campagnes/{{ campagne.id }}#scan-{{ p.scan_id }}">scan #{{ p.scan_id }}</a>{% endif %}</td>
+      </tr>
+    {% endfor %}
+    </tbody>
+  </table></div>
+  <div id="bilan">
+  {% if campagne.bilan %}
+    {% set b = campagne.bilan %}
+    <div class="resume {{ 'ok' if campagne.etat == 'terminee' else 'attention' }}">
+      <strong>{% if campagne.etat == 'terminee' %}Recherche terminée{% elif campagne.etat == 'arretee' %}Recherche arrêtée{% elif campagne.etat == 'terminee_avec_erreurs' %}Recherche terminée avec erreurs{% else %}Recherche {{ campagne.etat|replace('_', ' ') }}{% endif %}</strong>
+      — {{ b.plateformes_terminees }} plateforme(s) analysée(s){% if b.plateformes_erreur %}, {{ b.plateformes_erreur }} en erreur{% endif %}{% if b.plateformes_non_lancees %}, {{ b.plateformes_non_lancees }} non lancée(s){% endif %}
+      <ul class="chiffres">
+        <li><b>{{ b.nouveaux }}</b> nouveaux AO</li><li><b>{{ b.modifies + b.reapparus }}</b> AO modifiés</li><li><b>{{ b.identiques }}</b> déjà connus</li>
+        <li><b>{{ b.clotures }}</b> clôturés</li><li><b>{{ b.disparus }}</b> disparus</li><li><b>{{ b.erreurs }}</b> erreurs</li>
+      </ul>
+      <a href="/ao?etat=nouveaux">Voir les nouveaux</a> · <a href="/ao?etat=modifies">Voir les modifiés</a> · <a href="/campagnes/{{ campagne.id }}">Détail et erreurs</a>
+    </div>
+  {% elif campagne.en_cours %}
+    <p class="discret">{{ campagne.nb_terminees }}/{{ campagne.nb_total }} plateformes terminées · actualisation automatique toutes les 3 s.</p>
+  {% endif %}
+  </div>
+  {% if campagne.en_cours and not campagne.arret_demande %}
+  <form method="post" action="/campagnes/{{ campagne.id }}/arreter" class="inline"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="retour" value="{{ request.url.path }}">
+    <button class="bouton secondaire" type="submit">{% if campagne.demandee %}Annuler la demande{% else %}Arrêter après la plateforme en cours{% endif %}</button></form>
+  {% endif %}
+</div>

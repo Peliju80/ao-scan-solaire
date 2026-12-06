@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block titre %}AO-SCAN{% endblock %}</title>
+  <link rel="icon" href="/static/logo/favicon.ico" sizes="16x16 24x24 32x32 48x48 64x64 128x128 256x256">
+  <link rel="icon" type="image/png" sizes="16x16" href="/static/logo/favicon-16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/static/logo/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="/static/logo/favicon-48.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/static/logo/icon-192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/static/logo/icon-512.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/static/logo/apple-touch-icon-180.png">
+  <link rel="stylesheet" href="/static/style.css">
+  <script>try{var e=localStorage.getItem("ao_sidebar");if(e==="compacte"||e==="ouverte")document.documentElement.classList.add("sidebar-"+e)}catch(x){}</script>
+</head>
+<body class="{% if utilisateur %}avec-sidebar{% else %}sans-sidebar{% endif %}">
+{# Icônes : sprite SVG inline (traits 24×24, aucune dépendance, aucun asset externe). Utilisation : <svg class="ico"><use href="#i-nom"/></svg> #}
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+  <symbol id="i-recherche" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+  <symbol id="i-ao" viewBox="0 0 24 24"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h5"/></symbol>
+  <symbol id="i-campagnes" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m10 8.5 5 3.5-5 3.5z"/></symbol>
+  <symbol id="i-controle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.5 2.5L16 9.5"/></symbol>
+  <symbol id="i-compte" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+  <symbol id="i-entreprise" viewBox="0 0 24 24"><path d="M3 21h18M5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16M9 7h2m2 0h2M9 11h2m2 0h2M9 15h2m2 0h2"/></symbol>
+  <symbol id="i-deconnexion" viewBox="0 0 24 24"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/></symbol>
+  <symbol id="i-export" viewBox="0 0 24 24"><path d="M12 3v12M6 11l6 6 6-6M4 21h16"/></symbol>
+  <symbol id="i-encours" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/></symbol>
+  <symbol id="i-actifs" viewBox="0 0 24 24"><path d="M3 12h4l3-7 4 14 3-7h4"/></symbol>
+  <symbol id="i-nouveaux" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></symbol>
+  <symbol id="i-modifies" viewBox="0 0 24 24"><path d="M4 20h4l10-10-4-4L4 16zM13 7l4 4"/></symbol>
+  <symbol id="i-clotures" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+  <symbol id="i-na" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m6 6 12 12"/></symbol>
+  <symbol id="i-a-repondre" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M12 8v3.5M12 13.5v.5"/></symbol>
+  <symbol id="i-deposes" viewBox="0 0 24 24"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4z"/></symbol>
+  <symbol id="i-telecharges" viewBox="0 0 24 24"><path d="M12 3v11M7 10l5 5 5-5"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></symbol>
+  <symbol id="i-marches-uniques" viewBox="0 0 24 24"><rect x="5" y="5" width="14" height="14" rx="2"/><path d="M12 9v6"/></symbol>
+  <symbol id="i-tous" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+  <symbol id="i-reinitialiser" viewBox="0 0 24 24"><path d="M4 12a8 8 0 1 0 2.5-5.8"/><path d="M4 4v5h5"/></symbol>
+  <symbol id="i-lancer" viewBox="0 0 24 24"><path d="M7 4v16l13-8z"/></symbol>
+  <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></symbol>
+  <symbol id="i-externe" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9"/><path d="M19 13v6a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h6"/></symbol>
+</svg>
+<div class="app">
+{% if utilisateur %}
+<aside class="sidebar" aria-label="Navigation principale">
+  <div class="sidebar-haut">
+    <a class="marque" href="/" title="AO-SCAN — accueil / recherche" aria-label="AO-SCAN — accueil / recherche"><img class="logo" src="/static/logo/ao-scan-nav.png" alt="" width="50" height="28"><span>AO-SCAN</span></a>
+    {# Réduire / développer la navigation : état visuel seulement (classe sur <html>, préférence dans localStorage) — aucune route. #}
+    <button type="button" class="sidebar-basculer" id="sidebar-basculer" title="Réduire / développer la navigation" aria-label="Réduire / développer la navigation" aria-expanded="true"><svg class="ico" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+  </div>
+  <nav class="nav">
+    <a href="/" class="{% if request.url.path == '/' %}actif{% endif %}" title="Recherche"><svg class="ico" aria-hidden="true"><use href="#i-recherche"/></svg><span>Recherche</span></a>
+    <a href="/ao" class="{% if request.url.path.startswith('/ao') %}actif{% endif %}" title="Appels d'offres"><svg class="ico" aria-hidden="true"><use href="#i-ao"/></svg><span>Appels d'offres</span></a>
+    <a href="/campagnes" class="{% if request.url.path.startswith('/campagnes') %}actif{% endif %}" title="Campagnes"><svg class="ico" aria-hidden="true"><use href="#i-campagnes"/></svg><span>Campagnes</span></a>
+    <a href="/controle" class="{% if request.url.path.startswith('/controle') %}actif{% endif %}" title="Contrôler un AO"><svg class="ico" aria-hidden="true"><use href="#i-controle"/></svg><span>Contrôler un AO</span></a>
+    <a href="/compte/plateformes" class="{% if request.url.path.startswith('/compte') %}actif{% endif %}" title="Mon compte"><svg class="ico" aria-hidden="true"><use href="#i-compte"/></svg><span>Mon compte</span></a>
+  </nav>
+  <div class="session">
+    {% if campagne_en_cours %}<a class="pastille encours" href="/campagnes/{{ campagne_en_cours }}" title="Campagne #{{ campagne_en_cours }} en cours"><svg class="ico" aria-hidden="true"><use href="#i-encours"/></svg><span>Campagne #{{ campagne_en_cours }} en cours</span></a>{% endif %}
+    <div class="session-identite">
+      <span class="entreprise" title="Entreprise active (base centrale)"><svg class="ico" aria-hidden="true"><use href="#i-entreprise"/></svg><span>{{ utilisateur.entreprise_nom }}</span></span><span class="sep">·</span><span class="email">{{ utilisateur.email }}</span>
+    </div>
+    <form method="post" action="/deconnexion" class="inline"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="lien" type="submit" title="Déconnexion"><svg class="ico" aria-hidden="true"><use href="#i-deconnexion"/></svg><span>Déconnexion</span></button></form>
+  </div>
+</aside>
+{% else %}
+<header class="entete">
+  <div class="entete-int">
+    <a class="marque" href="/" title="AO-SCAN — accueil / recherche" aria-label="AO-SCAN — accueil / recherche"><img class="logo" src="/static/logo/ao-scan-nav.png" alt="" width="50" height="28"><span>AO-SCAN</span></a>
+  </div>
+</header>
+{% endif %}
+<div class="contenu">
+<main class="principal">
+  {% if message %}<div class="message {{ message[0] }}">{{ message[1] }}</div>{% endif %}
+  {% if secret_ephemere and utilisateur %}<div class="message attention">AO_APP_SECRET n'est pas défini dans <code>.env</code> : les sessions expireront au redémarrage du serveur.</div>{% endif %}
+  {% block contenu %}{% endblock %}
+</main>
+<footer class="pied">AO-SCAN v{{ version_app }} · lecture seule sur les plateformes · aucun LLM pendant les scans</footer>
+</div>
+</div>
+{% if utilisateur %}<script src="/static/sidebar.js" defer></script>{% endif %}
+{% block scripts %}{% endblock %}
+</body>
+</html>

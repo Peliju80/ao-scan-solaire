@@ -1,0 +1,11 @@
+# Dépendances de l'application Web (src/ao_app/) — séparées du moteur de collecte (requirements.txt : requests seul).
+#   pip install -r requirements.txt -r requirements-web.txt
+fastapi>=0.110
+uvicorn>=0.29
+jinja2>=3.1
+python-multipart>=0.0.9
+itsdangerous>=2.1
+httpx>=0.27          # tests des routes (fastapi.testclient)
+cryptography>=42   # coffre des identifiants de plateformes (Fernet) — roues binaires Windows / Linux x86_64, Python 3.11-3.13
+a2wsgi>=1.10       # déploiement Passenger (o2switch) : adaptation ASGI → WSGI de passenger_wsgi.py, pure Python
+openpyxl>=3.1     # export Excel (.xlsx) de la vue courante des AO (21/09/2026), pure Python

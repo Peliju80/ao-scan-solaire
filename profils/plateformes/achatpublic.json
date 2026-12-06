@@ -1,0 +1,10 @@
+{
+  "code": "achatpublic",
+  "nom": "Achatpublic — La salle des marchés",
+  "base_url": "https://www.achatpublic.com",
+  "delai_requetes_s": 2.0,
+  "taille_page": 10,
+  "mode_liste": "recherche_publique",
+  "authentification": "aucune",
+  "note": "Paramètres codés dans src/ao_collecte/achatpublic/plateforme.py ; ce fichier documente la configuration (audit du 18/09/2026, validé). Moteur Struts 2 (pas Atexo MPE). Collecte : recherche temporaire POST rechercheCsl.action (nature + départements du profil, dates vides = consultations ouvertes) → fiche publique de chaque candidate (intitulés de lots, description, CPV, métadonnées DCE/avis/questions) → avis public XML des alloties (CPV/lieu par lot) → filtre métier local → vérification par fiche des clés actives absentes. Aucun compte, aucune recherche sauvegardée, aucun favori, aucun retrait/téléchargement de DCE, aucun getDceDetails. robots.txt du site : Disallow / + Crawl-delay 10 → collecte acceptée par le propriétaire du projet avec 2 s de politesse (décision du 18/09/2026). Aucune fréquence de scan décidée."
+}

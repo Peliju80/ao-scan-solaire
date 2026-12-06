@@ -1,0 +1,9 @@
+{
+ "access_token": "FIXTURE-ACCES-JETON-NON-REEL",
+ "expires_in": 300,
+ "refresh_expires_in": 1800,
+ "refresh_token": "FIXTURE-REFRESH-NON-REEL",
+ "token_type": "Bearer",
+ "scope": "openid email profile",
+ "session_state": "fixture"
+}

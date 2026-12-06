@@ -1,0 +1,54 @@
+{% extends "base.html" %}
+{% block titre %}Contrôler un AO — AO-SCAN{% endblock %}
+{% block contenu %}
+<div class="page-entete"><div><h1>Contrôler un AO</h1>
+<p class="sous-titre">« J'ai trouvé cet AO manuellement : l'application l'a-t-elle trouvé ? » — recherche dans <b>notre base</b> uniquement (aucune requête vers les plateformes).</p></div></div>
+<form method="get" action="/controle" class="carte formulaire">
+  <label>Plateforme <select name="plateforme"><option value="">(détection automatique)</option>{% for code, nom in plateformes %}<option value="{{ code }}" {% if q.get('plateforme') == code %}selected{% endif %}>{{ nom }}</option>{% endfor %}</select></label>
+  <label>Référence ou identifiant <input type="text" name="reference" value="{{ q.get('reference', '') }}" placeholder="ex. 2026-121, CSL_2026_…, CG42-62253"></label>
+  <label>URL de la consultation <input type="url" name="url" value="{{ q.get('url', '') }}" placeholder="https://…"></label>
+  <label>Texte (objet, acheteur) <input type="text" name="texte" value="{{ q.get('texte', '') }}"></label>
+  <button class="bouton principal" type="submit">Vérifier</button>
+</form>
+
+{% if resultat %}
+<section class="carte">
+  {% if resultat.cle_url %}<p class="discret">Clé déduite de l'URL : <code>{{ resultat.cle_url }}</code></p>{% endif %}
+  {% if resultat.trouvees %}
+    <h2><span class="badge ok">TROUVÉ</span> {{ resultat.trouvees|length }} consultation(s) dans la base</h2>
+    <div class="tableau-conteneur"><table class="tableau"><thead><tr><th>Statut</th><th>Objet</th><th>Plateforme</th><th>Retenu</th><th>Niveau</th><th>Détection</th><th>Première détection</th><th>Dernière vérification</th></tr></thead><tbody>
+    {% for e in resultat.trouvees %}<tr><td><span class="badge {{ e.statut_classe }}">{{ e.statut_libelle }}</span></td><td><a href="/ao/{{ e.cle }}">{{ e.intitule }}</a><div class="discret petit">{{ e.cle }}</div></td><td>{{ e.plateforme_libelle }}</td>
+      <td>{% if e.retenu %}oui{% else %}<b>non</b> — {{ e.profil.raisons_rejet|join(' ; ') if e.profil.raisons_rejet else 'hors profil' }}{% endif %}</td><td><span class="badge {{ e.niveau_classe }}">{{ e.niveau_libelle }}</span></td><td>{{ e.raison }}{% if e.mots_trouves %} <span class="discret">({{ e.mots_trouves|join(', ') }})</span>{% endif %}{% if e.regle %}<div class="discret petit">{{ e.decision_profil }}</div>{% endif %}</td>
+      <td>{{ e.premiere_detection_le|datetime }}</td><td>{{ e.derniere_observation_le|datetime }}</td></tr>{% endfor %}
+    </tbody></table></div>
+  {% else %}
+    <h2><span class="badge erreur">NON TROUVÉ</span> dans la base</h2>
+    {% if resultat.supprimees %}
+      <h3>Supprimé manuellement</h3>
+      <div class="tableau-conteneur"><table class="tableau"><thead><tr><th>Clé</th><th>Plateforme</th><th>Intitulé</th><th>Clôture</th><th>Statut au moment</th><th>Supprimé le</th></tr></thead><tbody>
+      {% for x in resultat.supprimees %}<tr><td class="petit">{{ x.cle }}</td><td>{{ x.plateforme|plateforme }}</td><td>{{ x.intitule }}</td><td>{{ x.date_limite|date }}</td><td>{{ x.etat }}</td><td>{{ x.supprime_le|datetime }}</td></tr>{% endfor %}
+      </tbody></table></div>
+      <p class="discret">Cette clé est exclue des scans futurs (décision utilisateur).</p>
+    {% endif %}
+    {% if resultat.examens %}
+      <h3>Traces du journal d'examen</h3>
+      <p>La consultation a été <b>vue par un connecteur</b> puis rejetée ou non conservée :</p>
+      <div class="tableau-conteneur"><table class="tableau"><thead><tr><th>Scan</th><th>Date</th><th>Plateforme</th><th>Clé</th><th>Intitulé</th><th>Source serveur</th><th>Décision</th><th>Critères</th><th>Zone</th><th>Raisons de rejet</th></tr></thead><tbody>
+      {% for x in resultat.examens %}<tr><td>#{{ x.scan_id }}</td><td>{{ x.collecte_le|datetime }}</td><td>{{ x.plateforme|plateforme }}</td><td class="petit">{{ x.cle }}</td><td>{{ x.intitule }}</td><td>{{ x.source_serveur }}</td><td>{{ 'retenu' if x.correspond else 'rejeté' }}</td><td class="petit">{{ x.criteres|join(', ') }}</td><td>{{ x.zone or '—' }}</td><td class="petit">{{ x.raisons_rejet|join(' ; ') if x.raisons_rejet else '—' }}</td></tr>{% endfor %}
+      </tbody></table></div>
+    {% else %}
+      <p>Aucune trace dans le journal d'examen : la consultation n'a <b>jamais été renvoyée</b> par les recherches serveur enregistrées (ou n'a pas été reconnue par les critères saisis).</p>
+      <p class="discret">Hypothèses à vérifier (non conclusives) : mot métier absent des champs indexés par la plateforme, catégorie différente de « Travaux », lieu hors des 12 départements côté serveur, publication postérieure au dernier scan, avis PDF non lu, quota e-marchespublics atteint, référence saisie différente de celle de la plateforme.</p>
+    {% endif %}
+    {% if resultat.scans_recents %}
+      <h3>Derniers scans {% if resultat.plateforme %}({{ resultat.plateforme|plateforme }}){% endif %}</h3>
+      <div class="tableau-conteneur"><table class="tableau"><thead><tr><th>Scan</th><th>Plateforme</th><th>Date</th><th>Campagne</th><th>Liste complète</th><th>Lignes lues</th><th>Erreurs</th><th>Indicateurs</th></tr></thead><tbody>
+      {% for s in resultat.scans_recents %}<tr><td>#{{ s.id }}</td><td>{{ s.plateforme|plateforme }}</td><td>{{ s.collecte_le|datetime }}</td><td>{% if s.campagne_id %}<a href="/campagnes/{{ s.campagne_id }}">#{{ s.campagne_id }}</a>{% endif %}</td><td>{{ 'oui' if s.liste_complete else 'NON' }}</td><td>{{ s.lignes|nombre }}</td><td>{{ s.nb_erreurs }}</td>
+        <td class="petit">{% if s.quota_atteint %}quota EMP atteint · {% endif %}{% if s.captcha %}reCAPTCHA rencontré · {% endif %}{% if s.authentification %}authentification {{ s.authentification }}{% endif %}</td></tr>{% endfor %}
+      </tbody></table></div>
+    {% endif %}
+    <p class="discret">La vérification en direct sur la plateforme et l'analyse IA seront proposées dans une version ultérieure (actions volontaires, jamais automatiques).</p>
+  {% endif %}
+</section>
+{% endif %}
+{% endblock %}

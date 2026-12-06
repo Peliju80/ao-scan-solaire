@@ -1,0 +1,14 @@
+{
+  "code": "emp",
+  "nom": "e-marchespublics (Dematis) — site public + espace entreprise connecté (lecture seule)",
+  "base_url": "https://www.e-marchespublics.com",
+  "base_url_prive": "https://private.e-marchespublics.com",
+  "region_slug": "auvergne-rhone-alpes",
+  "delai_requetes_s": 2.0,
+  "taille_page": 10,
+  "quota_avis_par_scan": 20,
+  "max_pages_alertes": 60,
+  "mode_liste": "recherche_publique_temporaire_par_mot + alertes_recues_gratuit",
+  "authentification": "optionnelle : EMP_LOGIN / EMP_PASSWORD (.env), ancien mode de connexion, lecture seule stricte",
+  "note": "Paramètres codés dans src/ao_collecte/emp/plateforme.py ; ce fichier documente la configuration (architecture hybride validée le 19/09/2026, ré-audit partie D). Découverte : page région (session + CSRF) → POST /notices/search/update category=travaux, where=12 départements du profil interne, une recherche par forme de mot → candidats natifs avec mots responsables ; les relayés « 26-… » (= Abonné, payant) sont EXCLUS (jamais enregistrés, jamais ouverts). Espace connecté (si identifiants) : « Mes alertes reçues » paginée → lignes Source = Gratuit seulement (Abonné = compteur) : parution, date de fin, Clos, RECT, lien Dossier (UUID stable, enregistré, JAMAIS ouvert), infobulle des lots ; fusion par identifiant ; ligne Gratuit en cours absente du public = candidat (veille_emp). Enrichissement : ≤ 20 pages d'avis par scan, public + connecté confondus (avis connecté de préférence : FNS structuré ; reprise unique via le compte des avis publics « non disponible » / PDF) ; aucun contournement du reCAPTCHA. objet = intitulé du marché (jamais le texte intégral) ; lots : Lot N° n, Lot n :, Lot(s) n, LOT <nom> Classification CPV, Description du lot (FNS), Désignation des lots, tableau, infobulle. url_fiche = Dossier (sans ?ong=) pour un Gratuit hébergé en cours, sinon avis public / connecté ; url_publique, url_avis_prive, url_dossier, url_source_externe conservées dans complement. Aucun DCE, aucune écriture (favori, corbeille, mémo, question, dépôt, profil, compte, migration SSO), aucune fréquence de scan décidée."
+}

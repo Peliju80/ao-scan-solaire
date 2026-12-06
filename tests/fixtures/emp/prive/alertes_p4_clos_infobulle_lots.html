@@ -1,0 +1,4085 @@
+
+<style type="text/css">
+    .banner-email-duplicate {
+        position: relative;
+        background: #c9302c;
+        color: #ffffff;
+        padding: 14px 20px;
+        text-align: center;
+        font-size: 14px;
+        font-family: Arial, Helvetica, sans-serif;
+        letter-spacing: 0.2px;
+        box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+        z-index: 999;
+    }
+
+    .banner-email-duplicate a {
+        color: #ffffff;
+        text-decoration: underline;
+        font-weight: bold;
+    }
+
+    .banner-email-duplicate a:hover {
+        opacity: 0.85;
+    }
+
+    @media screen and (max-width: 640px) {
+        .banner-email-duplicate {
+            font-size: 13px;
+            padding: 12px 14px;
+        }
+    }
+</style>
+
+
+<style type="text/css">
+    .banner-switch-auth {
+        position: relative;
+        padding: 14px 20px;
+        text-align: center;
+        font-size: 14px;
+        font-family: Arial, Helvetica, sans-serif;
+        letter-spacing: 0.2px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+        z-index: 999;
+        color: #ffffff;
+    }
+
+    .banner-switch-auth-warning {
+        background: linear-gradient(135deg, #f0ad4e 0%, #ec971f 100%);
+    }
+
+    .banner-switch-auth-success {
+        background: linear-gradient(135deg, #5cb85c 0%, #449d44 100%);
+    }
+
+    .banner-switch-auth a {
+        color: #ffffff;
+        cursor: pointer;
+        border-radius: 3px;
+    }
+
+    .banner-switch-auth a:hover {
+        opacity: 0.92;
+        text-decoration: none;
+    }
+</style>
+
+    <div class="banner-switch-auth banner-switch-auth-warning">
+        Depuis le 24 juin 2026, un nouveau mode de connexion est en place.        <a href="/societe/index.php?rub=verify_auth_information">Merci de vérifier et de valider vos informations de connexion</a>
+    </div>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+
+        "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<HTML>
+
+<HEAD>
+
+    <TITLE>Espace entreprise</TITLE>
+
+
+
+    <!-- Google Tag Manager 2024 -->
+
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+
+                new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+
+            j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+
+            'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+
+        })(window,document,'script','dataLayer','GTM-P9XV86SX');</script>
+
+    <!-- End Google Tag Manager -->
+
+
+
+    <link rel="SHORTCUT ICON" href="/societe/images/dematis.ico"/>
+
+    <link rel="Stylesheet" type="text/css" href="/societe/common/list.css"/>
+
+    <script language="javascript" src="/societe/fonction/script_ent.js"></script>
+
+    <script language="javascript" src="/societe/fonction/script_ajax.js"></script>
+
+
+
+    <script type="text/javascript" src="/common/JQuery/js/jquery-1.5.1.min.js"></script>
+
+    <script type="text/javascript" src="/common/JQuery/js/jquery-ui-1.8.13.custom.min.js"></script>
+
+    <script type="text/javascript" src="/common/JQuery/js/jquery.ui.datepicker-fr.js"></script>
+
+    <link href="/common/JQuery/css/custom-theme/jquery-ui-1.8.13.custom.css" media="screen" rel="stylesheet"
+
+          type="text/css"/>
+
+    <link href='https://fonts.googleapis.com/css?family=Lato:400,700' rel='stylesheet' type='text/css'>
+
+    <script type="text/javascript" src="/common/JQuery/js/jquery.simpletooltip-min.js"></script>
+
+    <script type="text/javascript" src="/common/JQuery/js/jquery-validate/jquery.validate.js"></script>
+
+    <script type="text/javascript" src="/common/JQuery/js/jquery-validate/additional-methods.js"></script>
+
+    <script type="text/javascript" src="/common/JQuery/js/jquery-validate/localization/messages_fr.js"></script>
+
+    <script type="text/javascript" src="/common/JQuery/js/jquery.base64.js"></script>
+
+
+
+        <STYLE TYPE="text/css">
+
+        <!--
+
+        /*
+
+                   TD.rech {
+
+                       font-family:Arial; font-style:normal; font-size:11px; background-repeat:
+
+                   no-repeat;
+
+                   }
+
+                   */
+
+        -->
+
+    </STYLE>
+
+    
+
+</HEAD>
+
+
+
+<BODY LINK="333399" VLINK="333399" ALINK="333399"
+
+      style="width: 995px; height: 100%; margin: 0">
+
+<!-- Google Tag Manager (noscript) 2024 -->
+
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P9XV86SX"
+
+                  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+<!-- End Google Tag Manager (noscript) -->
+
+<script type='text/javascript' src='/common/wz_tooltip.js'></script>
+
+<script type="text/javascript">
+
+
+
+
+
+    $(document).ready(function () {
+
+
+
+
+
+        $("#fermerBannierePub").click(function () {
+
+            $.ajax({
+
+                type: "POST",
+
+                url: "/membre/common/ajaxSetInSessionFlagPubClose.php",
+
+                data: "idSociete=000000",
+
+                success: function () {
+
+                    $("#bannierePub").slideUp("slow");
+
+                }
+
+            });
+
+        });
+
+        $("#bannierePub").hide();
+
+
+
+        $("#fermerBannierePub2").click(function () {
+
+            $.ajax({
+
+                type: "POST",
+
+                url: "/membre/common/ajaxSetInSessionFlagPubClose2.php",
+
+                success: function () {
+
+                    $("#bannierePub2").slideUp("slow");
+
+                }
+
+            });
+
+        });
+
+        $("#bannierePub2").hide();
+
+
+
+        $('#bannierePub').slideDown('slow');
+
+        $('#bannierePub2').slideDown('slow');
+
+
+
+    });
+
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!--<div id="show_modal" style="width:95%;" title="IMPORTANT : Information" align="left">
+
+
+
+        <p style="font-weight: 400;font-family: 'Lato','Helvetica Neue',arial, sans-serif;line-height: 1.3;-webkit-font-smoothing: antialiased;color: #5e6c76;display: block;font-size: 17px;">
+
+
+
+            <br/><br/>Chers utilisateurs,<br><br>
+
+            <u>14/03/2021 - Incident OVH du 10 mars 2021</u> :<br>
+
+            A la suite de l'incendie ayant impacté notre hébergeur et l'accès à nos services, la plateforme est désormais opérationnelle.<br><br>
+
+
+
+            Les procédures sur lesquelles vous n'avez pas pu déposer vos offres ou candidatures du fait de l'indisponibilité de la plateforme ont
+
+            fait ou vont faire l'objet d'un prolongement de la date de remise des offres par les acheteurs.
+
+            Le cas échéant nous vous invitons à contacter directement l'acheteur ou à nous contacter via le tchat.<br><br>
+
+
+
+            Par précaution, si vous avez téléchargé un DCE au cours de la journée du 9 mars, nous vous invitons à réitérer cette opération et à vérifier les
+
+            dépôts que vous avez pu réaliser ce même jour.<br><br>
+
+
+
+            L'Equipe Dematis.
+
+        </p>
+
+    </div>
+
+
+
+    <script language="javascript">
+
+        $(document).ready(function () {
+
+            $("#show_modal").dialog({
+
+                modal: true,
+
+                resizable: false,
+
+                autoOpen: true,
+
+                width: 650,
+
+                height: 545,
+
+                open: function (event, ui) {
+
+                    $('.ui-widget-overlay').bind('click', function () {
+
+                        $("#show_modal").dialog('close');
+
+                    });
+
+                },
+
+                buttons: {
+
+                    "Fermer": function () {
+
+                        $(this).dialog("close");
+
+                    }
+
+                }
+
+            });
+
+        });
+
+    </script>-->
+
+    
+
+
+
+
+
+
+
+<TABLE WIDTH="995px" CELLPADDING="0" CELLSPACING="0" BORDER="0">
+
+    <TR>
+
+                <TD
+
+                BACKGROUND="/bandeau_partenaire_entreprise_49_965"
+
+                height="49" VALIGN="bottom" align="right">            <table>
+
+                <tr>
+
+                    <td style="color: #000000;">
+
+                                        <span
+
+                                                OnMouseOver="this.T_WIDTH=300;return escape('Vous pouvez modifier votre adresse e-mail depuis  la page <i>« Mon compte / Mes coordonnées »</i>.')">                                            Bienvenue
+
+                                              [NOM MASQUÉ]<b>Franck GALLET</b> <b><font
+
+                                                        color="#3A8BCA">(email@masque.invalid)</font></b></span>
+
+
+
+                    </td>
+
+                </tr>
+
+            </table>
+
+
+
+        </TD>
+
+    </TR>
+
+    <TR>
+
+        <TD VALIGN="top"><!-- <img src="/societe/images/bandeau-entreprise49.jpg">-->
+
+                <style type="text/css">
+
+        .OKmenu {
+
+            font-family: Arial;
+
+            text-align: left;
+
+            font-size: 12px;
+
+            display: block;
+
+            width: 150px;
+
+            height: 20px;
+
+            padding-top: 8px;
+
+            padding-left: 10px;
+
+            margin-left: 0px;
+
+            color: #666666;
+
+            background-color: none;
+
+            text-decoration: none;
+
+            font-weight: bold;
+
+            border-bottom: 1px solid #DDDDDD;
+
+            border-left: 1px solid #FFFFFF;
+
+            border-right: 1px solid #FFFFFF;
+
+        }
+
+
+
+        .OKmenu:hover {
+
+            font-family: Arial;
+
+            text-align: left;
+
+            font-size: 12px;
+
+            display: block;
+
+            width: 150px;
+
+            height: 20px;
+
+            padding-top: 8px;
+
+            padding-left: 10px;
+
+            margin-left: 0px;
+
+            color: #000000;
+
+            background-color: #F2F2F2;
+
+            text-decoration: none;
+
+            font-weight: bold;
+
+            border-bottom: 1px solid #CCCCCC;
+
+            border-left: 1px solid #EEEEEE;
+
+            border-right: 1px solid #EEEEEE;
+
+        }
+
+
+
+        .profile-menu {
+
+            position: relative;
+
+            display: inline-block;
+
+        }
+
+
+
+        .profile-trigger {
+
+            cursor: pointer;
+
+            padding: 4px 10px;
+
+            background: #fff;
+
+
+
+            border-left: 1px solid #d8e3ec;
+
+            border-bottom: 1px solid #d8e3ec;
+
+            border-top: 0;
+
+            border-right: 0;
+
+
+
+            border-radius: 0 0 0 18px;
+
+        }
+
+
+
+        .profile-trigger img {
+
+            max-width: 20px;
+
+            vertical-align: middle;
+
+        }
+
+
+
+        .profile-chevron {
+
+            display: inline-block;
+
+            width: 0;
+
+            height: 0;
+
+            margin-left: 6px;
+
+            vertical-align: middle;
+
+            border-left: 4px solid transparent;
+
+            border-right: 4px solid transparent;
+
+            border-top: 5px solid #3a8bca;
+
+        }
+
+
+
+        .profile-dropdown {
+
+            display: none;
+
+            position: absolute;
+
+            right: 0;
+
+            top: 100%;
+
+            background: #ffffff;
+
+            border: 1px solid #e5eaf0;
+
+            border-radius: 10px;
+
+            min-width: 210px;
+
+            z-index: 9999;
+
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+
+            overflow: hidden;
+
+        }
+
+
+
+        .profile-menu:hover .profile-dropdown {
+
+            display: block;
+
+        }
+
+
+
+        .profile-dropdown a {
+
+            display: block;
+
+            padding: 11px 14px;
+
+            color: #263238;
+
+            text-decoration: none;
+
+            text-align: left;
+
+            font-size: 12px;
+
+            font-weight: 600;
+
+            background: #ffffff;
+
+        }
+
+
+
+        .profile-dropdown a:hover {
+
+            background: #f4f8fb;
+
+            color: #3a8bca;
+
+        }
+
+
+
+        .logout-button-field {
+
+            color: #d64545 !important;
+
+            border-top: 1px solid #eef2f5;
+
+        }
+
+
+
+        .environment-popup {
+
+            display: none;
+
+            position: absolute;
+
+            right: 0;
+
+            top: 42px;
+
+            width: 390px;
+
+            background: #ffffff;
+
+            border: 1px solid #e5eaf0;
+
+            border-radius: 14px;
+
+            z-index: 10000;
+
+            box-shadow: 0 18px 45px rgba(0, 0, 0, 0.18);
+
+            text-align: left;
+
+            overflow: hidden;
+
+        }
+
+
+
+        .environment-popup-header {
+
+            background: #3a8bca;
+
+            color: #ffffff;
+
+            padding: 14px 16px;
+
+            font-weight: bold;
+
+            font-size: 14px;
+
+        }
+
+
+
+        .environment-close {
+
+            float: right;
+
+            color: #ffffff;
+
+            text-decoration: none;
+
+            font-weight: bold;
+
+            font-size: 13px;
+
+            line-height: 18px;
+
+            width: 22px;
+
+            height: 22px;
+
+            text-align: center;
+
+            border-radius: 50%;
+
+            background: rgba(255, 255, 255, 0.18);
+
+        }
+
+
+
+        .environment-close:hover {
+
+            color: #ffffff !important;
+
+            background: rgba(255, 255, 255, 0.30);
+
+            text-decoration: none;
+
+        }
+
+
+
+        .environment-popup-body {
+
+            padding: 12px;
+
+            background: #f7f9fb;
+
+        }
+
+
+
+        .environment-card {
+
+            display: flex;
+
+            align-items: center;
+
+            padding: 12px;
+
+            border: 1px solid #e7edf3;
+
+            border-radius: 10px;
+
+            margin-bottom: 10px;
+
+            color: #263238;
+
+            text-decoration: none;
+
+            background: #ffffff;
+
+        }
+
+
+
+        .environment-card:hover {
+
+            background: #f4f8fb;
+
+            border-color: #c9ddea;
+
+            text-decoration: none;
+
+        }
+
+
+
+        .environment-icon {
+
+            width: 30px;
+
+            height: 30px;
+
+            vertical-align: top;
+
+            margin-right: 10px;
+
+        }
+
+
+
+        .environment-info {
+
+            display: inline-block;
+
+            width: 310px;
+
+        }
+
+
+
+        .environment-partner {
+
+            display: block;
+
+            font-weight: bold;
+
+            color: #263238;
+
+            font-size: 13px;
+
+        }
+
+
+
+        .environment-societe {
+
+            display: block;
+
+            color: #5d6d7e;
+
+            font-size: 12px;
+
+            margin-top: 3px;
+
+        }
+
+
+
+        .environment-id {
+
+            display: block;
+
+            color: #8a99a8;
+
+            font-size: 11px;
+
+            margin-top: 5px;
+
+        }
+
+    </style>
+
+
+
+    <TABLE CELLPADDING="0" CELLSPACING="0" background="/societe/images/fond_titre_menu.jpg" height="24" style="width: 995px; border-bottom: 1px solid #AAAAAA;" BORDER="0">
+
+        <TR>
+
+            <TD WIDTH="90px" style="border-right:1px solid #EEEEEE;padding-left:4px"><table cellpadding=0 cellspacing=0 border=0 height=19 width=81 onmouseover="this.background='/societe/images/bouton_a.png'" onmouseout="this.background=''"><tr><td>&nbsp;</td><td align=right><img src='/societe/images/accueil-a.png' border="0"></td><td>&nbsp;</td><td align='center' ><A border=0 class="connect_from_md5" connect_from_md5_url="index.php?rub=rech_complete" HREF="index.php?rub=rech_complete" style="color:#003399;font-weight:bold; text-decoration:none">&nbsp;ACCUEIL</A></td></tr></table></TD><TD WIDTH="145px" style="border-right:1px solid #EEEEEE;"><A border="0" CLASS="catmenu connect_from_md5" connect_from_md5_url="index.php?rub=moncompte" HREF="./index.php?rub=moncompte" onMouseOver="this.T_BGCOLOR='#FFFFFF';this.T_BORDERWIDTH=0;this.T_STICKY=true;this.T_FIX = [90, 74];this.T_WIDTH=158;return escape('<table cellpadding=\'0\' cellspacing=\'0\' border=\'0\' bgcolor=\'\' background=\'/societe/images/fond_menu.jpg\' width=\'150\'><tr><td><A connect_from_md5_url=\'index.php?rub=profil\' class=\'OKmenu connect_from_md5\' HREF=\'./index.php?rub=profil\'>Mes coordonnées</A></td></tr><tr><td><A class=\'OKmenu\' HREF=\'./index.php?rub=fiche\'>Ma fiche annuaire</A></td></tr><tr><td><A class=\'OKmenu\' HREF=\'./index.php?rub=certificat\'>Certificat</A></td></tr><tr><td><A connect_from_md5_url=\'index.php?rub=historique\' class=\'OKmenu connect_from_md5\' HREF=\'./index.php?rub=historique\'>Historique</A></td></tr><tr><td><A connect_from_md5_url=\'index.php?rub=historiqueConnexions\' class=\'OKmenu connect_from_md5\' HREF=\'./index.php?rub=HistoriqueConnexions\'>Historique de connexions</A></td></tr></table>');"><img src=/societe/images/puce1.png border='0'>&nbsp;MON COMPTE</A></TD><TD WIDTH="160px" style="border-right:1px solid #EEEEEE;"><A border="0" connect_from_md5_url="index.php?rub=menumesdocuments" CLASS="catmenu connect_from_md5" HREF="./index.php?rub=menumesdocuments" onMouseOver="this.T_BGCOLOR='#FFFFFF';this.T_BORDERWIDTH=0;this.T_STICKY=true;this.T_FIX = [222, 74];this.T_WIDTH=158;return escape('<table cellpadding=\'0\' cellspacing=\'0\' border=\'0\' bgcolor=\'\' background=\'/societe/images/fond_menu.jpg\' width=\'150\'><tr><td><A connect_from_md5_url=\'index.php?rub=formulaire\' class=\'OKmenu connect_from_md5\' HREF=\'./index.php?rub=formulaire\'>Mes formulaires</A></td></tr><tr><td><A connect_from_md5_url=\'index.php?rub=mes_attestations\' class=\'OKmenu connect_from_md5\' HREF=\'./index.php?rub=mes_attestations\'>Mes attestations</A></td></tr><tr><td><A connect_from_md5_url=\'index.php?rub=autres_documents\' class=\'OKmenu connect_from_md5\' HREF=\'./index.php?rub=autres_documents\'>Autres documents</A></td></tr></table>');"><img src=/societe/images/puce1.png border='0'>&nbsp;MES DOCUMENTS</A></TD><TD WIDTH="175px" style="border-right:1px solid #EEEEEE;"><A border="0" connect_from_md5_url="index.php?rub=menumesconcurrents" CLASS="catmenu connect_from_md5" HREF="./index.php?rub=menumesconcurrents" onMouseOver=";this.T_BGCOLOR='#FFFFFF';this.T_BORDERWIDTH=0;this.T_STICKY=true;this.T_FIX = [382, 74];this.T_WIDTH=158;return escape('<table cellpadding=\'0\' cellspacing=\'0\' border=\'0\' bgcolor=\'\' background=\'/societe/images/fond_menu.jpg\' width=\'150\'><tr><td><A connect_from_md5_url=\'index.php?rub=mes_concurrents_par_mots_cles\' class=\'OKmenu connect_from_md5\' HREF=\'./index.php?rub=mes_concurrents_par_mots_cles\'>Triés par mot clés</A></td></tr><tr><td><A connect_from_md5_url=\'index.php?rub=mes_concurrents_par_concurrents\' class=\'OKmenu connect_from_md5\' HREF=\'./index.php?rub=mes_concurrents_par_concurrents\'>Triés par attributaire</A></td></tr></table>');"><img src=/societe/images/puce1.png border='0'>&nbsp;MES CONCURRENTS</A></TD><TD WIDTH="70px" style="border-right:1px solid #EEEEEE;"><A border="0" connect_from_md5_url="index.php?rub=aide" CLASS="catmenu connect_from_md5" HREF="./index.php?rub=aide" onMouseOver="this.T_BGCOLOR='#FFFFFF';this.T_BORDERWIDTH=0;this.T_STICKY=true;this.T_FIX = [558, 74];this.T_WIDTH=158;return escape('<table cellpadding=\'0\' cellspacing=\'0\' border=\'0\' bgcolor=\'\' background=\'/societe/images/fond_menu.jpg\' width=\'150\'><tr><td><A connect_from_md5_url=\'index.php?rub=autoTest\' class=\'OKmenu connect_from_md5\' HREF=\'./index.php?rub=autoTest\'>Prérequis</A></td></tr><tr><td><A connect_from_md5_url=\'index.php?rub=faq\' class=\'OKmenu connect_from_md5\' HREF=\'./index.php?rub=faq\'>Questions fréquentes</A></td></tr><tr><td><A connect_from_md5_url=\'index.php?rub=tutoriel\' class=\'OKmenu connect_from_md5\' HREF=\'./index.php?rub=tutoriel\'>Tutoriels vidéo</A></td></tr><tr><td><A connect_from_md5_url=\'index.php?rub=guide\' class=\'OKmenu connect_from_md5\' HREF=\'./index.php?rub=guide\'>Guides</A></td></tr><tr><td><A connect_from_md5_url=\'index.php?rub=logiciels\' class=\'OKmenu connect_from_md5\' HREF=\'./index.php?rub=logiciels\'>Logiciels</A></td></tr><tr><td><A connect_from_md5_url=\'index.php?rub=parrainer_ami\' class=\'OKmenu connect_from_md5\' HREF=\'./index.php?rub=parrainer_ami\'>Parrainer un ami</A></td></tr></table>');"><img src=/societe/images/puce1.png border='0'>&nbsp;AIDE</A></TD>                <TD WIDTH="15px" style="border-right:1px solid #EEEEEE;text-align: center">
+
+                    <a style="float:left;margin-left: 10px;text-decoration: none" href="./index.php?rub=centre_messagerie">
+
+                                                    <img border="0" src="/common/centre_messagerie/images/enveloppe_vide.gif" style="float:right;margin-right:10px" />
+
+                            </a>
+
+                </td>
+
+                
+
+            <TD VALIGN="middle" width="160px" align="center">
+
+                                </TD>
+
+
+
+
+
+            <TD VALIGN="middle" align="center" width="200px">
+
+                <table cellpadding="0" cellspacing="0" border="0" width="100%">
+
+                    <tr>
+
+                        <td>&nbsp;</td>
+
+                        <td style="text-align: left;color: #000000;">
+
+                            <b>19/09/2026 - 17:44</b>
+
+                        </td>
+
+
+
+                        <td style="position: relative; text-align: end;">
+
+                            <div class="profile-menu">
+
+                                <div class="profile-trigger">
+
+                                    <img src="/societe/images/profil_user.png" border="0" style="vertical-align:middle;">
+
+                                    <span class="profile-chevron"></span>
+
+                                </div>
+
+
+
+                                <div class="profile-dropdown">
+
+                                    <a href="javascript:void(0);" id="change-environment-link" style="display:none;" onclick="return showEnvironmentPopup();">
+
+                                        Changer d'environnement
+
+                                    </a>
+
+
+
+                                    <a class="logout-button-field" href="?delog=1" >
+
+                                        Se déconnecter
+
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+
+
+                            <div id="environment-popup" class="environment-popup" style="display:none;">
+
+                                <div class="environment-popup-header">
+
+                                    <span>Changer d'environnement</span>
+
+                                    <a href="javascript:void(0);" onclick="return closeEnvironmentPopup();" class="environment-close">X</a>
+
+                                </div>
+
+
+
+                                <div class="environment-popup-body" id="environment-popup-body">
+
+                                    <div class="environment-loading">Chargement...</div>
+
+                                </div>
+
+                            </div>
+
+                        </td>
+
+                    </tr>
+
+                </table>
+
+            </TD>
+
+        </TR>
+
+    </TABLE>
+
+    <div style="float: right"></div>
+
+<script type="text/javascript">
+
+    var environmentsLoaded = false;
+
+
+
+    function loadAvailableEnvironments() {
+
+        var xhr;
+
+
+
+        if (window.XMLHttpRequest) {
+
+            xhr = new XMLHttpRequest();
+
+        } else {
+
+            xhr = new ActiveXObject('Microsoft.XMLHTTP');
+
+        }
+
+
+
+        xhr.onreadystatechange = function () {
+
+            if (xhr.readyState === 4 && xhr.status === 200) {
+
+                var body = document.getElementById('environment-popup-body');
+
+                var link = document.getElementById('change-environment-link');
+
+
+
+                if (!body || !link) {
+
+                    return;
+
+                }
+
+
+
+                if (xhr.responseText && xhr.responseText !== 'EMPTY') {
+
+                    body.innerHTML = xhr.responseText;
+
+                    link.style.display = 'block';
+
+                    environmentsLoaded = true;
+
+                } else {
+
+                    link.style.display = 'none';
+
+                }
+
+            }
+
+        };
+
+
+
+        xhr.open('GET', '/societe/include/available_environments.php', true);
+
+        xhr.send(null);
+
+    }
+
+
+
+    function showEnvironmentPopup() {
+
+        var popup = document.getElementById('environment-popup');
+
+
+
+        if (!popup) {
+
+            return false;
+
+        }
+
+
+
+        popup.style.display = 'block';
+
+
+
+        return false;
+
+    }
+
+
+
+    function closeEnvironmentPopup() {
+
+        var popup = document.getElementById('environment-popup');
+
+
+
+        if (!popup) {
+
+            return false;
+
+        }
+
+
+
+        popup.style.display = 'none';
+
+
+
+        return false;
+
+    }
+
+
+
+    if (window.addEventListener) {
+
+        window.addEventListener('load', loadAvailableEnvironments, false);
+
+    } else if (window.attachEvent) {
+
+        window.attachEvent('onload', loadAvailableEnvironments);
+
+    } else {
+
+        window.onload = loadAvailableEnvironments;
+
+    }
+
+</script>
+
+</TD>
+
+    </TR>
+
+</TABLE>
+
+
+
+
+
+
+
+<!--  PUB  -->
+
+
+
+
+
+<TABLE style="width: 995px;position: relative;" BORDER="0">
+
+    <TR>
+
+        <TD>
+
+
+
+<table width="995px" border="0" cellspacing="0" cellpadding="0">
+
+        <tr>
+
+        <td height="26">
+
+                        <img  src="/images/puce_offre.gif">
+
+            <A
+
+                href="#"
+
+                onclick="javascript:window.open('archives_news.php', null, 'toolbar=0,scrollbars=1,location=0,statusbar=0,menubar=0,resizable=1,width=600,height=300,left=250,top=130');"
+
+                onMouseOver="this.T_WIDTH = 170;
+
+                        return escape('Toutes les dernières actualités et fonctionalités liées au site')">
+
+                    <font color="red"><b>Report : Nouveau mode de connexion à partir du 3 juin 2026</b></font>            </A>
+
+                        <BR><img  src="/images/puce_offre.gif"><A href="boncommande/Presentation-E-marchespublics.pdf" target="_blank">Télécharger la documentation</A>
+
+            <!--
+
+            BL 196
+
+            Supprimer le bon de commande veille qui est sur cette page détinitivement.
+
+            /societe/index.php?rub=alertes_valide&id_veille=1738
+
+            RLE
+
+            Done
+
+            -->
+
+
+
+            <!--ENLEVER LA CONDITION QUI EMPECHE AFFICHAGE DU LIEN VEILLE ELARGIE-->
+
+            
+
+            <br><br>
+
+        </td>
+
+        <td align="right" valign="top" style="padding-right:6px; color: #21459A; font-size:12px;">
+
+                        <span style="font-weight:bold;color:green">Identifiant EMP: ######</span>
+
+                    </td>
+
+    </tr>
+
+</table>
+
+
+
+
+
+<script language="javascript">
+
+    function selection_puce(choix, puce_selection)
+
+    {
+
+        if (choix == 'recherche_manuel')
+
+        {
+
+            var array = new Array("text_tout", "text_travau", "text_fourniture", "text_service");
+
+            var add = array.length;
+
+        }
+
+        if (choix == '1')
+
+        {
+
+            var array = new Array("p_encours", "p_terminees", "p_supprimees");
+
+            var add = array.length;
+
+        }
+
+        if (choix == '2')
+
+        {
+
+            var array = new Array("c_parution", "c_departement", "c_source");
+
+            var add = array.length;
+
+        }
+
+
+
+
+
+        for (var i = 0; i < add; i++)
+
+        {
+
+            valeur = array[i];
+
+            if (valeur != puce_selection)
+
+            {
+
+                document.getElementById(valeur).style.color = '#0033CC';
+
+                document.getElementById(valeur).style.fontWeight = '';
+
+                document.getElementById(valeur).style.textDecoration = 'none';
+
+            } else
+
+            {
+
+                document.getElementById(valeur).style.textDecoration = 'underline';
+
+                document.getElementById(valeur).style.color = '#0033CC';
+
+                document.getElementById(valeur).style.fontWeight = 'bold';
+
+            }
+
+        }
+
+    }
+
+
+
+    function charge(valeur)
+
+    {
+
+        if (valeur == 1)
+
+        {
+
+            document.getElementById('chargement').innerHTML = '<img src="/societe/images/ajax-loader.gif" style="border:1px solid #999999">';
+
+        } else
+
+        {
+
+            document.getElementById('chargement').innerHTML = '';
+
+        }
+
+        document.getElementById('chargement').innerHTML = '';
+
+    }
+
+</script>
+
+
+
+<script language="javascript">
+
+    moisX = ["", "Janvier", "Fevrier", "Mars", "Avril", "Mai", "Juin", "Juillet", "Aout", "Septembre", "Octobre", "Novembre", "Decembre"];
+
+    JourM = ["Di", "Lu", "Ma", "Me", "Je", "Ve", "Sa"];
+
+
+
+    var fermable_microcal = true;
+
+    var select_old = null;
+
+
+
+    var startWeek = 0;//debut de la semaine 0=dim,1=lun,...
+
+    var jourPause = {0: true, 6: true}; //jour de pause de la semaine
+
+    var jourFeriee = {"1-1": "jour an", "1-5": "fête du travail", "8-5": "armistice", "14-7": "fête nationale", "15-8": "ascencion", "1-11": "armistice", "11-11": "toussain", "25-12": "noel"};
+
+
+
+    //structure la date
+
+    function strucDate(dateX)
+
+    {
+
+        return {"pos": dateX.getDay(), "jour": dateX.getDate(), "mois": dateX.getMonth() + 1, "annee": dateX.getFullYear()};
+
+    }
+
+
+
+
+
+    var dateS = strucDate(new Date());//date Selectionné
+
+    var dnow = strucDate(new Date());//date actuelle
+
+
+
+
+
+    //retourne le ième jour du 1er du mois
+
+    function premJourMois(mois, annee)
+
+    {
+
+        return (new Date(annee, mois - 1, 1).getDay());
+
+    }
+
+    //retourne le jour max du mois
+
+    function JmaxMois(mois, annee)
+
+    {
+
+        return (new Date(annee, mois, 0).getDate());
+
+    }
+
+
+
+
+
+    /* Test une date si elle est correct...spécial killer*/
+
+    function testTypeDate(dateEntree)
+
+    {
+
+        tst = false;
+
+        try
+
+        {
+
+            rc = dateEntree.split("/");
+
+            nd = new Date(rc[2], (rc[1] - 1), rc[0]);
+
+            tst = (rc[2] > 1800 && rc[2] < 2200 && rc[2] == nd.getFullYear() && rc[1] == (nd.getMonth() + 1) && rc[0] == nd.getDate());
+
+        } catch (e) {
+
+        }
+
+        return tst;
+
+    }
+
+
+
+    //selection de la zone avec la souris
+
+    function choix(koi, code)
+
+    {
+
+        if (code)
+
+        {
+
+            select_old = koi.style.background;
+
+            koi.style.background = '#c0c0FF';
+
+        } else
+
+        {
+
+            koi.style.background = select_old;
+
+        }
+
+    }
+
+
+
+
+
+    function testTravail(oldX, xx, jj, mm, aa)
+
+    {
+
+        styleX = "font-family:Tahoma;font-size:10px;text-align:center;";
+
+        styleX += (oldX) ? "" : "color:#e0e0e0;";
+
+        styleX += "cursor:pointer;border-right:1px #e0e0e0 solid;border-bottom:1px #e0e0e0 solid;";
+
+        if (jourPause[xx] || jourFeriee[jj + "-" + mm] != null)
+
+            styleX += "background:#f0f0f0;";
+
+        if (jj == dnow.jour && mm == dnow.mois && aa == dnow.annee)
+
+            styleX += "border:1px red solid;";
+
+        return styleX;
+
+    }
+
+
+
+    //test si année bissextile
+
+    function bissextile(annee) {
+
+        return (annee % 4 == 0 && annee % 100 != 0 || annee % 400 == 0);
+
+    }
+
+
+
+    //Retourne le nombre de jour depuis le 1er janvier (num de semaine)
+
+    function nbJAnnee(dateX) {
+
+        var nb_mois = [, 0, 31, 59, 90, 120, 151, 181, 212, 243, 273, 304, 334];
+
+        j = dateX.jour;
+
+        m = dateX.mois;
+
+        a = dateX.annee;
+
+        nb = nb_mois[m] + j - 1;
+
+        if (bissextile(a) && m > 2)
+
+            nb++;
+
+        return nb;
+
+    }
+
+
+
+    //affiche le calendrier
+
+    function view_microcal(actif, ki, source, mxS, axS)
+
+    {
+
+
+
+
+
+        if (actif)
+
+        {
+
+            //decalage du mois su on clique sur -/+
+
+            if (mxS != -1)
+
+            {
+
+                clearTimeout(cc);
+
+                document.getElementById(ki).focus();
+
+                fermable_microcal = true;
+
+                dateS.mois = mxS;
+
+                dateS.annee = axS;
+
+                if (dateS.mois < 1) {
+
+                    dateS.annee--;
+
+                    dateS.mois += 12;
+
+                }
+
+                if (dateS.mois > 12) {
+
+                    dateS.annee++;
+
+                    dateS.mois -= 12;
+
+                }
+
+            }
+
+            //init
+
+            Dstart = (premJourMois(dateS.mois, dateS.annee) + 7 - startWeek) % 7;
+
+            jmaxi = JmaxMois(dateS.mois, dateS.annee);
+
+            jmaxiAvant = JmaxMois((dateS.mois - 1), dateS.annee);
+
+            //si on veux ajouter le numero de la semaine ...
+
+            //idxWeek=parseInt(nbJAnnee(strucDate(new Date(dateS.mois+'-01-'+dateS.annee)))/7,10)+1;
+
+
+
+            ymaxi = parseInt((jmaxi + Dstart + 1) / 7, 10);
+
+
+
+            //generation du tableau
+
+            //--entête
+
+            htm = "<table width='160' style='border:1px solid #555555'><tr style='font-size:10px;font-family:Tahoma;text-align:center;'>";
+
+            htm += "<td style='cursor:pointer;' onclick=\"view_microcal(true,'" + ki + "','" + source + "'," + (dateS.mois - 1) + "," + dateS.annee + ");\">-</td>";
+
+            htm += "<td colspan='5'> <b> " + moisX[dateS.mois] + "</b>&nbsp;" + dateS.annee + "</td>";
+
+            htm += "<td style='cursor:hand;' onclick=\"view_microcal(true,'" + ki + "','" + source + "'," + (dateS.mois + 1) + "," + dateS.annee + ")\">+</td></tr>";
+
+            //--corps
+
+            htm += "<tr>";
+
+            //affichage des jours DLMMJVS
+
+            for (x = 0; x < 7; x++)
+
+                htm += "<td style='font-size:10px;font-family:Tahoma;'><b>" + JourM[(x + startWeek) % 7] + "</b></td>";
+
+            htm += "</tr>"
+
+
+
+
+
+            //------------------------
+
+            for (y = 0; y <= ymaxi; y++)
+
+            {
+
+                htm += "<tr>";
+
+                for (x = 0; x < 7; x++)
+
+                {
+
+                    idxP = y * 7 + x - Dstart + 1; //numero du jour
+
+                    aa = dateS.annee;
+
+                    xx = (x + startWeek) % 7;
+
+                    //jour du mois précedent
+
+                    if (idxP <= 0)
+
+                    {
+
+                        jj = idxP + jmaxiAvant;
+
+                        mm = dateS.mois - 1;
+
+                        if (mm == 0)
+
+                        {
+
+                            mm = 12;
+
+                            aa--;
+
+                        }
+
+                        htm += "<td style='" + testTravail(false, xx, jj, mm, aa) + "' onmouseover='choix(this,true)' onmouseout='choix(this,false)' onclick=\"" + ki + ".value='" + ((jj < 10) ? "0" : "") + jj + "/" + ((mm < 10) ? "0" : "") + mm + "/" + aa + "';" + ki + ".style.color='black';\">" + jj + "</td>";
+
+                    } else if (idxP > jmaxi) //jour du mois suivant
+
+                    {
+
+                        jj = idxP - jmaxi;
+
+                        mm = dateS.mois + 1;
+
+                        if (mm == 13)
+
+                        {
+
+                            mm = 1;
+
+                            aa++;
+
+                        }
+
+
+
+                        htm += "<td style='" + testTravail(false, xx, jj, mm, aa) + "' onmouseover='choix(this,true)' onmouseout='choix(this,false)' onclick=\"document.getElementById('" + ki + "').value='" + ((jj < 10) ? "0" : "") + jj + "/" + ((mm < 10) ? "0" : "") + mm + "/" + aa + "';document.getElementById('" + ki + "').style.color='black';\">" + jj + "</td>";
+
+                    } else //jour du mois en cours
+
+                    {
+
+                        jj = idxP;
+
+                        mm = dateS.mois;
+
+                        htm += "<td style='" + testTravail(true, xx, jj, mm, aa) + "' onmouseover='choix(this,true)' onmouseout='choix(this,false)' onclick=\"document.getElementById('" + ki + "').value='" + ((jj < 10) ? "0" : "") + jj + "/" + ((mm < 10) ? "0" : "") + mm + "/" + aa + "';document.getElementById('" + ki + "').style.color='black';\">" + jj + "</td>";
+
+                    }
+
+                }
+
+                htm += "</tr>"
+
+            }//-------------------------
+
+            htm += "</table>"
+
+            //affiche le tableau
+
+            document.getElementById(source).innerHTML = htm;
+
+            document.getElementById(source).style.visibility = "";
+
+        } else
+
+        {
+
+            //ferme le calendrier
+
+            if (fermable_microcal)
+
+                cc = setTimeout("document.getElementById('" + source + "').style.visibility='hidden'", 500);
+
+        }
+
+    }
+
+
+
+</script>
+
+
+
+
+
+
+
+<script language="javascript">
+
+    $(document).ready(function () {
+
+        var id_partenaire = 49;
+
+        var pref_height = 'auto';
+
+        if (id_partenaire != 101)
+
+            pref_height = 'auto';
+
+
+
+        //JQuery_1_8_13
+
+                $("#connexion_dialog").dialog({
+
+            modal: true,
+
+            resizable: false,
+
+            autoOpen: false,
+
+            width: 550,
+
+            height: pref_height,
+
+            buttons: {
+
+                Fermer: function () {
+
+                    $(this).dialog("close");
+
+                }
+
+            }
+
+        });
+
+        $('.ui-dialog-title-connexion_dialog').css('font-size', 13);
+
+        $('.ui-dialog-content').css('font-size', 13);
+
+
+
+        
+
+            });
+
+
+
+</script>
+
+
+
+<style>
+
+    #connexion_dialog {
+
+        text-align: center;
+
+        padding: 25px 30px !important;
+
+    }
+
+
+
+    #connexion_dialog .connexion-message {
+
+        font-size: 15px;
+
+        line-height: 22px;
+
+        color: #444;
+
+        margin-bottom: 25px;
+
+    }
+
+
+
+    #connexion_dialog .connexion-button {
+
+        display: inline-block;
+
+        padding: 10px 24px;
+
+        background: #b63827;
+
+        color: #fff;
+
+        font-size: 14px;
+
+        font-weight: bold;
+
+        text-decoration: none;
+
+        border-radius: 4px;
+
+    }
+
+
+
+    #connexion_dialog .connexion-button:hover {
+
+        background: #922d20;
+
+        color: #fff;
+
+    }
+
+</style>
+
+
+
+<div id="connexion_dialog" title="Accès aux fonctionnalités avancées" style="display:none">
+
+
+
+    <div class="connexion-message">
+
+        Pour accéder aux fonctionnalités avancées,<br />
+
+        connectez-vous à votre espace privatif sécurisé.
+
+    </div>
+
+
+
+    <a id="connexion_new_auth"
+
+       class="connexion-button"
+
+       href="/acces_membre_entreprise"
+
+       target="_blank">
+
+        Me connecter
+
+    </a>
+
+
+
+</div>
+
+
+
+<table cellpadding="0" cellspacing="0" border="0">
+
+    <tr>
+
+        <td id="onglet_recherche_complete" connect_from_md5_url="index.php?rub=rech_complete" class="connect_from_md5 onglet_blanc" height="37" width="104" align="center" onclick="document.location.href='index.php?rub=rech_complete'">Recherche manuelle</td>
+
+            
+
+        <td style="" id="onglet_profil_veille" connect_from_md5_url="index.php?rub=profil_veille" class="connect_from_md5 onglet_blanc" width="104" align="center" onclick="document.location.href='index.php?rub=profil_veille'">Mon profil de veille</td>
+
+
+
+        <td id="onglet_veille_flash" connect_from_md5_url="index.php?rub=rech_auto" class="connect_from_md5 onglet_blanc" width="104" align="center" onclick="document.location.href='index.php?rub=rech_auto'">Recherche automatique</td>
+
+        <td id="onglet_alerte_recues" connect_from_md5_url="index.php?rub=alertes_recues" class="connect_from_md5 onglet_rouge" width="104" align="center" onclick="document.location.href='index.php?rub=alertes_recues'">Mes alertes reçues</td>
+
+
+
+        <td id="onglet_selection_marches" connect_from_md5_url="index.php?rub=mes_marches&r=4" class="connect_from_md5 onglet_blanc" width="104" align="center" onclick="document.location.href='index.php?rub=mes_marches&r=4'">Mes favoris</td>
+
+                <td id="onglet_accords_cadres" connect_from_md5_url="index.php?rub=accord_cadre" class="connect_from_md5 onglet_blanc" width="104"align="center" onclick="document.location.href='index.php?rub=accord_cadre'">Mes procédures<br />spécifiques</td>
+
+
+
+                    <!-- ONGLET COFFRE-ATTESTATIONS -->
+
+            <td id="onglet_coffre_attestations" connect_from_md5_url="index.php?rub=coffre_attestations" class="connect_from_md5
+
+                onglet_blanc" width="104" align="center"
+
+                onclick="document.location.href='index.php?rub=coffre_attestations'">
+
+                Coffre<br>Attestations
+
+            </td>
+
+                    <td><input type="hidden" style="width:30px" id="readyState" value="2" /><div id="chargement" style="overflow:scroll;display:none">---</div></td>
+
+    </tr>
+
+</table>
+
+
+
+
+
+<div class="bandeau_rouge" style="height: 14px;"></div>
+
+<script>
+
+
+
+                       $(document).ready(function () {
+
+                           $('#loadingBdc').hide();
+
+                           $('#bdc').click(function () {
+
+
+
+                               // Afficher le loading, puis le cacher au bout de 5 scdes.
+
+                               $('#loadingBdc').show();
+
+                               setTimeout(function () {
+
+                                   $('#loadingBdc').hide();
+
+                               }, 4000);
+
+
+
+                               // Disable le bouton de téléchargement du BC, pendant 5 scdes.
+
+                               $('#bdc').hide();
+
+                               setTimeout(function () {
+
+                                   $('#bdc').show();
+
+                               }, 4000);
+
+
+
+                           });
+
+                       });
+
+
+
+</script>
+
+
+    <table cellpadding="0" cellspacing="0" border="0" width="100%" style="padding-left: 9px">
+        <tr>
+            <td width="71%" style="padding-top: -2px">
+                <div id="details">
+                    <table cellpadding="0" cellspacing="0" border="0" width="100%">
+                        <tr>
+                            <td>
+
+                                <table border="0" cellspacing="0" cellpadding="0" width="100%">
+                                    <tr>
+                                        <td><BR>
+                                            <div style="width: 100%; border-bottom: 1px solid #CC0000; padding: 2px">
+                                                <img src="/societe/images/puce_tri.png"/> <b
+                                                        style="color: #003399; font-size: 13px">&nbsp;Recherche sur mes
+                                                    alertes reçues :</b><BR>
+                                                <BR>
+                                            </div>
+                                        </td>
+                                    </tr>
+                                    <tr>
+                                        <td height="4" bgcolor="#F7F8F9"></td>
+                                    </tr>
+                                    <tr>
+                                        <td align="left" bgcolor="#F7F8F9"
+                                            style="padding-bottom: 7px; padding-left: 2px; padding-top: 3px; border-bottom: 1px solid #CCCCCC">
+                                            Cette sélection d'appels d'offres reprend ceux pour lesquels vous avez reçu
+                                            une alerte par e-mail <b>
+                                                au cours des 90 derniers jours et dans la limite de 500 avis</b>.
+                                        </td>
+
+
+                                        
+                                            <td width="20">&nbsp;</td>
+                                            <td style="font-size: 11px; padding: 2px; border:2px solid #c7c7c7; border-radius:10px; padding:10px;">
+                                                <span style="color: #0033CC">
+                                                    <b>Marchés correspondant à votre activité:</b><br/>
+                                                </span>
+                                                 <span style="color: #0033CC">9</span><b> consultables gratuitement</b><br/>
+                                                     <span style="color: red;font-weight:bold;">Vous avez actuellement 51</span> <b style="color: red"> marches disponibles en accès
+                                                        premium.</b><br/>
+
+
+                                                    <center><span> <u><a alt="Plus d'informations" target="_blank"
+                                                                         style="cursor:pointer; color:blue;"
+                                                                         onclick="sendToPaywall();"> Plus d'infos </a></u> </span>
+                                                    </center>
+                                                    <!--<center><span> <a alt="Plus d'informations" target="_blank" href="bon_commande_veille_marches_publics_dematis.pdf" > Plus d'infos </a> </span></center>-->
+
+                                                                                                </td>
+                                            
+                                    </tr>
+                                    <tr>
+                                        <td valign="top">
+                                            <div id="recherche_alerte_oui"
+                                                 style="width:100%;">
+                                                <table border="0" cellpadding="0" cellspacing="0" width="100%"
+                                                       style="padding-top: 4px;">
+                                                    <tr>
+                                                        <td width="170" height="24" style="cursor: pointer" onClick="visibilite('recherche_alerte_oui');
+                                                    visibilite('recherche_alerte_non');">&nbsp;&nbsp;<span
+                                                                    style="color: blue; text-decoration: underline">Recherche avancée</span>
+                                                        </td>
+                                                        <td style="cursor: pointer" onClick="visibilite('recherche_alerte_oui');
+                                                    visibilite('recherche_alerte_non');"></td>
+                                                    </tr>
+                                                </table>
+                                            </div>
+
+                                            <div id="recherche_alerte_non"
+                                                 style="width:100%;display:none">
+                                                <table border="0" cellpadding="0" cellspacing="0" width="100%"
+                                                       style="padding-top: 4px;">
+                                                    <tr>
+                                                        <td width="170" height="24"
+                                                            style="background-color: #E4EBF4; cursor: pointer" onClick="visibilite('recherche_alerte_oui');
+                                                    visibilite('recherche_alerte_non');">&nbsp;&nbsp;<span
+                                                                    style="color: blue; text-decoration: underline">Recherche avancée</span>
+                                                        </td>
+                                                        <td width="8"
+                                                            style="background-color: #E4EBF4; cursor: pointer"></td>
+                                                        <td width="232"
+                                                            style="background-color: #E4EBF4; cursor: pointer" onClick="visibilite('recherche_alerte_oui');
+                                                    visibilite('recherche_alerte_non');">&nbsp;
+                                                        </td>
+                                                        <td width="99"
+                                                            style="background-color: #E4EBF4; cursor: pointer" onClick="visibilite('recherche_alerte_oui');
+                                                    visibilite('recherche_alerte_non');">&nbsp;
+                                                        </td>
+                                                        <td style="background-color: #E4EBF4; cursor: pointer" onClick="visibilite('recherche_alerte_oui');
+                                                    visibilite('recherche_alerte_non');">&nbsp;
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td width="170" height="24" align="right"
+                                                            style="border-left: 1px solid #E4EBF4;"><span
+                                                                    style="color: #003399; font-size: 11px;">Alertes reçues entre :</span>
+                                                        </td>
+                                                        <td width="8">&nbsp;</td>
+                                                        <td colspan="3" style="border-right: 1px solid #E4EBF4;">
+                                                            <table cellpadding="0" cellspacing="0" border="0"
+                                                                   width="100%" height="24">
+                                                                <tr>
+                                                                    <td> le&nbsp; <input type="text"
+                                                                                               value=""
+                                                                                               id="date_alerte_a"
+                                                                                               name="date_alerte_a"
+                                                                                               onclick="visi_cache('microcal_b');
+                                                                                visi_affiche('microcal_a');"
+                                                                                               onfocus="view_microcal(true, 'date_alerte_a', 'microcal_a', -1, 0);"
+                                                                                               onblur="view_microcal(false, 'date_alerte_a', 'microcal_a', -1, 0);"
+                                                                                               style="width: 100px; font-size: 12px; BACKGROUND-IMAGE: url('/societe/images/note_date.gif'); background-position: center right; BACKGROUND-REPEAT: NO-REPEAT; BACKGROUND-COLOR: #FFFFFF; border: 1px solid #999999"/>
+                                                                            <div id="microcal_a" name="microcal_a"
+                                                                                 style="visibility: hidden; position: absolute; border: 1px solid #EBEEF3; background: #ffffff; margin-left: -15px; margin-top: 5px;"></div>
+                                                                            &nbsp;et le &nbsp; <input type="text"
+                                                                                                      value=""
+                                                                                                      id="date_alerte_b"
+                                                                                                      name="date_alerte_b"
+                                                                                                      onclick="visi_cache('microcal_a');
+                                                                        visi_affiche('microcal_b');"
+                                                                                                      onfocus="view_microcal(true, 'date_alerte_b', 'microcal_b', -1, 0);"
+                                                                                                      onblur="view_microcal(false, 'date_alerte_b', 'microcal_b', -1, 0);"
+                                                                                                      style="width: 100px; font-size: 12px; BACKGROUND-IMAGE: url('/societe/images/note_date.gif'); background-position: center right; BACKGROUND-REPEAT: NO-REPEAT; BACKGROUND-COLOR: #FFFFFF; border: 1px solid #999999"/>
+                                                                            <div id="microcal_b" name="microcal_b"
+                                                                                 style="visibility: hidden; position: absolute; border: 1px solid #EBEEF3; background: #ffffff; margin-left: 125px; margin-top: 5px;"></div>
+                                                                            &nbsp;&nbsp;<font color="blue">Alertes
+                                                                                disponibles sur les 90 derniers jours
+                                                                                uniquement</font>
+                                                                                                                                                </td>
+                                                                </tr>
+                                                                                                                            </table>
+                                                        </td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td colspan="5" height="2"></td>
+                                                    </tr>
+                                                    <tr>
+                                                        <td height="24" align="right"
+                                                            style="border-left: 1px solid #E4EBF4;border-bottom: 1px solid #E4EBF4;">
+                                                            &nbsp;&nbsp;<span style="color: #003399; font-size: 11px">Recherche par mot clef :</span>
+                                                        </td>
+                                                        <td style="border-bottom: 1px solid #E4EBF4;"></td>
+                                                        <td style="border-bottom: 1px solid #E4EBF4;"><input type="text"
+                                                                                                             id="motclef_alerte"
+                                                                                                             value=""
+                                                                                                             style="width: 298px; font-size: 12px"/>
+                                                        </td>
+                                                        <td align="right" style="border-bottom: 1px solid #E4EBF4;">
+                                                            &nbsp;
+                                                        </td>
+                                                        <td style="border-right: 1px solid #E4EBF4;border-bottom: 1px solid #E4EBF4;">
+                                                            &nbsp;
+                                                        </td>
+                                                    </tr>
+                                                </table>
+
+                                                <table cellpadding="0" cellspacing="0" border="0" width="100%"
+                                                       height="34" style="padding-top: 4px">
+                                                    <tr>
+                                                        <td align="right" valign="middle">
+
+                                                            <table cellpadding="0" cellspacing="0" border="0">
+                                                                <tr>
+                                                                    <td width="120"></td>
+                                                                    <td width="190"><input type="button"
+                                                                                           value="Recherchez les alertes"
+                                                                                           style="width: 190px; height: 30px"
+                                                                                           onclick="visi_affiche('flash_envoi');
+                                                                                                   document.location.href = 'index.php?rub=alertes_recues&date1=' + document.getElementById('date_alerte_a').value + '&date2=' + document.getElementById('date_alerte_b').value + '&motclef=' + document.getElementById('motclef_alerte').value + '&page=4&advanced_search';"/></td>
+                                                                </tr>
+                                                            </table>
+                                                        </td>
+                                                    </tr>
+                                                </table>
+                                                <BR>
+
+                                        </td>
+                                    </tr>
+                                </table>
+
+                </div>
+            </td>
+        <tr>
+            <td class="phantom" width="200" align="center" valign="top" style="padding-top: 4px">
+                <table cellpadding="0" cellspacing="0" border="0" width="100%">
+                    <tr>
+                        <td align="center">
+                            <div style="display:none; position:absolute; left:840px; width:120"
+                                 id="flash_envoi" align="center"></div>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+        </tr>
+    </table>
+    </div>
+    </td>
+        </tr>
+    <tr>
+        <td valign="top" colspan="2">
+
+            <table cellpadding="0" cellspacing="0" border="0" width="100%">
+                <tr>
+                    <td align="center" valign="top">                        <table cellpadding="0" cellspacing="0" border="0" width="100%">
+                            <tr>
+                                <td width="200" align="left">
+                                    &nbsp;
+                                </td>
+                                <td align="center" valign="top">
+
+                                    <table cellpadding="0" cellspacing="0" border="0" align="center">
+                                        <tr>
+
+                                                                                            <td width="80" align="center"><span style="color: blue; cursor: pointer"
+                                                                                    onclick="visi_affiche('flash_envoi');
+                                                                                            document.location.href = 'index.php?rub=alertes_recues&date1=&date2=&motclef=&page=3';">précédent</span></td>
+                                                                                                    <td width="16" align="center"><span
+                                                                style="color: blue; cursor: pointer"
+                                                                onclick="visi_affiche('flash_envoi');
+                                                                        document.location.href = 'index.php?rub=alertes_recues&date1=&date2=&motclef=&page=1';">1</span></td>
+                                                                                                        <td width="16" align="center"><span
+                                                                style="color: blue; cursor: pointer"
+                                                                onclick="visi_affiche('flash_envoi');
+                                                                        document.location.href = 'index.php?rub=alertes_recues&date1=&date2=&motclef=&page=2';">2</span></td>
+                                                                                                        <td width="16" align="center"><span
+                                                                style="color: blue; cursor: pointer"
+                                                                onclick="visi_affiche('flash_envoi');
+                                                                        document.location.href = 'index.php?rub=alertes_recues&date1=&date2=&motclef=&page=3';">3</span></td>
+                                                                                                        <td width="16" align="center"><span
+                                                                style="color: blue; cursor: pointer"
+                                                                onclick="visi_affiche('flash_envoi');
+                                                                        document.location.href = 'index.php?rub=alertes_recues&date1=&date2=&motclef=&page=4';"><b>4</b></span></td>
+                                                                                                        <td width="16" align="center"><span
+                                                                style="color: blue; cursor: pointer"
+                                                                onclick="visi_affiche('flash_envoi');
+                                                                        document.location.href = 'index.php?rub=alertes_recues&date1=&date2=&motclef=&page=5';">5</span></td>
+                                                                                                        <td width="16" align="center"><span
+                                                                style="color: blue; cursor: pointer"
+                                                                onclick="visi_affiche('flash_envoi');
+                                                                        document.location.href = 'index.php?rub=alertes_recues&date1=&date2=&motclef=&page=6';">6</span></td>
+                                                                                                        <td width="16" align="center"><span
+                                                                style="color: blue; cursor: pointer"
+                                                                onclick="visi_affiche('flash_envoi');
+                                                                        document.location.href = 'index.php?rub=alertes_recues&date1=&date2=&motclef=&page=7';">7</span></td>
+                                                                                                        <td width="16" align="center"><span
+                                                                style="color: blue; cursor: pointer"
+                                                                onclick="visi_affiche('flash_envoi');
+                                                                        document.location.href = 'index.php?rub=alertes_recues&date1=&date2=&motclef=&page=8';">8</span></td>
+                                                                                                        <td width="16" align="center"><span
+                                                                style="color: blue; cursor: pointer"
+                                                                onclick="visi_affiche('flash_envoi');
+                                                                        document.location.href = 'index.php?rub=alertes_recues&date1=&date2=&motclef=&page=9';">9</span></td>
+                                                                                                        <td width="22" align="center"><span
+                                                                style="color: blue; cursor: pointer"
+                                                                onclick="visi_affiche('flash_envoi');
+                                                                        document.location.href = 'index.php?rub=alertes_recues&date1=&date2=&motclef=&page=10';">10</span></td>
+                                                                                                        <td width="22" align="center"><span
+                                                                style="color: blue; cursor: pointer"
+                                                                onclick="visi_affiche('flash_envoi');
+                                                                        document.location.href = 'index.php?rub=alertes_recues&date1=&date2=&motclef=&page=11';">11</span></td>
+                                                                                                        <td width="22" align="center"><span
+                                                                style="color: blue; cursor: pointer"
+                                                                onclick="visi_affiche('flash_envoi');
+                                                                        document.location.href = 'index.php?rub=alertes_recues&date1=&date2=&motclef=&page=12';">12</span></td>
+                                                                                                        <td width="22" align="center"><span
+                                                                style="color: blue; cursor: pointer"
+                                                                onclick="visi_affiche('flash_envoi');
+                                                                        document.location.href = 'index.php?rub=alertes_recues&date1=&date2=&motclef=&page=13';">13</span></td>
+                                                                                                        <td width="22" align="center"><span
+                                                                style="color: blue; cursor: pointer"
+                                                                onclick="visi_affiche('flash_envoi');
+                                                                        document.location.href = 'index.php?rub=alertes_recues&date1=&date2=&motclef=&page=14';">14</span></td>
+                                                                                                    <td width="80" align="center"><span style="color: blue; cursor: pointer"
+                                                                                    onclick="visi_affiche('flash_envoi');
+                                                                                            document.location.href = 'index.php?rub=alertes_recues&date1=&date2=&motclef=&page=5';">suivant</span></td>
+                                                                                        </tr>
+                                    </table>
+
+                                </td>
+
+
+                                <td align="right" width="200"><a href="./index.php?rub=ma_corbeille_alerte">
+                                        Ma corbeille</a> <a href="./index.php?rub=ma_corbeille_alerte"><img
+                                                src="https://private.e-marchespublics.com/societe/images/corbeille.gif"
+                                                border="0"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                                </td>
+                            </tr>
+                        </table>
+
+                    </td>
+                </tr>
+            </table>
+            <BR>
+            <table class="noselect" cellpadding="3" cellspacing="0" border="0" width="100%">
+                <tr>
+                    <td class="titre_tab_rouge" height="24">Gestion</td>
+                    <td class="titre_tab_rouge" width="50">Source</td>
+                    <td class="titre_tab_rouge" width="30" align="center">D&eacute;pt. (zone)</td>
+                    <td class="titre_tab_rouge">Parution</td>
+                    <td class="titre_tab_rouge">Organisme</td>
+                    <td class="titre_tab_rouge">Objet</td>
+                    <td class="titre_tab_rouge">Lots</td>
+                    <td class="titre_tab_rouge">Type</td>
+                    <td class="titre_tab_rouge">Action</td>
+                    <!--<td class="titre_tab_rouge">Date cand.</td>
+                    <td class="titre_tab_rouge">Date Offre</td>-->
+                    <td class="titre_tab_rouge">Date Fin</td>
+                </tr>
+                
+                        <!--DEBUT REMPLISSAGE TABLEAU !!-->
+                        <tr>
+                            <td class="td_G" align="center" valign="middle">
+
+                                <!--ETOILE FAVORIS-->
+                                <span style="color: #666666">Clos</span><br><br>
+                                <!--MEMO-->
+                                <img style="cursor: pointer"
+                                     alt="Insérer un mémo sur cette procédure"
+                                     src="https://private.e-marchespublics.com/societe/images/logo_memo.gif"
+                                     onClick="window.open('memo_pop.php?id_avis=1166411', 'Commentaire', 'height=350px,width=490px');
+                                             this.src = 'https://private.e-marchespublics.com/societe/images/logo_memo2.gif'"/><br>
+
+                                <img
+                                        style="cursor: pointer;margin-top:5px;margin-bottom:5px"
+                                        alt="Ne plus afficher cette procédure"
+                                        src="/societe/images/corbeille.gif"
+                                        onClick="window.location = './index.php?rub=alertes_recues&page=4&procedure_trash=1166411&source_id_annonce=1_&id_procedure=1166411'"
+                                />
+                            </td>
+                            <td class="td_G">
+                                    <span style="color: #CC0000"><b>
+                                            <!--DRAPEAU FRANCE-->
+                                            <div><img src="/societe/images/flag_fr.jpg" alt="France"/> <br>
+                                                                                            </div>
+
+                                            <!--DETAIL SOURCE + ID PROC-->
+                                            Gratuit</b></span>
+                                <br/>
+                                1166411                            </td>
+                            <td class="td_G"
+                                align="center">43</td>
+                            <td class="td_G">12/06/2026</td>
+                            <td class="td_G">
+                                ST PIERRE EYNAC                            </td>
+                            <td class="td_G">
+                                                                <a href="avis_1166411.html?ong=alerte" class="lien_objet">
+                                    Construction d'une maison d'assistante maternelle, d'un dépôt et d'un bureau infirmier                                </a>
+                            </td>
+                            <td class="td_G" align="center">&nbsp;                            </td>
+                            <td class="td_G"><span
+                                        style="color:red"><b></b></span><br>                            </td>
+                            <td class="td_G" valign="top">
+                                                                    <a href="avis_1166411.html?ong=alerte">Avis</a>
+                                                                    <br/>
+                                 <span style="color: #999999">Dossier</span><br/>
+                                         <span style="color: #999999">D&eacute;pots</span><br/>
+                                        
+                                 <a href="?ong=alerte&avis=1166411&rub=journal">Historique</a>
+                                    <br/>
+                                                                                 <a href="?avis=1166411&type=question&rub=question&ong=alerte">Questions</a>
+                                            <br/>
+                                                                                    <a href="?avis=1166411&rub=formulaire&ong=alerte">Formulaires</a>
+                                        <br/>
+                                        
+                            </td>
+                            <!--<td class="td_G" align="center"><span style="color:#AAAAAA">Voir annonce</span></td>
+                                <td class="td_G" align="center"><span style="color:#FF0000">10/07/2026 à 12 h 00</span></td>-->
+                            <td class="td_G" align="center"><span style="color:#FF0000">10/07/2026 à 12 h 00</span></td>
+                        </tr>
+                            
+
+    <script type="text/javascript">
+
+        $(document).ready(function(){
+
+            $("#demo_1164607").simpletooltip();
+
+            $("#demo_1164607").bind("mouseleave", function(){
+
+                $("#loupe_1164607").hide();
+
+            });
+
+                        
+
+        });
+
+    </script>
+
+
+
+
+
+    <style type="text/css" media="screen">
+
+        .tooltip{width:300px;margin:0;font-size:11px;color:#000;background:#F3F3F3;border:2px solid #d05c4d;font-family: Arial;}
+
+        .tooltip p{margin:0;text-align:left;padding: 5px;}
+
+        .tooltip span strong{font-size: 11px;color: #fff;}
+
+        #titreTip{background-color: #d05c4d; display: block;padding: 2px;}
+
+    </style>
+
+
+
+    <div id="loupe_1164607" class="tooltip">
+
+        <span id="titreTip"><strong>Mots clés ou titre des lots</strong></span>
+
+        <p>
+
+            Travaux
+Accessibilité
+Maçonnerie
+Menuiserie
+Plomberie
+Electricité
+Serrurerie
+<span style="background-color:#FFFF00;color:#CC0000">Carrelage</span>
+Faïence
+Plâtrerie
+Peinture        </p>
+
+    </div>
+
+
+
+
+
+
+
+    
+                        <!--DEBUT REMPLISSAGE TABLEAU !!-->
+                        <tr>
+                            <td class="td_G" align="center" valign="middle">
+
+                                <!--ETOILE FAVORIS-->
+                                <span style="color: #666666">Clos</span><br><br>
+                                <!--MEMO-->
+                                <img style="cursor: pointer"
+                                     alt="Insérer un mémo sur cette procédure"
+                                     src="https://private.e-marchespublics.com/societe/images/logo_memo.gif"
+                                     onClick="window.open('memo_pop.php?id_avis=1164607', 'Commentaire', 'height=350px,width=490px');
+                                             this.src = 'https://private.e-marchespublics.com/societe/images/logo_memo2.gif'"/><br>
+
+                                <img
+                                        style="cursor: pointer;margin-top:5px;margin-bottom:5px"
+                                        alt="Ne plus afficher cette procédure"
+                                        src="/societe/images/corbeille.gif"
+                                        onClick="window.location = './index.php?rub=alertes_recues&page=4&procedure_trash=1164607&source_id_annonce=1_&id_procedure=1164607'"
+                                />
+                            </td>
+                            <td class="td_G">
+                                    <span style="color: #CC0000"><b>
+                                            <!--DRAPEAU FRANCE-->
+                                            <div><img src="/societe/images/flag_fr.jpg" alt="France"/> <br>
+                                                                                            </div>
+
+                                            <!--DETAIL SOURCE + ID PROC-->
+                                            Gratuit</b></span>
+                                <br/>
+                                1164607                            </td>
+                            <td class="td_G"
+                                align="center">38</td>
+                            <td class="td_G">15/06/2026</td>
+                            <td class="td_G">
+                                MAIRIE DE LA TOUR DU PIN                            </td>
+                            <td class="td_G">
+                                                                <a href="avis_1164607.html?ong=alerte" class="lien_objet">
+                                    Accord-cadre mutli-attributaires de travaux d'accessibilité (Ad'AP) sur plusieurs bâtiments municipaux de la Tour-du-Pin                                </a>
+                            </td>
+                            <td class="td_G" align="center"><a id="demo_1164607" href="#loupe_1164607"><img border="0" src="/societe/images/loupe_private.gif" /></a>                            </td>
+                            <td class="td_G"><span
+                                        style="color:red"><b></b></span><br>                            </td>
+                            <td class="td_G" valign="top">
+                                                                    <a href="avis_1164607.html?ong=alerte">Avis</a>
+                                                                    <br/>
+                                 <span style="color: #999999">Dossier</span><br/>
+                                         <span style="color: #999999">D&eacute;pots</span><br/>
+                                        
+                                 <a href="?ong=alerte&avis=1164607&rub=journal">Historique</a>
+                                    <br/>
+                                                                                 <a href="?avis=1164607&type=question&rub=question&ong=alerte">Questions</a>
+                                            <br/>
+                                                                                    <a href="?avis=1164607&rub=formulaire&ong=alerte">Formulaires</a>
+                                        <br/>
+                                        
+                            </td>
+                            <!--<td class="td_G" align="center"><span style="color:#AAAAAA">Voir annonce</span></td>
+                                <td class="td_G" align="center"><span style="color:#FF0000">10/07/2026 à 12h00</span></td>-->
+                            <td class="td_G" align="center"><span style="color:#FF0000">10/07/2026 à 12h00</span></td>
+                        </tr>
+                            
+
+    <script type="text/javascript">
+
+        $(document).ready(function(){
+
+            $("#demo_1166372").simpletooltip();
+
+            $("#demo_1166372").bind("mouseleave", function(){
+
+                $("#loupe_1166372").hide();
+
+            });
+
+                        
+
+        });
+
+    </script>
+
+
+
+
+
+    <style type="text/css" media="screen">
+
+        .tooltip{width:300px;margin:0;font-size:11px;color:#000;background:#F3F3F3;border:2px solid #d05c4d;font-family: Arial;}
+
+        .tooltip p{margin:0;text-align:left;padding: 5px;}
+
+        .tooltip span strong{font-size: 11px;color: #fff;}
+
+        #titreTip{background-color: #d05c4d; display: block;padding: 2px;}
+
+    </style>
+
+
+
+    <div id="loupe_1166372" class="tooltip">
+
+        <span id="titreTip"><strong>Mots clés ou titre des lots</strong></span>
+
+        <p>
+
+            LOT N° 01 - GROS-OeUVRE 
+LOT N° 02 - ÉTANCHÉITÉ 
+LOT N° 03 - MENUISERIES EXTÉRIEURES 
+LOT N° 04 - MENUISERIES INTÉRIEURES 
+LOT N° 05 - PLÂTRERIE - ISOLATION - PEINTURE - <span style="background-color:#FFFF00;color:#CC0000">FAÏENCE</span> 
+LOT N° 06 - REVÊTEMENTS DE SOLS SOUPLES 
+LOT N° 07 - CHAUFFAGE - PLOMBERIE - SANITAIRES - VENTILATION - DESENFUMAGE 
+LOT N° 08 - ELECTRICITE - COURANTS FORTS et FAIBLES 
+LOT N° 09 - DÉSAMIANTAGE        </p>
+
+    </div>
+
+
+
+
+
+
+
+    
+                        <!--DEBUT REMPLISSAGE TABLEAU !!-->
+                        <tr>
+                            <td class="td_G" align="center" valign="middle">
+
+                                <!--ETOILE FAVORIS-->
+                                <span style="color: #666666">Clos</span><br><br>
+                                <!--MEMO-->
+                                <img style="cursor: pointer"
+                                     alt="Insérer un mémo sur cette procédure"
+                                     src="https://private.e-marchespublics.com/societe/images/logo_memo.gif"
+                                     onClick="window.open('memo_pop.php?id_avis=1166372', 'Commentaire', 'height=350px,width=490px');
+                                             this.src = 'https://private.e-marchespublics.com/societe/images/logo_memo2.gif'"/><br>
+
+                                <img
+                                        style="cursor: pointer;margin-top:5px;margin-bottom:5px"
+                                        alt="Ne plus afficher cette procédure"
+                                        src="/societe/images/corbeille.gif"
+                                        onClick="window.location = './index.php?rub=alertes_recues&page=4&procedure_trash=1166372&source_id_annonce=1_&id_procedure=1166372'"
+                                />
+                            </td>
+                            <td class="td_G">
+                                    <span style="color: #CC0000"><b>
+                                            <!--DRAPEAU FRANCE-->
+                                            <div><img src="/societe/images/flag_fr.jpg" alt="France"/> <br>
+                                                                                            </div>
+
+                                            <!--DETAIL SOURCE + ID PROC-->
+                                            Gratuit</b></span>
+                                <br/>
+                                1166372                            </td>
+                            <td class="td_G"
+                                align="center">03</td>
+                            <td class="td_G">12/06/2026</td>
+                            <td class="td_G">
+                                Ehpad Roger Besson                            </td>
+                            <td class="td_G">
+                                                                <a href="avis_1166372.html?ong=alerte" class="lien_objet">
+                                    TRAVAUX DE DESENFUMAGE BATIMENT A, DE BOUCLAGE ECS et CONNEXES                                </a>
+                            </td>
+                            <td class="td_G" align="center"><a id="demo_1166372" href="#loupe_1166372"><img border="0" src="/societe/images/loupe_private.gif" /></a>                            </td>
+                            <td class="td_G"><span
+                                        style="color:red"><b></b></span><br>                            </td>
+                            <td class="td_G" valign="top">
+                                                                    <a href="avis_1166372.html?ong=alerte">Avis</a>
+                                                                    <br/>
+                                 <span style="color: #999999">Dossier</span><br/>
+                                         <span style="color: #999999">D&eacute;pots</span><br/>
+                                        
+                                 <a href="?ong=alerte&avis=1166372&rub=journal">Historique</a>
+                                    <br/>
+                                                                                 <a href="?avis=1166372&type=question&rub=question&ong=alerte">Questions</a>
+                                            <br/>
+                                                                                    <a href="?avis=1166372&rub=formulaire&ong=alerte">Formulaires</a>
+                                        <br/>
+                                        
+                            </td>
+                            <!--<td class="td_G" align="center"><span style="color:#AAAAAA">Voir annonce</span></td>
+                                <td class="td_G" align="center"><span style="color:#FF0000">15/07/2026 à 14h00</span></td>-->
+                            <td class="td_G" align="center"><span style="color:#FF0000">15/07/2026 à 14h00</span></td>
+                        </tr>
+                        
+                        <!--DEBUT REMPLISSAGE TABLEAU !!-->
+                        <tr>
+                            <td class="td_G" align="center" valign="middle">
+
+                                <!--ETOILE FAVORIS-->
+                                <span style="color: #666666">Clos</span><br><br>
+                                <!--MEMO-->
+                                <img style="cursor: pointer"
+                                     alt="Insérer un mémo sur cette procédure"
+                                     src="https://private.e-marchespublics.com/societe/images/logo_memo.gif"
+                                     onClick="window.open('memo_pop.php?id_avis=1166375', 'Commentaire', 'height=350px,width=490px');
+                                             this.src = 'https://private.e-marchespublics.com/societe/images/logo_memo2.gif'"/><br>
+
+                                <img
+                                        style="cursor: pointer;margin-top:5px;margin-bottom:5px"
+                                        alt="Ne plus afficher cette procédure"
+                                        src="/societe/images/corbeille.gif"
+                                        onClick="window.location = './index.php?rub=alertes_recues&page=4&procedure_trash=1166375&source_id_annonce=1_&id_procedure=1166375'"
+                                />
+                            </td>
+                            <td class="td_G">
+                                    <span style="color: #CC0000"><b>
+                                            <!--DRAPEAU FRANCE-->
+                                            <div><img src="/societe/images/flag_fr.jpg" alt="France"/> <br>
+                                                                                            </div>
+
+                                            <!--DETAIL SOURCE + ID PROC-->
+                                            Gratuit</b></span>
+                                <br/>
+                                1166375                            </td>
+                            <td class="td_G"
+                                align="center">69</td>
+                            <td class="td_G">12/06/2026</td>
+                            <td class="td_G">
+                                MAIRIE de SAINT BONNET DES BRUYÈRES                            </td>
+                            <td class="td_G">
+                                                                <a href="avis_1166375.html?ong=alerte" class="lien_objet">
+                                    Réhabilitation complète d'une maison d'habitation et de ses dépendances accolées pour l'aménagement d'un logement locatif à Saint Bonnet Des Bruyères.                                </a>
+                            </td>
+                            <td class="td_G" align="center">&nbsp;                            </td>
+                            <td class="td_G"><span
+                                        style="color:red"><b></b></span><br>                            </td>
+                            <td class="td_G" valign="top">
+                                                                    <a href="avis_1166375.html?ong=alerte">Avis</a>
+                                                                    <br/>
+                                 <span style="color: #999999">Dossier</span><br/>
+                                         <span style="color: #999999">D&eacute;pots</span><br/>
+                                        
+                                 <a href="?ong=alerte&avis=1166375&rub=journal">Historique</a>
+                                    <br/>
+                                                                                 <a href="?avis=1166375&type=question&rub=question&ong=alerte">Questions</a>
+                                            <br/>
+                                                                                    <a href="?avis=1166375&rub=formulaire&ong=alerte">Formulaires</a>
+                                        <br/>
+                                        
+                            </td>
+                            <!--<td class="td_G" align="center"><span style="color:#AAAAAA">Voir annonce</span></td>
+                                <td class="td_G" align="center"><span style="color:#FF0000">17/07/2026 à 12h00</span></td>-->
+                            <td class="td_G" align="center"><span style="color:#FF0000">17/07/2026 à 12h00</span></td>
+                        </tr>
+                            
+
+    <script type="text/javascript">
+
+        $(document).ready(function(){
+
+            $("#demo_26-88720").simpletooltip();
+
+            $("#demo_26-88720").bind("mouseleave", function(){
+
+                $("#loupe_26-88720").hide();
+
+            });
+
+                        
+
+        });
+
+    </script>
+
+
+
+
+
+    <style type="text/css" media="screen">
+
+        .tooltip{width:300px;margin:0;font-size:11px;color:#000;background:#F3F3F3;border:2px solid #d05c4d;font-family: Arial;}
+
+        .tooltip p{margin:0;text-align:left;padding: 5px;}
+
+        .tooltip span strong{font-size: 11px;color: #fff;}
+
+        #titreTip{background-color: #d05c4d; display: block;padding: 2px;}
+
+    </style>
+
+
+
+    <div id="loupe_26-88720" class="tooltip">
+
+        <span id="titreTip"><strong>Mots clés ou titre des lots</strong></span>
+
+        <p>
+
+            - Lot n° 1: - 129 chemin pré monteux - 74290 Talloires-Montmin : 1 - Déconstruction - désamiantage- Lot n° 2: - 129 chemin pré monteux - 74290 Talloires-Montmin : 2 - Terrassement - VRD - espaces verts- Lot n° 3: - 129 chemin pré monteux - 74290 Talloires-Montmin : 3 - Bordures - traitement des surfaces- Lot n° 4: - 129 chemin pré monteux - 74290 Talloires-Montmin : 4 - Clôtures - portails- Lot n° 5: - 129 chemin pré monteux - 74290 Talloires-Montmin : 5 - Gros oeuvre- Lot n° 6: - 129 chemin pré monteux - 74290 Talloires-Montmin : 6 - Charpente et ossature bois - couverture - zinguerie - <br /><b>...Voir annonce</b>        </p>
+
+    </div>
+
+
+
+
+
+
+
+                                <tr>
+                                <td class="td_G" align="center" valign="middle">
+                                    <!--ETOILE FAVORIS-->
+                                    <img style="cursor: pointer" alt="Ajouter à ma sélection"
+                                         src="/societe/images/16_favorites_desac.png" onclick="alert('Vous devez être abonné pour ajouter cette annonce à votre sélection');
+                                                return false;" onmouseover="Tip('Copier ce marché dans vos favoris')"
+                                         onmouseout='UnTip()'/>
+                                    <!--MEMO-->
+                                    <img style="cursor: pointer"
+                                         alt="Insérer un mémo sur cette procédure"
+                                         src="https://private.e-marchespublics.com/societe/images/logo_memo.gif"
+                                         onClick="alert('Vous devez être abonné pour insérer un mémo sur cette procédure');
+                                                     return false;"/>
+
+                                    <img
+                                            style="cursor: pointer;margin-top:5px;margin-bottom:5px"
+                                            alt="Ne plus afficher cette procédure"
+                                            src="/societe/images/corbeille.gif"
+                                            onClick="window.location = './index.php?rub=alertes_recues&page=4&procedure_trash=26-88720&source_id_annonce=2_&id_procedure=26-88720'"
+                                    />
+                                </td>
+
+                                <td class="td_G">Abonné<br/>
+                                    <span style="color: #0033CC">
+                                            <div align="center">
+                                                                                                    <img src="/societe/images/flag_fr.jpg" alt="France"/>
+                                                                                                </div>
+                                        </span>
+                                </td>
+                                <td class="td_G"
+                                    align="center">74</td>
+                                <td class="td_G">14/09/2026</td>
+                                <td class="td_G">Accès abonnés</td>
+                                <td class="td_G">
+                                    <a href="option_payante.html?ong=alerte" class="lien_objet">
+                                        Travaux de construction du centre d'incendie et de secours de Talloires Rive Plein Soleil                                    </a>
+                                </td>
+                                <td class="td_G" align="center"><a id="demo_26-88720" href="#loupe_26-88720"><img border="0" src="/societe/images/loupe_private.gif" /></a>                                </td>
+                                <td class="td_G"><b>AAPC</b><br></td>
+                                <td class="td_G" valign="top">
+                                    <a href="option_payante.html?ong=alerte">Avis</a>
+
+                                    <a href="option_payante.html?ong=alerte">Historique</a><br/>
+                                    <a href="option_payante.html?ong=alerte">Formulaires</a>
+
+                                    <br/>
+                                </td>
+                                <!--<td class="td_G" align="center"><span style="color:#AAAAAA">Voir annonce</span></td>
+                                    <td class="td_G" align="center">12/10/2026<br>&agrave; 12:00</td>-->
+                                <td class="td_G" align="center">12/10/2026<br>&agrave; 12:00</td>
+                            </tr>
+                                
+
+    <script type="text/javascript">
+
+        $(document).ready(function(){
+
+            $("#demo_26-88827").simpletooltip();
+
+            $("#demo_26-88827").bind("mouseleave", function(){
+
+                $("#loupe_26-88827").hide();
+
+            });
+
+                        
+
+        });
+
+    </script>
+
+
+
+
+
+    <style type="text/css" media="screen">
+
+        .tooltip{width:300px;margin:0;font-size:11px;color:#000;background:#F3F3F3;border:2px solid #d05c4d;font-family: Arial;}
+
+        .tooltip p{margin:0;text-align:left;padding: 5px;}
+
+        .tooltip span strong{font-size: 11px;color: #fff;}
+
+        #titreTip{background-color: #d05c4d; display: block;padding: 2px;}
+
+    </style>
+
+
+
+    <div id="loupe_26-88827" class="tooltip">
+
+        <span id="titreTip"><strong>Mots clés ou titre des lots</strong></span>
+
+        <p>
+
+            - Lot n° 1: - BRON 69500 : Maconnerie- Lot n° 2: - BRON 69500 : Platrerie Peinture faux plafond sol <span style="background-color:#FFFF00;color:#CC0000">faience</span>- Lot n° 3: - BRON 69500 : Menuiseries métallerie- Lot n° 4: - BRON 69500 : Plomberie CVC- Lot n° 5: - BRON 69500 : Electricité        </p>
+
+    </div>
+
+
+
+
+
+
+
+                                <tr>
+                                <td class="td_G" align="center" valign="middle">
+                                    <!--ETOILE FAVORIS-->
+                                    <img style="cursor: pointer" alt="Ajouter à ma sélection"
+                                         src="/societe/images/16_favorites_desac.png" onclick="alert('Vous devez être abonné pour ajouter cette annonce à votre sélection');
+                                                return false;" onmouseover="Tip('Copier ce marché dans vos favoris')"
+                                         onmouseout='UnTip()'/>
+                                    <!--MEMO-->
+                                    <img style="cursor: pointer"
+                                         alt="Insérer un mémo sur cette procédure"
+                                         src="https://private.e-marchespublics.com/societe/images/logo_memo.gif"
+                                         onClick="alert('Vous devez être abonné pour insérer un mémo sur cette procédure');
+                                                     return false;"/>
+
+                                    <img
+                                            style="cursor: pointer;margin-top:5px;margin-bottom:5px"
+                                            alt="Ne plus afficher cette procédure"
+                                            src="/societe/images/corbeille.gif"
+                                            onClick="window.location = './index.php?rub=alertes_recues&page=4&procedure_trash=26-88827&source_id_annonce=2_&id_procedure=26-88827'"
+                                    />
+                                </td>
+
+                                <td class="td_G">Abonné<br/>
+                                    <span style="color: #0033CC">
+                                            <div align="center">
+                                                                                                    <img src="/societe/images/flag_fr.jpg" alt="France"/>
+                                                                                                </div>
+                                        </span>
+                                </td>
+                                <td class="td_G"
+                                    align="center">69</td>
+                                <td class="td_G">14/09/2026</td>
+                                <td class="td_G">Accès abonnés</td>
+                                <td class="td_G">
+                                    <a href="option_payante.html?ong=alerte" class="lien_objet">
+                                        25T111 CH LE VINATIER CHLV 111 Pierres plantées aménagement d'une maison de santé pluridisciplinaire                                    </a>
+                                </td>
+                                <td class="td_G" align="center"><a id="demo_26-88827" href="#loupe_26-88827"><img border="0" src="/societe/images/loupe_private.gif" /></a>                                </td>
+                                <td class="td_G"><b>AAPC</b><br></td>
+                                <td class="td_G" valign="top">
+                                    <a href="option_payante.html?ong=alerte">Avis</a>
+
+                                    <a href="option_payante.html?ong=alerte">Historique</a><br/>
+                                    <a href="option_payante.html?ong=alerte">Formulaires</a>
+
+                                    <br/>
+                                </td>
+                                <!--<td class="td_G" align="center"><span style="color:#AAAAAA">Voir annonce</span></td>
+                                    <td class="td_G" align="center">19/10/2026<br>&agrave; 12:00</td>-->
+                                <td class="td_G" align="center">19/10/2026<br>&agrave; 12:00</td>
+                            </tr>
+                                
+
+    <script type="text/javascript">
+
+        $(document).ready(function(){
+
+            $("#demo_26-89051").simpletooltip();
+
+            $("#demo_26-89051").bind("mouseleave", function(){
+
+                $("#loupe_26-89051").hide();
+
+            });
+
+                        
+
+        });
+
+    </script>
+
+
+
+
+
+    <style type="text/css" media="screen">
+
+        .tooltip{width:300px;margin:0;font-size:11px;color:#000;background:#F3F3F3;border:2px solid #d05c4d;font-family: Arial;}
+
+        .tooltip p{margin:0;text-align:left;padding: 5px;}
+
+        .tooltip span strong{font-size: 11px;color: #fff;}
+
+        #titreTip{background-color: #d05c4d; display: block;padding: 2px;}
+
+    </style>
+
+
+
+    <div id="loupe_26-89051" class="tooltip">
+
+        <span id="titreTip"><strong>Mots clés ou titre des lots</strong></span>
+
+        <p>
+
+            - Lot n° 1: - Champagnier : Maçonnerie - Déconstruction VRD- Lot n° 2: - Champagnier : Charpente - Couverture et Bardage- Lot n° 3: - Champagnier : Etanchéité- Lot n° 4: - Champagnier : Menuiseries extérieures aluminium- Lot n° 5: - Champagnier : Serrurerie- Lot n° 6: - Champagnier : Façade - I<span style="background-color:#CCCCFF;color:#0000FF">sol</span>ation par l'extérieur- Lot n° 7: - Champagnier : Cloisons - Doublages - Plafond et Peinture- Lot n° 8: - Champagnier : Menuiserie intérieure- Lot n° 9: - Champagnier : <span style="background-color:#FFFF00;color:#CC0000">Carrelage</span> <span style="background-color:#FFFF00;color:#CC0000">Faïence</span>s- Lot n° 10: - Champagnier : <span style="background-color:#CCFF99;color:#008000">Revêtement</span> de <span style="background-color:#FFCCFF;color:#990099">sol</span>s souples- Lot n° 11: - Champagnier : Électricité- Lot n° 1<br /><b>...Voir annonce</b>        </p>
+
+    </div>
+
+
+
+
+
+
+
+                                <tr>
+                                <td class="td_G" align="center" valign="middle">
+                                    <!--ETOILE FAVORIS-->
+                                    <img style="cursor: pointer" alt="Ajouter à ma sélection"
+                                         src="/societe/images/16_favorites_desac.png" onclick="alert('Vous devez être abonné pour ajouter cette annonce à votre sélection');
+                                                return false;" onmouseover="Tip('Copier ce marché dans vos favoris')"
+                                         onmouseout='UnTip()'/>
+                                    <!--MEMO-->
+                                    <img style="cursor: pointer"
+                                         alt="Insérer un mémo sur cette procédure"
+                                         src="https://private.e-marchespublics.com/societe/images/logo_memo.gif"
+                                         onClick="alert('Vous devez être abonné pour insérer un mémo sur cette procédure');
+                                                     return false;"/>
+
+                                    <img
+                                            style="cursor: pointer;margin-top:5px;margin-bottom:5px"
+                                            alt="Ne plus afficher cette procédure"
+                                            src="/societe/images/corbeille.gif"
+                                            onClick="window.location = './index.php?rub=alertes_recues&page=4&procedure_trash=26-89051&source_id_annonce=2_&id_procedure=26-89051'"
+                                    />
+                                </td>
+
+                                <td class="td_G">Abonné<br/>
+                                    <span style="color: #0033CC">
+                                            <div align="center">
+                                                                                                    <img src="/societe/images/flag_fr.jpg" alt="France"/>
+                                                                                                </div>
+                                        </span>
+                                </td>
+                                <td class="td_G"
+                                    align="center">38</td>
+                                <td class="td_G">15/09/2026</td>
+                                <td class="td_G">Accès abonnés</td>
+                                <td class="td_G">
+                                    <a href="option_payante.html?ong=alerte" class="lien_objet">
+                                        Réhabilitation de l?espace des 4 vents à Champagnier                                    </a>
+                                </td>
+                                <td class="td_G" align="center"><a id="demo_26-89051" href="#loupe_26-89051"><img border="0" src="/societe/images/loupe_private.gif" /></a>                                </td>
+                                <td class="td_G"><b>AAPC</b><br></td>
+                                <td class="td_G" valign="top">
+                                    <a href="option_payante.html?ong=alerte">Avis</a>
+
+                                    <a href="option_payante.html?ong=alerte">Historique</a><br/>
+                                    <a href="option_payante.html?ong=alerte">Formulaires</a>
+
+                                    <br/>
+                                </td>
+                                <!--<td class="td_G" align="center"><span style="color:#AAAAAA">Voir annonce</span></td>
+                                    <td class="td_G" align="center">14/10/2026<br>&agrave; 12:00</td>-->
+                                <td class="td_G" align="center">14/10/2026<br>&agrave; 12:00</td>
+                            </tr>
+                                
+
+    <script type="text/javascript">
+
+        $(document).ready(function(){
+
+            $("#demo_26-89356").simpletooltip();
+
+            $("#demo_26-89356").bind("mouseleave", function(){
+
+                $("#loupe_26-89356").hide();
+
+            });
+
+                        
+
+        });
+
+    </script>
+
+
+
+
+
+    <style type="text/css" media="screen">
+
+        .tooltip{width:300px;margin:0;font-size:11px;color:#000;background:#F3F3F3;border:2px solid #d05c4d;font-family: Arial;}
+
+        .tooltip p{margin:0;text-align:left;padding: 5px;}
+
+        .tooltip span strong{font-size: 11px;color: #fff;}
+
+        #titreTip{background-color: #d05c4d; display: block;padding: 2px;}
+
+    </style>
+
+
+
+    <div id="loupe_26-89356" class="tooltip">
+
+        <span id="titreTip"><strong>Mots clés ou titre des lots</strong></span>
+
+        <p>
+
+            - Lot n° 1: - Centre hospitalier du Cheylard - 1 rue Fernand Lafont - 07160 LE CHEYLARD : 1 : Lot 3 : Charpente bois / couverture tuiles. Lot 3 - Charpente bois / couverture tuiles- Lot n° 2: - Centre hospitalier du Cheylard - 1 rue Fernand Lafont - 07160 LE CHEYLARD : 2 : Lot 5 : <span style="background-color:#FFFF00;color:#CC0000">Revêtement</span>s de façades / I<span style="background-color:#CCCCFF;color:#0000FF">sol</span>ation thermique extérieure. Lot 5 : <span style="background-color:#CCFF99;color:#008000">Revêtement</span>s de façades / I<span style="background-color:#FFCCFF;color:#990099">sol</span>ation thermique extérieure- Lot n° 3: - Centre hospitalier du Cheylard - 1 rue Fernand Lafont - 07160 LE CHEYLARD : 3 : Lot 7 : Serrurerie / Métallerie. Lot 7 : Serrurerie / Métallerie- Lot n° 4: - Centre hospitalier du C<br /><b>...Voir annonce</b>        </p>
+
+    </div>
+
+
+
+
+
+
+
+                                <tr>
+                                <td class="td_G" align="center" valign="middle">
+                                    <!--ETOILE FAVORIS-->
+                                    <img style="cursor: pointer" alt="Ajouter à ma sélection"
+                                         src="/societe/images/16_favorites_desac.png" onclick="alert('Vous devez être abonné pour ajouter cette annonce à votre sélection');
+                                                return false;" onmouseover="Tip('Copier ce marché dans vos favoris')"
+                                         onmouseout='UnTip()'/>
+                                    <!--MEMO-->
+                                    <img style="cursor: pointer"
+                                         alt="Insérer un mémo sur cette procédure"
+                                         src="https://private.e-marchespublics.com/societe/images/logo_memo.gif"
+                                         onClick="alert('Vous devez être abonné pour insérer un mémo sur cette procédure');
+                                                     return false;"/>
+
+                                    <img
+                                            style="cursor: pointer;margin-top:5px;margin-bottom:5px"
+                                            alt="Ne plus afficher cette procédure"
+                                            src="/societe/images/corbeille.gif"
+                                            onClick="window.location = './index.php?rub=alertes_recues&page=4&procedure_trash=26-89356&source_id_annonce=2_&id_procedure=26-89356'"
+                                    />
+                                </td>
+
+                                <td class="td_G">Abonné<br/>
+                                    <span style="color: #0033CC">
+                                            <div align="center">
+                                                                                                    <img src="/societe/images/flag_fr.jpg" alt="France"/>
+                                                                                                </div>
+                                        </span>
+                                </td>
+                                <td class="td_G"
+                                    align="center">26</td>
+                                <td class="td_G">15/09/2026</td>
+                                <td class="td_G">Accès abonnés</td>
+                                <td class="td_G">
+                                    <a href="option_payante.html?ong=alerte" class="lien_objet">
+                                        Extension et réhabilitation du centre hospitalier / Ehpad Fernand Lafont à Le Cheylard (07) --- Lots 3-5-7-13-17-18-19                                    </a>
+                                </td>
+                                <td class="td_G" align="center"><a id="demo_26-89356" href="#loupe_26-89356"><img border="0" src="/societe/images/loupe_private.gif" /></a>                                </td>
+                                <td class="td_G"><b>AAPC</b><br></td>
+                                <td class="td_G" valign="top">
+                                    <a href="option_payante.html?ong=alerte">Avis</a>
+
+                                    <a href="option_payante.html?ong=alerte">Historique</a><br/>
+                                    <a href="option_payante.html?ong=alerte">Formulaires</a>
+
+                                    <br/>
+                                </td>
+                                <!--<td class="td_G" align="center"><span style="color:#AAAAAA">Voir annonce</span></td>
+                                    <td class="td_G" align="center">30/10/2026<br>&agrave; 16:00</td>-->
+                                <td class="td_G" align="center">30/10/2026<br>&agrave; 16:00</td>
+                            </tr>
+                                
+
+    <script type="text/javascript">
+
+        $(document).ready(function(){
+
+            $("#demo_26-89516").simpletooltip();
+
+            $("#demo_26-89516").bind("mouseleave", function(){
+
+                $("#loupe_26-89516").hide();
+
+            });
+
+                        
+
+        });
+
+    </script>
+
+
+
+
+
+    <style type="text/css" media="screen">
+
+        .tooltip{width:300px;margin:0;font-size:11px;color:#000;background:#F3F3F3;border:2px solid #d05c4d;font-family: Arial;}
+
+        .tooltip p{margin:0;text-align:left;padding: 5px;}
+
+        .tooltip span strong{font-size: 11px;color: #fff;}
+
+        #titreTip{background-color: #d05c4d; display: block;padding: 2px;}
+
+    </style>
+
+
+
+    <div id="loupe_26-89516" class="tooltip">
+
+        <span id="titreTip"><strong>Mots clés ou titre des lots</strong></span>
+
+        <p>
+
+            - Lot n° 1: - ESPACES VERTS : Travaux d'espaces verts pour la réalisation d'un ensemble immobilier de 64 logements répartis en 5 bâtiments- Lot n° 2: - TERRASSEMENTS GENERAUX ET VRD : Travaux de terrassements pour la réalisation d'un ensemble immobilier de 64 logements répartis en 5 bâtiments- Lot n° 3: - GROS OEUVRE : Travaux de gros oeuvre pour la réalisation d'un ensemble immobilier de 64 logements répartis en 5 bâtiments- Lot n° 4: - ETANCHEITE : Travaux d'étanchéité pour la réalisation d'un ensemble immobilier de 64 logements répartis en 5 bâtiments- Lot n° 5: - CHARPENTE - COUVERTURE<br /><b>...Voir annonce</b>        </p>
+
+    </div>
+
+
+
+
+
+
+
+                                <tr>
+                                <td class="td_G" align="center" valign="middle">
+                                    <!--ETOILE FAVORIS-->
+                                    <img style="cursor: pointer" alt="Ajouter à ma sélection"
+                                         src="/societe/images/16_favorites_desac.png" onclick="alert('Vous devez être abonné pour ajouter cette annonce à votre sélection');
+                                                return false;" onmouseover="Tip('Copier ce marché dans vos favoris')"
+                                         onmouseout='UnTip()'/>
+                                    <!--MEMO-->
+                                    <img style="cursor: pointer"
+                                         alt="Insérer un mémo sur cette procédure"
+                                         src="https://private.e-marchespublics.com/societe/images/logo_memo.gif"
+                                         onClick="alert('Vous devez être abonné pour insérer un mémo sur cette procédure');
+                                                     return false;"/>
+
+                                    <img
+                                            style="cursor: pointer;margin-top:5px;margin-bottom:5px"
+                                            alt="Ne plus afficher cette procédure"
+                                            src="/societe/images/corbeille.gif"
+                                            onClick="window.location = './index.php?rub=alertes_recues&page=4&procedure_trash=26-89516&source_id_annonce=2_&id_procedure=26-89516'"
+                                    />
+                                </td>
+
+                                <td class="td_G">Abonné<br/>
+                                    <span style="color: #0033CC">
+                                            <div align="center">
+                                                                                                    <img src="/societe/images/flag_fr.jpg" alt="France"/>
+                                                                                                </div>
+                                        </span>
+                                </td>
+                                <td class="td_G"
+                                    align="center">38</td>
+                                <td class="td_G">17/09/2026</td>
+                                <td class="td_G">Accès abonnés</td>
+                                <td class="td_G">
+                                    <a href="option_payante.html?ong=alerte" class="lien_objet">
+                                        Réalisation d'un ensemble immobilier de 64 logements répartis en 5 bâtiments et stationnements                                    </a>
+                                </td>
+                                <td class="td_G" align="center"><a id="demo_26-89516" href="#loupe_26-89516"><img border="0" src="/societe/images/loupe_private.gif" /></a>                                </td>
+                                <td class="td_G"><b>AAPC</b><br></td>
+                                <td class="td_G" valign="top">
+                                    <a href="option_payante.html?ong=alerte">Avis</a>
+
+                                    <a href="option_payante.html?ong=alerte">Historique</a><br/>
+                                    <a href="option_payante.html?ong=alerte">Formulaires</a>
+
+                                    <br/>
+                                </td>
+                                <!--<td class="td_G" align="center">19/10/2026<br>&agrave; 12:00</td>
+                                    <td class="td_G" align="center">19/10/2026<br>&agrave; 12:00</td>-->
+                                <td class="td_G" align="center">19/10/2026<br>&agrave; 12:00</td>
+                            </tr>
+                                
+
+    <script type="text/javascript">
+
+        $(document).ready(function(){
+
+            $("#demo_26-89910").simpletooltip();
+
+            $("#demo_26-89910").bind("mouseleave", function(){
+
+                $("#loupe_26-89910").hide();
+
+            });
+
+                        
+
+        });
+
+    </script>
+
+
+
+
+
+    <style type="text/css" media="screen">
+
+        .tooltip{width:300px;margin:0;font-size:11px;color:#000;background:#F3F3F3;border:2px solid #d05c4d;font-family: Arial;}
+
+        .tooltip p{margin:0;text-align:left;padding: 5px;}
+
+        .tooltip span strong{font-size: 11px;color: #fff;}
+
+        #titreTip{background-color: #d05c4d; display: block;padding: 2px;}
+
+    </style>
+
+
+
+    <div id="loupe_26-89910" class="tooltip">
+
+        <span id="titreTip"><strong>Mots clés ou titre des lots</strong></span>
+
+        <p>
+
+            - Lot n° 1: - Collège de Bissy 73000 Chambéry : 17 : 17 - <span style="background-color:#FFFF00;color:#CC0000">Chape</span>s - <span style="background-color:#FFFF00;color:#CC0000">carrelage</span> - <span style="background-color:#CCCCFF;color:#0000FF">faïence</span>. 17 - <span style="background-color:#CCFF99;color:#008000">Chape</span>s - <span style="background-color:#CCFF99;color:#008000">carrelage</span> - <span style="background-color:#FFCCFF;color:#990099">faïence</span>        </p>
+
+    </div>
+
+
+
+
+
+
+
+                                <tr>
+                                <td class="td_G" align="center" valign="middle">
+                                    <!--ETOILE FAVORIS-->
+                                    <img style="cursor: pointer" alt="Ajouter à ma sélection"
+                                         src="/societe/images/16_favorites_desac.png" onclick="alert('Vous devez être abonné pour ajouter cette annonce à votre sélection');
+                                                return false;" onmouseover="Tip('Copier ce marché dans vos favoris')"
+                                         onmouseout='UnTip()'/>
+                                    <!--MEMO-->
+                                    <img style="cursor: pointer"
+                                         alt="Insérer un mémo sur cette procédure"
+                                         src="https://private.e-marchespublics.com/societe/images/logo_memo.gif"
+                                         onClick="alert('Vous devez être abonné pour insérer un mémo sur cette procédure');
+                                                     return false;"/>
+
+                                    <img
+                                            style="cursor: pointer;margin-top:5px;margin-bottom:5px"
+                                            alt="Ne plus afficher cette procédure"
+                                            src="/societe/images/corbeille.gif"
+                                            onClick="window.location = './index.php?rub=alertes_recues&page=4&procedure_trash=26-89910&source_id_annonce=2_&id_procedure=26-89910'"
+                                    />
+                                </td>
+
+                                <td class="td_G">Abonné<br/>
+                                    <span style="color: #0033CC">
+                                            <div align="center">
+                                                                                                    <img src="/societe/images/flag_fr.jpg" alt="France"/>
+                                                                                                </div>
+                                        </span>
+                                </td>
+                                <td class="td_G"
+                                    align="center">73</td>
+                                <td class="td_G">17/09/2026</td>
+                                <td class="td_G">Accès abonnés</td>
+                                <td class="td_G">
+                                    <a href="option_payante.html?ong=alerte" class="lien_objet">
+                                        Travaux de restructuration du collège de Bissy à Chambéry (73) - Lot 17 <span style="background-color:#CCCCFF;color:#0000FF">Chape</span>s - <span style="background-color:#FFFF00;color:#CC0000">carrelage</span> - <span style="background-color:#CCFF99;color:#008000">faïence</span>                                    </a>
+                                </td>
+                                <td class="td_G" align="center"><a id="demo_26-89910" href="#loupe_26-89910"><img border="0" src="/societe/images/loupe_private.gif" /></a>                                </td>
+                                <td class="td_G"><b>AAPC</b><br></td>
+                                <td class="td_G" valign="top">
+                                    <a href="option_payante.html?ong=alerte">Avis</a>
+
+                                    <a href="option_payante.html?ong=alerte">Historique</a><br/>
+                                    <a href="option_payante.html?ong=alerte">Formulaires</a>
+
+                                    <br/>
+                                </td>
+                                <!--<td class="td_G" align="center"><span style="color:#AAAAAA">Voir annonce</span></td>
+                                    <td class="td_G" align="center">15/10/2026<br>&agrave; 12:00</td>-->
+                                <td class="td_G" align="center">15/10/2026<br>&agrave; 12:00</td>
+                            </tr>
+                                        </table>
+
+            <br/>
+
+            <table cellpadding="0" cellspacing="0" border="0" align="center">
+                <tr>
+
+                                            <td width="80" align="center"><span style="color: blue; cursor: pointer"
+                                                            onclick="visi_affiche('flash_envoi');
+                                                                    document.location.href = 'index.php?rub=alertes_recues&date1=&date2=&motclef=&page=3';">précédent</span></td>
+                                                    <td width="16" align="center"><span style="color: blue; cursor: pointer"
+                                                                                onclick="visi_affiche('flash_envoi');
+                                                                                        document.location.href = 'index.php?rub=alertes_recues&date1=&date2=&motclef=&page=1';">1</span></td>
+                                                        <td width="16" align="center"><span style="color: blue; cursor: pointer"
+                                                                                onclick="visi_affiche('flash_envoi');
+                                                                                        document.location.href = 'index.php?rub=alertes_recues&date1=&date2=&motclef=&page=2';">2</span></td>
+                                                        <td width="16" align="center"><span style="color: blue; cursor: pointer"
+                                                                                onclick="visi_affiche('flash_envoi');
+                                                                                        document.location.href = 'index.php?rub=alertes_recues&date1=&date2=&motclef=&page=3';">3</span></td>
+                                                        <td width="16" align="center"><span style="color: blue; cursor: pointer"
+                                                                                onclick="visi_affiche('flash_envoi');
+                                                                                        document.location.href = 'index.php?rub=alertes_recues&date1=&date2=&motclef=&page=4';"><b>4</b></span></td>
+                                                        <td width="16" align="center"><span style="color: blue; cursor: pointer"
+                                                                                onclick="visi_affiche('flash_envoi');
+                                                                                        document.location.href = 'index.php?rub=alertes_recues&date1=&date2=&motclef=&page=5';">5</span></td>
+                                                        <td width="16" align="center"><span style="color: blue; cursor: pointer"
+                                                                                onclick="visi_affiche('flash_envoi');
+                                                                                        document.location.href = 'index.php?rub=alertes_recues&date1=&date2=&motclef=&page=6';">6</span></td>
+                                                        <td width="16" align="center"><span style="color: blue; cursor: pointer"
+                                                                                onclick="visi_affiche('flash_envoi');
+                                                                                        document.location.href = 'index.php?rub=alertes_recues&date1=&date2=&motclef=&page=7';">7</span></td>
+                                                        <td width="16" align="center"><span style="color: blue; cursor: pointer"
+                                                                                onclick="visi_affiche('flash_envoi');
+                                                                                        document.location.href = 'index.php?rub=alertes_recues&date1=&date2=&motclef=&page=8';">8</span></td>
+                                                        <td width="16" align="center"><span style="color: blue; cursor: pointer"
+                                                                                onclick="visi_affiche('flash_envoi');
+                                                                                        document.location.href = 'index.php?rub=alertes_recues&date1=&date2=&motclef=&page=9';">9</span></td>
+                                                        <td width="22" align="center"><span style="color: blue; cursor: pointer"
+                                                                                onclick="visi_affiche('flash_envoi');
+                                                                                        document.location.href = 'index.php?rub=alertes_recues&date1=&date2=&motclef=&page=10';">10</span></td>
+                                                        <td width="22" align="center"><span style="color: blue; cursor: pointer"
+                                                                                onclick="visi_affiche('flash_envoi');
+                                                                                        document.location.href = 'index.php?rub=alertes_recues&date1=&date2=&motclef=&page=11';">11</span></td>
+                                                        <td width="22" align="center"><span style="color: blue; cursor: pointer"
+                                                                                onclick="visi_affiche('flash_envoi');
+                                                                                        document.location.href = 'index.php?rub=alertes_recues&date1=&date2=&motclef=&page=12';">12</span></td>
+                                                        <td width="22" align="center"><span style="color: blue; cursor: pointer"
+                                                                                onclick="visi_affiche('flash_envoi');
+                                                                                        document.location.href = 'index.php?rub=alertes_recues&date1=&date2=&motclef=&page=13';">13</span></td>
+                                                        <td width="22" align="center"><span style="color: blue; cursor: pointer"
+                                                                                onclick="visi_affiche('flash_envoi');
+                                                                                        document.location.href = 'index.php?rub=alertes_recues&date1=&date2=&motclef=&page=14';">14</span></td>
+                                                    <td width="80" align="center"><span style="color: blue; cursor: pointer"
+                                                            onclick="visi_affiche('flash_envoi');
+                                                                    document.location.href = 'index.php?rub=alertes_recues&date1=&date2=&motclef=&page=5';">suivant</span></td>
+                                        </tr>
+            </table>
+
+            <font style="font-size: smaller;float: right">
+                afficher
+                <select style="font-size: smaller" id="nbparpage">
+                    <option value="10"  selected  >10
+                    </option>
+                    <option value="30"  >30
+                    </option>
+                    <option value="50"  >50
+                    </option>
+                    <option value="100"  >100
+                    </option>
+                </select>
+                marchés par page
+            </font>
+            <script type="text/javascript">
+                $(document).ready(function () {
+                    $('#nbparpage').change(function () {
+                        document.location.href = 'index.php?rub=alertes_recues&date1=&date2=&motclef=&page=1&nb_par_page=' + $('#nbparpage').val();
+                    });
+                });
+            </script>
+
+            </td>
+    </tr>
+    </table>
+
+    <script language="javascript">
+
+function plus(id_procedure){
+
+
+
+//Objet
+
+obj_plus = document.getElementById('plus_'+id_procedure);
+
+obj_loupe = document.getElementById('loupe_'+id_procedure);
+
+
+
+//Visibilité
+
+if(obj_plus.style.display == 'block'){ obj_plus.style.display = 'none'; } else {
+
+obj_plus.style.display = 'block'; }
+
+
+
+//Position
+
+x = 0;
+
+y = 0;
+
+z = (obj_plus.offsetHeight/2 - 10);
+
+
+
+while (obj_loupe.tagName != 'BODY')
+
+{
+
+x += obj_loupe.offsetLeft;
+
+y += obj_loupe.offsetTop;
+
+obj_loupe = obj_loupe.offsetParent;
+
+}
+
+
+
+obj_plus.style.left = (x+25);
+
+obj_plus.style.top = (y-z);
+
+
+
+}
+
+</script>
+<div id="profil_update" style="font-size: 12px" title="Mise à jour de votre profil de veille">
+    <p>
+        Bonjour,<br/>
+        <br/>
+        Vous disposez d'une veille sur un ou plusieurs départements.<br/>
+        <br/>
+        Afin d'affiner votre profil de veille concernant la sélection des annonces en provenance des sites internet,
+        merci de nous indiquer si vous souhaitez inclure les annonces pour lesquelles aucun département n'est
+        spécifié.<br/>
+        <br/>
+        <input type="radio" name="france_entiere" value="1" checked="checked"/> Je souhaite inclure ces annonces dans ma
+        recherche<br/>
+        <input type="radio" name="france_entiere" value="0"/> Je ne souhaite pas inclure ces annonces dans ma
+        recherche<br/>
+        <br/>
+        Ce paramètre reste toujours modifiable dans l'onglet "Mon profil de veille", rubrique "Zone d'alerte".
+    </p>
+</div>
+
+<div id="ajout_dematis_carnet_adresses" style="font-size: 12px;" title="Ajouter Dematis à votre carnet d'adresses">
+    <p>
+        <br/>
+    <div style="text-align: center"><span style="font-size:18px">Ajouter Dematis à votre carnet d'adresses</span><br/>
+        <br/> <br/> <br/>
+        <span style="font-size:14px;font-weight: bold">Pour être certain de recevoir vos alertes,<br/>
+        ajouter <span style="color:red">email@masque.invalid</span> à votre carnet d'adresses.<br/><br/>
+        Veillez également à autoriser <span style="color:red">email@masque.invalid</span> pour recevoir tous les messages de la plateforme.</span>
+    </div>
+    </p>
+</div>
+
+<script language="javascript">
+    $(document).ready(function () {
+        $("#profil_update").dialog({
+            modal: true,
+            autoOpen: false,
+            width: 550,
+            height: 350,
+            resize: false,
+            buttons: {
+                "OK": function () {
+                    $.ajax({
+                        async: false,
+                        type: "POST",
+                        url: "update_france_entiere.php",
+                        data: "id_societe=" +000000 +"&france_entiere=" + $('input[name=france_entiere]:checked').val(),
+                        success: function (data) {
+                        }
+                    });
+                    $(this).dialog("close");
+                }
+            }
+        });
+        $("#ajout_dematis_carnet_adresses").dialog({
+            modal: true,
+            autoOpen: false,
+            width: 550,
+            height: 300,
+            resize: false,
+            buttons: {
+                "OK": function () {
+                    $.ajax({
+                        async: false,
+                        type: "POST",
+                        url: "ajout_dematis_carnet_adresses.php",
+                        data: "id_societe=" +000000,
+                        success: function (data) {
+                        }
+                    });
+                    $(this).dialog("close");
+                },
+                "Me le rappeler plus tard": function () {
+                    $(this).dialog("close");
+                }
+            }
+        });
+        $('.ui-dialog-title').css('font-size', 13);
+        $('.ui-button-text').css('font-size', 13);
+            });
+
+    // Fonction pour redirection Paywall
+    function sendToPaywall() {
+        window.location.href = 'https://private.e-marchespublics.com/societe/option_payante.html?ong=auto';
+    }
+
+
+</script>
+
+
+                <div id="dce_express_never_ordered_dialog" title="DCExpress">
+
+            <div style="text-align:center">
+
+                <br /><br />
+
+                Ce dossier n'est pas disponible sur notre plate-forme.
+
+                <br /><br />
+
+                Dematis vous propose d'aller récupérer ce dossier pour vous.
+
+                <br /><br /><br />
+
+                <img src="/societe/images/dce_express_option_payante.png" />
+
+
+
+
+
+
+
+                <br /><br /><br />
+
+                <button id="fermer">Fermer</button>&nbsp;&nbsp;
+
+                <button id="dce_express_never_ordered_contact">Voir les tarifs</button>
+
+                <br /><br />
+
+            </div>
+
+        </div>
+
+        <script language="javascript">
+
+            $(document).ready(function() {
+
+                $("#dce_express_never_ordered_dialog").dialog({
+
+                    modal: true,
+
+                    resizable: false,
+
+                    autoOpen: false,
+
+                    width: 550,
+
+                    height: 375,
+
+                    open: function() {
+
+                        $('#fermer').blur();
+
+                        $('#dce_express_never_ordered_contact').focus();}
+
+                });
+
+                $("#dce_express_never_ordered_contact").click(function() {
+
+                     $.ajax({
+
+                        async: false,
+
+                        type: "POST",
+
+                        url: "/societe/dce_express/actionsAjax.php",
+
+                        data: "addClick=1&id_societe=000000",
+
+                        success: function(data) {
+
+                             window.open('../../societe/boncommande/BDC DCExpress.pdf','_blank');
+
+                            $("#dce_express_never_ordered_dialog").dialog("close");
+
+                        }
+
+                    });
+
+
+
+                });
+
+                $("#fermer").click(function(){
+
+                    $("#dce_express_never_ordered_dialog").dialog("close");
+
+                });
+
+            });
+
+
+
+        </script>
+
+                        <div id="dce_express_credit_available_dialog" title="Aidez-moi à récupérer ce DCE sur le web!">
+
+            <div>
+
+                <br />
+
+                <div style="float:right;">Crédit restant DCExpress : <span id="dce_express_credit_available"></span></div>
+
+                <div style="clear:both"></div>
+
+                <br />
+
+                <span style="font-weight:bold">Comment ça marche?</span><br />
+
+                <span style="font-style: italic">
+
+                    A compter de votre demande, les équipes Dematis se chargent de récupérer tous les éléments du DCE sur le site web de l'acheteur public ou sur sa plateforme.
+
+                    Dès réception (2 heures ou 24 heures selon demande), nous vous prévenons par mail, ainsi que par un voyant
+
+                    lumineux sur votre interface. Les fichiers se trouveront alors derrière le lien DCE habituel de la plateforme.<br />
+
+                    <br />
+
+                    Si vous envisagez de répondre à ce marché, nous vous recommandons de vous tenir informé sur les éventuelles modifications qui pourraient intervenir en cours de consultation.<br />
+
+                    <br />
+
+                    <u>Rappel</u> : si le DCE n'est disponible que sous une forme papier, ou s'il nécessite un paiement, Dematis ne pourra pas le récupérer.<br />
+
+                    <br /><br />
+
+                </span>
+
+                <div style="float:left;margin-left:50px"><button class="dce_express_order" delivery_time="2h">Je demande ce DCE en <span style="font-weight:bold;color:red">2</span> heures (2 crédits)</button><br /><div style="margin-left:50px">(Jours ouvrés de 8h00 à 17h00)</div></div>
+
+                <div style="float:left;margin-left:50px"><button class="dce_express_order" delivery_time="24h">Je demande ce DCE en <span style="font-weight:bold;color:red">24</span> heures (1 crédit)</button><br /><div style="margin-left:55px">(Hors weekends ou jours fériés)</div></div>
+
+            </div>
+
+        </div>
+
+        <script language="javascript">
+
+            $(document).ready(function() {
+
+                $("#dce_express_credit_available_dialog").dialog({
+
+                    modal: true,
+
+                    resizable: false,
+
+                    autoOpen: false,
+
+                    width: 850,
+
+                    height: 400
+
+                });
+
+                $(".dce_express_order").click(function() {
+
+                    var id_procedure = $("#dce_express_credit_available_dialog").data("id_procedure");
+
+                    if ($(this).attr("delivery_time") == "2h" && $("#dce_express_credit_available_dialog").data("credit") == "1")
+
+                        $("#dce_express_credit_insufficient_dialog").dialog("open");
+
+                    else {
+
+                        $.ajax({
+
+                            async: false,
+
+                            type: "POST",
+
+                            url: "/societe/dce_express/actionsAjax.php",
+
+                            data: "order=1&delivery_time=" + $(this).attr("delivery_time") + "&id_societe=000000&id_procedure=" + id_procedure,
+
+                            success: function(data) {
+
+                                $("#dce_express_credit_available_dialog").dialog("close");
+
+                                $("#dce_express_confirmation").dialog({title: "Aidez-moi à récupérer ce DCE sur le web!", width: 700, height: 225})
+
+                                $("#dce_express_confirmation").children("div").html('<br /><br /><span style="color:blue;font-weight: bold">Votre demande est enregistrée</span><br /><br /><span  style="font-style:italic">Nous vous préviendrons dès que votre DCE sera disponible sur votre espace.</span>');
+
+                                $("#dce_express_confirmation").dialog("open");
+
+                                $(".dce_express_link[id_procedure=" + id_procedure + "]").children("img").attr("src", "/societe/images/dce_express_brown.jpg");
+
+                                $(".dce_express_link[id_procedure=" + id_procedure + "]").attr("etat", "1");
+
+                            }
+
+                        });
+
+                    }
+
+                })
+
+            })
+
+        </script>
+
+                        <div id="dce_express_credit_sold_out_dialog" title="Aidez-moi à récupérer ce DCE sur le web">
+
+            <div style="text-align: center">
+
+                <br /><br />
+
+                <span style="color:red;font-weight:bold">Oups, votre crédit est épuisé!</span><br /><br />
+
+                <span style="font-style:italic">Vous pouvez recharger votre crédit rapidement.</span><br />
+
+                <br /> <br />
+
+                <button id="dce_express_credit_sold_out_contact">Contactez-moi pour recharger mon crédit</button>
+
+                <br /><br />
+
+            </div>
+
+        </div>
+
+        <script language="javascript">
+
+            $(document).ready(function() {
+
+                $("#dce_express_credit_sold_out_dialog").dialog({
+
+                    modal: true,
+
+                    resizable: false,
+
+                    autoOpen: false,
+
+                    width: 500,
+
+                    height: 220
+
+                });
+
+                $("#dce_express_credit_sold_out_contact").click(function() {
+
+                    $.ajax({
+
+                        async: false,
+
+                        type: "POST",
+
+                        url: "/societe/dce_express/actionsAjax.php",
+
+                        data: "sold_out=1&id_societe=000000&id_procedure=" + $("#dce_express_credit_sold_out_dialog").data("id_procedure"),
+
+                        success: function(data) {
+
+                            $("#dce_express_credit_sold_out_dialog").dialog("close");
+
+                            $("#dce_express_confirmation").dialog({title: "Rechargement de crédit", width: 400, height: 250})
+
+                            $("#dce_express_confirmation").children("div").html('<br /><br /><span style="color:blue;font-weight: bold">Votre demande a bien été prise en compte.</span><br /><br />Un conseiller va vous contacter rapidement.<br /><br />');
+
+                            $("#dce_express_confirmation").dialog("open")
+
+                        }
+
+                    });
+
+                });
+
+            })
+
+        </script>
+
+                        <div id="dce_express_credit_insufficient_dialog" title="Aidez-moi à récupérer ce DCE sur le web">
+
+            <div style="text-align: center">
+
+                <br /><br />
+
+                <span style="color:red;font-weight:bold">Oups, votre crédit est insuffisant<br />pour récupérer le DCE en 2 heures</span><br />
+
+                <br /><span style="font-style:italic">Vous pouvez recharger votre crédit rapidement.</span><br />
+
+                <br /> <br />
+
+                <button id="dce_express_credit_insufficient_contact">Contactez-moi pour recharger mon crédit</button>
+
+                <br /><br />
+
+            </div>
+
+        </div>
+
+        <script language="javascript">
+
+            $(document).ready(function() {
+
+                $("#dce_express_credit_insufficient_dialog").dialog({
+
+                    modal: true,
+
+                    resizable: false,
+
+                    autoOpen: false,
+
+                    width: 500,
+
+                    height: 235
+
+                });
+
+                $("#dce_express_credit_insufficient_contact").click(function() {
+
+                    $.ajax({
+
+                        async: false,
+
+                        type: "POST",
+
+                        url: "/societe/dce_express/actionsAjax.php",
+
+                        data: "insufficient=1&id_societe=000000&id_procedure=" + $("#dce_express_credit_available_dialog").data("id_procedure"),
+
+                        success: function(data) {
+
+                            $("#dce_express_credit_insufficient_dialog").dialog("close");
+
+                            $("#dce_express_confirmation").dialog({title: "Rechargement de crédit", width: 400, height: 250})
+
+                            $("#dce_express_confirmation").children("div").html('<br /><br /><span style="color:blue;font-weight: bold">Votre demande a bien été prise en compte.</span><br /><br />Un conseiller va vous contacter rapidement.<br /><br />');
+
+                            $("#dce_express_confirmation").dialog("open");
+
+                            $("#dce_express_credit_available_dialog").dialog("close");
+
+                        }
+
+                    });
+
+                });
+
+            })
+
+        </script>
+
+                        <script language="javascript">
+
+            $(document).ready(function() {
+
+                $("button").button();
+
+                $(".dce_express_link").click(function(e) {
+
+                    e.preventDefault();
+
+                    var etat = $(this).attr("etat");
+
+                    var id_procedure = $(this).attr("id_procedure");
+
+                    if (etat == 1 || etat == 3)
+
+                        $("#dce_express_waiting").dialog("open");
+
+                    else if (etat == 2) {
+
+
+
+                    }
+
+                    else if (etat == 0) {
+
+                        $.ajax({
+
+                            async: true,
+
+                            type: "POST", url: "/societe/dce_express/actionsAjax.php",
+
+                            data: "get_order_message=1&id_societe=000000",
+
+                            success: function(data) {
+
+                                var datas = jQuery.parseJSON(data);
+
+                                var dialog = null;
+
+                                if (datas.credit == "never_ordered")
+
+                                    dialog = "#dce_express_never_ordered_dialog";
+
+                                else if (datas.credit == "sold_out")
+
+                                    dialog = "#dce_express_credit_sold_out_dialog";
+
+                                else if (datas.credit == "available") {
+
+                                    dialog = "#dce_express_credit_available_dialog";
+
+                                    var point = "crédit";
+
+                                    var num = parseInt(datas.num);
+
+                                    if (num > 1)
+
+                                        point = "crédits";
+
+                                    else if (num == 1) {
+
+                                        //$(".dce_express_order[delivery_time=2h]").button({disabled: true})
+
+                                    }
+
+                                    $("#dce_express_credit_available").html('<span style="color:blue;font-weight:bold">' + num + '</span> ' + point);
+
+                                    $(dialog).data("credit", num);
+
+                                }
+
+                                $(dialog).dialog("open");
+
+                                $(dialog).data("id_procedure", id_procedure);
+
+                                $(dialog).data("etat", etat);
+
+                            }
+
+                        });
+
+                    }
+
+                    else if (etat == 4)
+
+                        $("#dce_express_non_dispo").dialog("open");
+
+                })
+
+            });
+
+        </script>
+
+                        <div id="dce_express_confirmation">
+
+            <div style="text-align: center">
+
+
+
+            </div>
+
+        </div>
+
+        <script language="javascript">
+
+            $(document).ready(function() {
+
+                $("#dce_express_confirmation").dialog({
+
+                    modal: true,
+
+                    resizable: false,
+
+                    autoOpen: false,
+
+                    width: 550,
+
+                    height: 250,
+
+                    buttons: {
+
+                        Fermer: function() {
+
+                            $(this).dialog("close");
+
+                        }
+
+                    }
+
+                });
+
+            });
+
+        </script>
+
+                        <div id="dce_express_waiting" title="Récupération du DCE par les équipes Dematis en cours">
+
+            <span style="font-style: italic"><br />
+
+                Les équipes Dematis sont en train de récupérer tous les éléments du DCE sur le site web de l'acheteur public ou sur sa plateforme.<br /><br />
+
+                Dès réception (2 heures ou 24 heures selon commande), nous vous prévenons par mail, ainsi que par un voyant
+
+                lumineux sur votre interface. Les fichiers se trouveront alors derrière le lien DCE habituel de la plateforme.<br />
+
+                <br /><br />
+
+            </span>
+
+        </div>
+
+        <script language="javascript">
+
+            $(document).ready(function() {
+
+                $("#dce_express_waiting").dialog({
+
+                    modal: true,
+
+                    resizable: false,
+
+                    autoOpen: false,
+
+                    width: 550,
+
+                    height: 275,
+
+                    buttons: {
+
+                        Fermer: function() {
+
+                            $(this).dialog("close");
+
+                        }
+
+                    }
+
+                });
+
+            });
+
+        </script>
+
+                        <div id="dce_express_non_dispo" title="DCE non disponible sur le WEB">
+
+            <span style="font-style: italic"><br />
+
+                Ce DCE n'est pas disponible sur le WEB.<br /><br />
+
+                Nous vous suggérons de vous rapprocher de l'acheteur.<br />
+
+                <br /><br />
+
+            </span>
+
+        </div>
+
+        <script language="javascript">
+
+            $(document).ready(function() {
+
+                $("#dce_express_non_dispo").dialog({
+
+                    modal: true,
+
+                    resizable: false,
+
+                    autoOpen: false,
+
+                    width: 550,
+
+                    height: 275,
+
+                    buttons: {
+
+                        Fermer: function() {
+
+                            $(this).dialog("close");
+
+                        }
+
+                    }
+
+                });
+
+            });
+
+        </script>
+
+                                
+
+
+
+
+
+<script language="javascript">
+    $(document).ready(function () {
+        $('.ui-dialog-title').css('font-size', 13);
+        $('.ui-button-text').css('font-size', 13);
+        $('.ui-dialog-content').css('font-size', 13);
+    });
+</script>
+
+
+    <!-- CHAT -->
+    <!--Start of Tawk.to Script-->
+    <script type="text/javascript">
+        var Tawk_API = Tawk_API || {}, Tawk_LoadStart = new Date();
+
+        Tawk_API.onLoad = function () {
+            Tawk_API.setAttributes({
+                'Entreprise': "Al\\\'l flor",
+                'Id-societe': '000000',
+                'Id-usersociete': '413474',
+                'ABONNEMENT': 'GRATUIT'
+            }, function (error) {
+            });
+        };
+        (function () {
+            var s1 = document.createElement("script"), s0 = document.getElementsByTagName("script")[0];
+            s1.async = true;
+            s1.src = 'https://embed.tawk.to/56050687552804f233ccd180/default';
+            s1.charset = 'UTF-8';
+            s1.setAttribute('crossorigin', '*');
+            s0.parentNode.insertBefore(s1, s0);
+        })();
+    </script>
+    <!--End of Tawk.to Script-->
+    
+
+<BR>
+
+</TD>
+
+</TR>
+
+<TR>
+
+    <TD ALIGN="center">
+
+        <HR>
+
+        Copyright 2003-2026 - <a href="https://www.dematis.com/cgu/" target="_blank">Mentions légales</A>
+
+        - fourni par <a href="https://site.dematis.com" target="_blank">Dematis</A>
+
+    </TD>
+
+</TR>
+
+</TABLE>
+
+
+
+<!-- Marqueur ATINTERNET -->
+
+<!--<script type="text/javascript">
+
+
+
+xtnv = document;        //parent.document or top.document or document         
+
+xtsd = "https://logc406";
+
+xtsite = "559042";
+
+xtn2 = "";        // level 2 site ID
+
+xtpage = "";        //page name (with the use of :: to create chapters)
+
+xtdi = "";        //implication degree
+
+xt_multc = "";		//all the xi indicators (like "&x1=...&x2=....&x3=...")
+
+xt_an = "";        //user ID
+
+xt_ac = "";        //category ID
+
+//do not modify below
+
+if (window.xtparam!=null){window.xtparam+="&ac="+xt_ac+"&an="+xt_an+xt_multc;}
+
+else{window.xtparam="&ac="+xt_ac+"&an="+xt_an+xt_multc;};
+
+//
+
+</script>
+
+<script type="text/javascript" src="common/js/atinternet/xtcore.js"></script>
+
+<noscript>
+
+<img width="1" height="1" alt="" src="https://logc406.xiti.com/hit.xiti?s=559042&s2=&p=&di=&an=&ac=" >
+
+</noscript> -->
+
+</body>
+
+</html>

@@ -1,0 +1,10 @@
+{
+  "code": "ain",
+  "nom": "Marchés publics des acheteurs de l'Ain",
+  "base_url": "https://marchespublics.ain.fr",
+  "prefixe_fiche": "",
+  "flux_rss": "rssOnline.xml",
+  "taille_page_max": 20,
+  "delai_requetes_s": 1.0,
+  "note": "Paramètres codés dans src/ao_collecte/connecteurs/ain.py ; ce fichier documente la configuration (audit du 18/09/2026)."
+}

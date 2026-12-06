@@ -1,0 +1,389 @@
+{
+ "source": "popup Commun.LieuxExecutionCarte (référentiel MPE), relevée sur PLACE le 18/09/2026 ; ids identiques sur Marchés publics de l'Ain (audit)",
+ "departements": {
+  "01": {
+   "id": 302,
+   "libelle": "Ain"
+  },
+  "02": {
+   "id": 289,
+   "libelle": "Aisne"
+  },
+  "03": {
+   "id": 221,
+   "libelle": "Allier"
+  },
+  "04": {
+   "id": 296,
+   "libelle": "Alpes-de-Haute-Provence"
+  },
+  "05": {
+   "id": 297,
+   "libelle": "Hautes-Alpes"
+  },
+  "06": {
+   "id": 298,
+   "libelle": "Alpes-Maritimes"
+  },
+  "07": {
+   "id": 303,
+   "libelle": "Ardèche"
+  },
+  "08": {
+   "id": 250,
+   "libelle": "Ardennes"
+  },
+  "09": {
+   "id": 274,
+   "libelle": "Ariège"
+  },
+  "10": {
+   "id": 251,
+   "libelle": "Aube"
+  },
+  "11": {
+   "id": 262,
+   "libelle": "Aude"
+  },
+  "12": {
+   "id": 275,
+   "libelle": "Aveyron"
+  },
+  "13": {
+   "id": 299,
+   "libelle": "Bouches-du-Rhône"
+  },
+  "14": {
+   "id": 225,
+   "libelle": "Calvados"
+  },
+  "15": {
+   "id": 222,
+   "libelle": "Cantal"
+  },
+  "16": {
+   "id": 292,
+   "libelle": "Charente"
+  },
+  "17": {
+   "id": 293,
+   "libelle": "Charente-Maritime"
+  },
+  "18": {
+   "id": 236,
+   "libelle": "Cher"
+  },
+  "19": {
+   "id": 267,
+   "libelle": "Corrèze"
+  },
+  "21": {
+   "id": 228,
+   "libelle": "Côte-d'Or"
+  },
+  "22": {
+   "id": 232,
+   "libelle": "Côtes-d'Armor"
+  },
+  "23": {
+   "id": 268,
+   "libelle": "Creuse"
+  },
+  "24": {
+   "id": 216,
+   "libelle": "Dordogne"
+  },
+  "25": {
+   "id": 244,
+   "libelle": "Doubs"
+  },
+  "26": {
+   "id": 304,
+   "libelle": "Drôme"
+  },
+  "27": {
+   "id": 248,
+   "libelle": "Eure"
+  },
+  "28": {
+   "id": 237,
+   "libelle": "Eure-et-Loir"
+  },
+  "29": {
+   "id": 233,
+   "libelle": "Finistère"
+  },
+  "2A": {
+   "id": 242,
+   "libelle": "Corse-du-Sud"
+  },
+  "2B": {
+   "id": 243,
+   "libelle": "Haute-Corse"
+  },
+  "30": {
+   "id": 263,
+   "libelle": "Gard"
+  },
+  "31": {
+   "id": 276,
+   "libelle": "Haute-Garonne"
+  },
+  "32": {
+   "id": 277,
+   "libelle": "Gers"
+  },
+  "33": {
+   "id": 217,
+   "libelle": "Gironde"
+  },
+  "34": {
+   "id": 264,
+   "libelle": "Hérault"
+  },
+  "35": {
+   "id": 234,
+   "libelle": "Ille-et-Vilaine"
+  },
+  "36": {
+   "id": 238,
+   "libelle": "Indre"
+  },
+  "37": {
+   "id": 239,
+   "libelle": "Indre-et-Loire"
+  },
+  "38": {
+   "id": 305,
+   "libelle": "Isère"
+  },
+  "39": {
+   "id": 245,
+   "libelle": "Jura"
+  },
+  "40": {
+   "id": 218,
+   "libelle": "Landes"
+  },
+  "41": {
+   "id": 240,
+   "libelle": "Loir-et-Cher"
+  },
+  "42": {
+   "id": 306,
+   "libelle": "Loire"
+  },
+  "43": {
+   "id": 223,
+   "libelle": "Haute-Loire"
+  },
+  "44": {
+   "id": 284,
+   "libelle": "Loire-Atlantique"
+  },
+  "45": {
+   "id": 241,
+   "libelle": "Loiret"
+  },
+  "46": {
+   "id": 278,
+   "libelle": "Lot"
+  },
+  "47": {
+   "id": 219,
+   "libelle": "Lot-et-Garonne"
+  },
+  "48": {
+   "id": 265,
+   "libelle": "Lozère"
+  },
+  "49": {
+   "id": 285,
+   "libelle": "Maine-et-Loire"
+  },
+  "50": {
+   "id": 226,
+   "libelle": "Manche"
+  },
+  "51": {
+   "id": 252,
+   "libelle": "Marne"
+  },
+  "52": {
+   "id": 253,
+   "libelle": "Haute-Marne"
+  },
+  "53": {
+   "id": 286,
+   "libelle": "Mayenne"
+  },
+  "54": {
+   "id": 270,
+   "libelle": "Meurthe-et-Moselle"
+  },
+  "55": {
+   "id": 271,
+   "libelle": "Meuse"
+  },
+  "56": {
+   "id": 235,
+   "libelle": "Morbihan"
+  },
+  "57": {
+   "id": 272,
+   "libelle": "Moselle"
+  },
+  "58": {
+   "id": 229,
+   "libelle": "Nièvre"
+  },
+  "59": {
+   "id": 282,
+   "libelle": "Nord"
+  },
+  "60": {
+   "id": 290,
+   "libelle": "Oise"
+  },
+  "61": {
+   "id": 227,
+   "libelle": "Orne"
+  },
+  "62": {
+   "id": 283,
+   "libelle": "Pas-de-Calais"
+  },
+  "63": {
+   "id": 224,
+   "libelle": "Puy-de-Dôme"
+  },
+  "64": {
+   "id": 220,
+   "libelle": "Pyrénées-Atlantiques"
+  },
+  "65": {
+   "id": 279,
+   "libelle": "Hautes-Pyrénées"
+  },
+  "66": {
+   "id": 266,
+   "libelle": "Pyrénées-Orientales"
+  },
+  "67": {
+   "id": 214,
+   "libelle": "Bas-Rhin"
+  },
+  "68": {
+   "id": 215,
+   "libelle": "Haut-Rhin"
+  },
+  "69": {
+   "id": 307,
+   "libelle": "Rhône"
+  },
+  "70": {
+   "id": 246,
+   "libelle": "Haute-Saône"
+  },
+  "71": {
+   "id": 230,
+   "libelle": "Saône-et-Loire"
+  },
+  "72": {
+   "id": 287,
+   "libelle": "Sarthe"
+  },
+  "73": {
+   "id": 308,
+   "libelle": "Savoie"
+  },
+  "74": {
+   "id": 309,
+   "libelle": "Haute-Savoie"
+  },
+  "75": {
+   "id": 254,
+   "libelle": "Paris"
+  },
+  "76": {
+   "id": 249,
+   "libelle": "Seine-Maritime"
+  },
+  "77": {
+   "id": 255,
+   "libelle": "Seine-et-Marne"
+  },
+  "78": {
+   "id": 256,
+   "libelle": "Yvelines"
+  },
+  "79": {
+   "id": 294,
+   "libelle": "Deux-Sèvres"
+  },
+  "80": {
+   "id": 291,
+   "libelle": "Somme"
+  },
+  "81": {
+   "id": 280,
+   "libelle": "Tarn"
+  },
+  "82": {
+   "id": 281,
+   "libelle": "Tarn-et-Garonne"
+  },
+  "83": {
+   "id": 300,
+   "libelle": "Var"
+  },
+  "84": {
+   "id": 301,
+   "libelle": "Vaucluse"
+  },
+  "85": {
+   "id": 288,
+   "libelle": "Vendée"
+  },
+  "86": {
+   "id": 295,
+   "libelle": "Vienne"
+  },
+  "87": {
+   "id": 269,
+   "libelle": "Haute-Vienne"
+  },
+  "88": {
+   "id": 273,
+   "libelle": "Vosges"
+  },
+  "89": {
+   "id": 231,
+   "libelle": "Yonne"
+  },
+  "90": {
+   "id": 247,
+   "libelle": "Territoire-de-Belfort"
+  },
+  "91": {
+   "id": 257,
+   "libelle": "Essonne"
+  },
+  "92": {
+   "id": 258,
+   "libelle": "Hauts-de-Seine"
+  },
+  "93": {
+   "id": 259,
+   "libelle": "Seine-Saint-Denis"
+  },
+  "94": {
+   "id": 260,
+   "libelle": "Val-de-Marne"
+  },
+  "95": {
+   "id": 261,
+   "libelle": "Val-d'Oise"
+  }
+ }
+}

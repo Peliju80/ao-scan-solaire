@@ -1,0 +1,89 @@
+{% extends "base.html" %}
+{% block titre %}Appels d'offres — AO-SCAN{% endblock %}
+{% block contenu %}
+{% set f = filtres %}
+<div class="page-entete">
+  <h1>Appels d'offres <span class="compteur-titre" title="Nombre d'AO dans la vue courante">{{ resultats|length }}</span></h1>
+  <div class="page-actions"><a class="bouton export" id="export-excel" href="/ao/export.xlsx{{ ('?' ~ query) if query else '?etat=' ~ f.etat }}" title="Télécharger la vue courante (onglet {{ onglets[f.etat] }} + filtres) au format Excel"><svg class="ico" aria-hidden="true"><use href="#i-export"/></svg>Exporter Excel <span class="discret">({{ resultats|length }})</span></a></div>
+</div>
+{% set vue_clotures = f.etat == 'clotures' %}
+{% set garde = ('&plateforme=' ~ f.plateforme if f.plateforme else '') ~ ('&departement=' ~ f.departement if f.departement else '') ~ ('&texte=' ~ (f.texte|urlencode) if f.texte else '') ~ ('&jours_min=' ~ f.jours_min if f.jours_min is not none else '') ~ ('&tri=' ~ f.tri if f.tri != 'date_limite' else '') ~ ('&inclure_non_retenus=1' if f.inclure_non_retenus else '') ~ ('&masquer_non_confirmes=1' if f.masquer_non_confirmes else '') %}
+{# Tuiles-compteurs = les onglets existants (mêmes liens et compteurs) ; icône + couleur = présentation seulement. #}
+{% set icones_onglets = {'actifs': 'i-actifs', 'nouveaux': 'i-nouveaux', 'modifies': 'i-modifies', 'clotures': 'i-clotures', 'na': 'i-na', 'a_repondre': 'i-a-repondre', 'deposes': 'i-deposes', 'telecharges': 'i-telecharges', 'marches_uniques': 'i-marches-uniques', 'tous': 'i-tous'} %}
+<div class="onglets">
+  {% for fam, lib in onglets.items() %}
+  <a class="onglet-{{ fam }}{% if f.etat == fam %} actif{% endif %}" data-onglet="{{ fam }}" href="/ao?etat={{ fam }}{{ garde }}"><svg class="ico" aria-hidden="true"><use href="#{{ icones_onglets.get(fam, 'i-tous') }}"/></svg><span class="libelle">{{ lib }}</span> <span class="compte">{{ compteurs[fam] }}</span></a>
+  {% endfor %}
+</div>
+<form method="get" action="/ao" class="filtres" id="filtres" data-auto="1">
+  <input type="hidden" name="etat" value="{{ f.etat }}">
+  <label>Plateforme <select name="plateforme"><option value="">toutes</option>{% for code, nom in plateformes %}<option value="{{ code }}" {% if f.plateforme == code %}selected{% endif %}>{{ nom }}</option>{% endfor %}</select></label>
+  <label>Département <select name="departement"><option value="">tous</option><option value="aura_hors_69" {% if f.departement == 'aura_hors_69' %}selected{% endif %} title="Départements du profil métier sauf le Rhône (69) : {{ zone_hors_69|join(', ') }}">AURA hors 69</option>{% for d in departements %}<option value="{{ d }}" {% if f.departement == d %}selected{% endif %}>{{ d }}</option>{% endfor %}</select></label>
+  <label>Texte <input type="search" name="texte" value="{{ f.texte }}" placeholder="objet, acheteur, référence, lot" data-debounce="400"></label>
+  <label>Jours restants ≥ <input type="number" name="jours_min" min="0" value="{{ f.jours_min if f.jours_min is not none else '' }}" class="court" data-debounce="400"></label>
+  <label>Tri <select name="tri"><option value="date_limite" {% if f.tri == 'date_limite' %}selected{% endif %}>date limite</option><option value="publication" {% if f.tri == 'publication' %}selected{% endif %}>publication</option><option value="detection" {% if f.tri == 'detection' %}selected{% endif %}>détection</option><option value="acheteur" {% if f.tri == 'acheteur' %}selected{% endif %}>acheteur</option></select></label>
+  <label class="case"><input type="checkbox" name="masquer_non_confirmes" value="1" {% if f.masquer_non_confirmes %}checked{% endif %}> masquer les non confirmés</label>
+  <label class="case"><input type="checkbox" name="inclure_non_retenus" value="1" {% if f.inclure_non_retenus %}checked{% endif %}> inclure les non retenus (diagnostic)</label>
+  <noscript><button class="bouton" type="submit">Filtrer</button></noscript>
+  <a class="discret reinitialiser" href="/ao?etat={{ f.etat }}"><svg class="ico" aria-hidden="true"><use href="#i-reinitialiser"/></svg>réinitialiser</a>
+</form>
+{% if f.departement == 'aura_hors_69' %}<p class="discret petit filtre-info">Filtre d'affichage <b>AURA hors 69</b> : départements {{ zone_hors_69|join(', ') }} (Rhône exclu).</p>{% endif %}
+{% if nb_groupes_doublons %}<p class="discret petit filtre-info"><span class="pastille-doublon"></span> {{ nb_groupes_doublons }} groupe(s) de doublons possibles dans cette vue : lignes surlignées et placées côte à côte (aucune fusion — deux consultations distinctes).</p>{% endif %}
+
+{% if not resultats %}<p class="vide">Aucun appel d'offres pour ces critères.</p>{% else %}
+{# Formulaire unique pour les actions par ligne (boutons « form=… » + formaction) : évite les formulaires imbriqués. #}
+<form id="form-ligne" method="post"><input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="retour" value="{{ url_courante }}"></form>
+<form method="post" action="/ao/supprimer" id="form-selection">
+<input type="hidden" name="csrf" value="{{ csrf }}"><input type="hidden" name="retour" value="{{ url_courante }}">
+{% if vue_clotures %}
+<div class="barre-selection">
+  <label class="case"><input type="checkbox" id="tout-cocher"> tout sélectionner</label>
+  <button class="bouton danger" type="submit" id="bouton-supprimer" disabled>Supprimer la sélection (<span id="nb-selection">0</span>)</button>
+  <span class="discret">Suppression définitive, avec confirmation. Un AO supprimé n'est plus réenregistré par les scans (même clé).</span>
+</div>
+{% endif %}
+<div class="tableau-conteneur">
+<table class="tableau ao" id="tableau-ao" data-onglet="{{ f.etat }}" data-filtres="{{ ('?' ~ request.url.query) if request.url.query else '' }}">
+  {# table-layout: fixed — colonnes courtes en px, colonnes de texte en % (elles se partagent le reste). Présentation seulement. #}
+  <colgroup>{% if vue_clotures %}<col style="width:36px">{% endif %}<col style="width:120px"><col style="width:38%"><col style="width:24%"><col style="width:120px"><col style="width:56px"><col style="width:16%"><col style="width:88px"><col style="width:98px"><col style="width:22%"><col style="width:112px"><col style="width:66px"><col style="width:70px"><col style="width:172px"></colgroup>
+  <thead><tr>
+    {% if vue_clotures %}<th></th>{% endif %}
+    <th>Statut</th><th>Objet</th><th>Acheteur</th><th>Plateforme</th><th>Dép.</th><th>Lieu</th><th>Publié</th><th>Clôture</th><th>Lots pertinents</th><th>Doublon possible</th><th>Rect.</th><th>DCE</th><th>Décision</th>
+  </tr></thead>
+  <tbody>
+  {% for e in resultats %}
+    <tr class="{% if not e.retenu %}non-retenu{% endif %}{% if e.na %} na{% endif %}{% if e.doublons %} doublon{% endif %}{% if e.groupe_doublon %} groupe-doublon{% if loop.previtem is defined and loop.previtem.groupe_doublon == e.groupe_doublon %} groupe-suite{% else %} groupe-debut{% endif %}{% endif %}" data-cle="{{ e.cle }}"{% if e.groupe_doublon %} data-groupe="{{ e.groupe_doublon }}"{% endif %}>
+      {% if vue_clotures %}<td><input type="checkbox" name="cles" value="{{ e.cle }}" class="case-ligne"></td>{% endif %}
+      <td><span class="badge {{ e.statut_classe }}">{{ e.statut_libelle }}</span><div class="marques">{% if e.decision %}<span class="badge decision {{ e.decision }}">{{ e.decision_libelle }}</span>{% endif %}{% if e.telecharge %}<span class="badge telecharge" title="Dossier déjà récupéré (statut manuel)">Téléchargé</span>{% if e.telecharge_modifie_depuis %}<span class="badge attention" title="L'AO a été modifié après le téléchargement : vérifier le dossier">modifié depuis</span>{% endif %}{% endif %}</div></td>
+      <td class="objet">{% if e.note or e.note_couleur %}<span class="note-pastille {{ e.note_couleur or 'sans-couleur' }}" title="Note : {{ e.note or '(couleur seule)' }}"></span>{% endif %}<a href="/ao/{{ e.cle }}" target="_blank" rel="noopener" title="Ouvrir la fiche dans un nouvel onglet">{{ e.intitule|surligner(e.signal.formes) }}</a>
+        {% if e.reference %}<div class="discret petit">réf. {{ e.reference }}</div>{% endif %}
+        {% if e.retenu %}{% if e.signal.code == 'confirme' %}<div class="signal-ligne confirme" title="{{ e.signal.titre }}">✓ {{ e.signal.libelle }}</div>
+          {% elif e.signal.code == 'a_verifier_serveur' %}<div class="signal-ligne serveur" title="{{ e.signal.titre }}">? {{ e.signal.libelle }}</div>
+          {% elif e.signal.code == 'a_confirmer' %}<div class="petit a-confirmer" title="{{ e.signal.titre }}">À confirmer</div>
+          {% elif e.niveau != 'confirme' %}<div class="petit a-confirmer" title="{{ e.niveau_libelle }} — détail dans la fiche">À confirmer</div>{% endif %}{% endif %}</td>
+      <td class="acheteur">{{ e.acheteur }}</td>
+      <td>{{ e.plateforme_libelle }}</td>
+      <td>{{ e.departements|join(', ') if e.departements else '—' }}{% if e.zone == 'possible' %} <span class="badge attention" title="France entière : zone à qualifier">FR</span>{% elif e.zone == 'inconnue' %} <span class="badge neutre" title="lieu non renseigné">?</span>{% endif %}</td>
+      <td class="lieu">{{ e.lieu }}</td>
+      <td class="date">{{ e.date_publication|date }}</td>
+      <td class="date cloture"><b>{{ e.date_limite|date }}</b>{% if e.jours_restants is not none %}<div class="petit {{ 'alerte' if e.jours_restants < 0 else ('attention-txt' if e.jours_restants <= 7 else 'discret') }}">{{ e.jours_restants|jours }}</div>{% endif %}</td>
+      <td class="lots">{% if e.lots_pertinents %}{% for l in e.lots_pertinents[:3] %}<div>{% if l.numero %}<b>{{ l.numero }}</b> {% endif %}{{ l.intitule|surligner(e.signal.formes) }}{% if l.statut == 'conditionnel' %} <span class="discret petit" title="Signal conditionnel (sols…) : listé grâce à un autre lot répondable">(cond.)</span>{% endif %}</div>{% endfor %}{% if e.lots_pertinents|length > 3 %}<div class="discret">+{{ e.lots_pertinents|length - 3 }}</div>{% endif %}{% elif e.marche_unique %}<span class="badge neutre" title="La plateforme indique un marché non alloti">marché unique</span>{% elif e.retenu and not e.signal.lots_disponibles %}<span class="discret petit" title="La plateforme n'a pas fourni le détail des lots à AO-SCAN">détail des lots non disponible</span>{% else %}—{% endif %}</td>
+      <td class="doublon">{% if e.groupe_doublon %}<span class="badge doublon" title="Doublons possibles placés côte à côte — consultations distinctes, non fusionnées">groupe {{ e.groupe_doublon }}</span>{% endif %}{% if e.doublons_plateformes %}{% for pf in e.doublons_plateformes %}<div title="{{ e.doublons|selectattr('plateforme_libelle', 'equalto', pf)|map(attribute='intitule')|join(' | ') }}">{{ pf }}</div>{% endfor %}{% else %}—{% endif %}</td>
+      <td>{% if e.rectificatif %}<span class="badge attention">RECT</span>{% else %}—{% endif %}</td>
+      <td class="dce discret">{% if e.telecharge %}récupéré{% else %}—{% endif %}</td>
+      <td class="actions-ligne">
+        <div class="decisions" role="group" aria-label="Décision (suivi interne AO-SCAN)">
+          {% for code, lib in decisions.items() %}<button class="lien-action js-marque{% if e.decision == code %} actif{% endif %}" data-statut="{{ code }}" data-action="{{ 'retirer' if e.decision == code else 'definir' }}" aria-pressed="{{ 'true' if e.decision == code else 'false' }}" form="form-ligne" formaction="/ao/{{ e.cle }}/decision/{{ code }}{{ '/retirer' if e.decision == code else '' }}" type="submit" title="{{ 'Retirer le statut ' ~ lib if e.decision == code else 'Marquer ' ~ lib ~ ' (suivi interne : rien n\'est envoyé à la plateforme)' }}">{{ lib }}</button>{% endfor %}
+          <button class="lien-action js-marque{% if e.telecharge %} actif{% endif %}" data-statut="telecharge" data-action="{{ 'retirer' if e.telecharge else 'definir' }}" aria-pressed="{{ 'true' if e.telecharge else 'false' }}" form="form-ligne" formaction="/ao/{{ e.cle }}/telecharge{{ '/retirer' if e.telecharge else '' }}" type="submit" title="{{ 'Annuler le statut Téléchargé' if e.telecharge else 'Marquer le dossier comme déjà récupéré (ne télécharge rien)' }}">Téléchargé</button>
+        </div>
+        <span class="erreur-action petit alerte" hidden></span>
+      </td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+</form>
+{% endif %}
+{% endblock %}
+{% block scripts %}<script src="/static/app.js"></script><script src="/static/tableau.js"></script>{% endblock %}

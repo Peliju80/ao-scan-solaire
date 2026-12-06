@@ -1,0 +1,2900 @@
+
+<style type="text/css">
+    .banner-email-duplicate {
+        position: relative;
+        background: #c9302c;
+        color: #ffffff;
+        padding: 14px 20px;
+        text-align: center;
+        font-size: 14px;
+        font-family: Arial, Helvetica, sans-serif;
+        letter-spacing: 0.2px;
+        box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+        z-index: 999;
+    }
+
+    .banner-email-duplicate a {
+        color: #ffffff;
+        text-decoration: underline;
+        font-weight: bold;
+    }
+
+    .banner-email-duplicate a:hover {
+        opacity: 0.85;
+    }
+
+    @media screen and (max-width: 640px) {
+        .banner-email-duplicate {
+            font-size: 13px;
+            padding: 12px 14px;
+        }
+    }
+</style>
+
+
+<style type="text/css">
+    .banner-switch-auth {
+        position: relative;
+        padding: 14px 20px;
+        text-align: center;
+        font-size: 14px;
+        font-family: Arial, Helvetica, sans-serif;
+        letter-spacing: 0.2px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+        z-index: 999;
+        color: #ffffff;
+    }
+
+    .banner-switch-auth-warning {
+        background: linear-gradient(135deg, #f0ad4e 0%, #ec971f 100%);
+    }
+
+    .banner-switch-auth-success {
+        background: linear-gradient(135deg, #5cb85c 0%, #449d44 100%);
+    }
+
+    .banner-switch-auth a {
+        color: #ffffff;
+        cursor: pointer;
+        border-radius: 3px;
+    }
+
+    .banner-switch-auth a:hover {
+        opacity: 0.92;
+        text-decoration: none;
+    }
+</style>
+
+    <div class="banner-switch-auth banner-switch-auth-warning">
+        Depuis le 24 juin 2026, un nouveau mode de connexion est en place.        <a href="/societe/index.php?rub=verify_auth_information">Merci de vérifier et de valider vos informations de connexion</a>
+    </div>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN"
+
+        "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<HTML>
+
+<HEAD>
+
+    <TITLE>Espace entreprise</TITLE>
+
+
+
+    <!-- Google Tag Manager 2024 -->
+
+    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+
+                new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+
+            j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+
+            'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+
+        })(window,document,'script','dataLayer','GTM-P9XV86SX');</script>
+
+    <!-- End Google Tag Manager -->
+
+
+
+    <link rel="SHORTCUT ICON" href="/societe/images/dematis.ico"/>
+
+    <link rel="Stylesheet" type="text/css" href="/societe/common/list.css"/>
+
+    <script language="javascript" src="/societe/fonction/script_ent.js"></script>
+
+    <script language="javascript" src="/societe/fonction/script_ajax.js"></script>
+
+
+
+    <script type="text/javascript" src="/common/JQuery/js/jquery-1.5.1.min.js"></script>
+
+    <script type="text/javascript" src="/common/JQuery/js/jquery-ui-1.8.13.custom.min.js"></script>
+
+    <script type="text/javascript" src="/common/JQuery/js/jquery.ui.datepicker-fr.js"></script>
+
+    <link href="/common/JQuery/css/custom-theme/jquery-ui-1.8.13.custom.css" media="screen" rel="stylesheet"
+
+          type="text/css"/>
+
+    <link href='https://fonts.googleapis.com/css?family=Lato:400,700' rel='stylesheet' type='text/css'>
+
+    <script type="text/javascript" src="/common/JQuery/js/jquery.simpletooltip-min.js"></script>
+
+    <script type="text/javascript" src="/common/JQuery/js/jquery-validate/jquery.validate.js"></script>
+
+    <script type="text/javascript" src="/common/JQuery/js/jquery-validate/additional-methods.js"></script>
+
+    <script type="text/javascript" src="/common/JQuery/js/jquery-validate/localization/messages_fr.js"></script>
+
+    <script type="text/javascript" src="/common/JQuery/js/jquery.base64.js"></script>
+
+
+
+        <STYLE TYPE="text/css">
+
+        <!--
+
+        /*
+
+                   TD.rech {
+
+                       font-family:Arial; font-style:normal; font-size:11px; background-repeat:
+
+                   no-repeat;
+
+                   }
+
+                   */
+
+        -->
+
+    </STYLE>
+
+    
+
+</HEAD>
+
+
+
+<BODY LINK="333399" VLINK="333399" ALINK="333399"
+
+      style="width: 995px; height: 100%; margin: 0">
+
+<!-- Google Tag Manager (noscript) 2024 -->
+
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-P9XV86SX"
+
+                  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+
+<!-- End Google Tag Manager (noscript) -->
+
+<script type='text/javascript' src='/common/wz_tooltip.js'></script>
+
+<script type="text/javascript">
+
+
+
+
+
+    $(document).ready(function () {
+
+
+
+
+
+        $("#fermerBannierePub").click(function () {
+
+            $.ajax({
+
+                type: "POST",
+
+                url: "/membre/common/ajaxSetInSessionFlagPubClose.php",
+
+                data: "idSociete=000000",
+
+                success: function () {
+
+                    $("#bannierePub").slideUp("slow");
+
+                }
+
+            });
+
+        });
+
+        $("#bannierePub").hide();
+
+
+
+        $("#fermerBannierePub2").click(function () {
+
+            $.ajax({
+
+                type: "POST",
+
+                url: "/membre/common/ajaxSetInSessionFlagPubClose2.php",
+
+                success: function () {
+
+                    $("#bannierePub2").slideUp("slow");
+
+                }
+
+            });
+
+        });
+
+        $("#bannierePub2").hide();
+
+
+
+        $('#bannierePub').slideDown('slow');
+
+        $('#bannierePub2').slideDown('slow');
+
+
+
+    });
+
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!--<div id="show_modal" style="width:95%;" title="IMPORTANT : Information" align="left">
+
+
+
+        <p style="font-weight: 400;font-family: 'Lato','Helvetica Neue',arial, sans-serif;line-height: 1.3;-webkit-font-smoothing: antialiased;color: #5e6c76;display: block;font-size: 17px;">
+
+
+
+            <br/><br/>Chers utilisateurs,<br><br>
+
+            <u>14/03/2021 - Incident OVH du 10 mars 2021</u> :<br>
+
+            A la suite de l'incendie ayant impacté notre hébergeur et l'accès à nos services, la plateforme est désormais opérationnelle.<br><br>
+
+
+
+            Les procédures sur lesquelles vous n'avez pas pu déposer vos offres ou candidatures du fait de l'indisponibilité de la plateforme ont
+
+            fait ou vont faire l'objet d'un prolongement de la date de remise des offres par les acheteurs.
+
+            Le cas échéant nous vous invitons à contacter directement l'acheteur ou à nous contacter via le tchat.<br><br>
+
+
+
+            Par précaution, si vous avez téléchargé un DCE au cours de la journée du 9 mars, nous vous invitons à réitérer cette opération et à vérifier les
+
+            dépôts que vous avez pu réaliser ce même jour.<br><br>
+
+
+
+            L'Equipe Dematis.
+
+        </p>
+
+    </div>
+
+
+
+    <script language="javascript">
+
+        $(document).ready(function () {
+
+            $("#show_modal").dialog({
+
+                modal: true,
+
+                resizable: false,
+
+                autoOpen: true,
+
+                width: 650,
+
+                height: 545,
+
+                open: function (event, ui) {
+
+                    $('.ui-widget-overlay').bind('click', function () {
+
+                        $("#show_modal").dialog('close');
+
+                    });
+
+                },
+
+                buttons: {
+
+                    "Fermer": function () {
+
+                        $(this).dialog("close");
+
+                    }
+
+                }
+
+            });
+
+        });
+
+    </script>-->
+
+    
+
+
+
+
+
+
+
+<TABLE WIDTH="995px" CELLPADDING="0" CELLSPACING="0" BORDER="0">
+
+    <TR>
+
+                <TD
+
+                BACKGROUND="/bandeau_partenaire_entreprise_49_450"
+
+                height="49" VALIGN="bottom" align="right">            <table>
+
+                <tr>
+
+                    <td style="color: #000000;">
+
+                                        <span
+
+                                                OnMouseOver="this.T_WIDTH=300;return escape('Vous pouvez modifier votre adresse e-mail depuis  la page <i>« Mon compte / Mes coordonnées »</i>.')">                                            Bienvenue
+
+                                              [NOM MASQUÉ]<b>[NOM MASQUÉ] [NOM MASQUÉ]</b> <b><font
+
+                                                        color="#3A8BCA">(email@masque.invalid)</font></b></span>
+
+
+
+                    </td>
+
+                </tr>
+
+            </table>
+
+
+
+        </TD>
+
+    </TR>
+
+    <TR>
+
+        <TD VALIGN="top"><!-- <img src="/societe/images/bandeau-entreprise49.jpg">-->
+
+                <style type="text/css">
+
+        .OKmenu {
+
+            font-family: Arial;
+
+            text-align: left;
+
+            font-size: 12px;
+
+            display: block;
+
+            width: 150px;
+
+            height: 20px;
+
+            padding-top: 8px;
+
+            padding-left: 10px;
+
+            margin-left: 0px;
+
+            color: #666666;
+
+            background-color: none;
+
+            text-decoration: none;
+
+            font-weight: bold;
+
+            border-bottom: 1px solid #DDDDDD;
+
+            border-left: 1px solid #FFFFFF;
+
+            border-right: 1px solid #FFFFFF;
+
+        }
+
+
+
+        .OKmenu:hover {
+
+            font-family: Arial;
+
+            text-align: left;
+
+            font-size: 12px;
+
+            display: block;
+
+            width: 150px;
+
+            height: 20px;
+
+            padding-top: 8px;
+
+            padding-left: 10px;
+
+            margin-left: 0px;
+
+            color: #000000;
+
+            background-color: #F2F2F2;
+
+            text-decoration: none;
+
+            font-weight: bold;
+
+            border-bottom: 1px solid #CCCCCC;
+
+            border-left: 1px solid #EEEEEE;
+
+            border-right: 1px solid #EEEEEE;
+
+        }
+
+
+
+        .profile-menu {
+
+            position: relative;
+
+            display: inline-block;
+
+        }
+
+
+
+        .profile-trigger {
+
+            cursor: pointer;
+
+            padding: 4px 10px;
+
+            background: #fff;
+
+
+
+            border-left: 1px solid #d8e3ec;
+
+            border-bottom: 1px solid #d8e3ec;
+
+            border-top: 0;
+
+            border-right: 0;
+
+
+
+            border-radius: 0 0 0 18px;
+
+        }
+
+
+
+        .profile-trigger img {
+
+            max-width: 20px;
+
+            vertical-align: middle;
+
+        }
+
+
+
+        .profile-chevron {
+
+            display: inline-block;
+
+            width: 0;
+
+            height: 0;
+
+            margin-left: 6px;
+
+            vertical-align: middle;
+
+            border-left: 4px solid transparent;
+
+            border-right: 4px solid transparent;
+
+            border-top: 5px solid #3a8bca;
+
+        }
+
+
+
+        .profile-dropdown {
+
+            display: none;
+
+            position: absolute;
+
+            right: 0;
+
+            top: 100%;
+
+            background: #ffffff;
+
+            border: 1px solid #e5eaf0;
+
+            border-radius: 10px;
+
+            min-width: 210px;
+
+            z-index: 9999;
+
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+
+            overflow: hidden;
+
+        }
+
+
+
+        .profile-menu:hover .profile-dropdown {
+
+            display: block;
+
+        }
+
+
+
+        .profile-dropdown a {
+
+            display: block;
+
+            padding: 11px 14px;
+
+            color: #263238;
+
+            text-decoration: none;
+
+            text-align: left;
+
+            font-size: 12px;
+
+            font-weight: 600;
+
+            background: #ffffff;
+
+        }
+
+
+
+        .profile-dropdown a:hover {
+
+            background: #f4f8fb;
+
+            color: #3a8bca;
+
+        }
+
+
+
+        .logout-button-field {
+
+            color: #d64545 !important;
+
+            border-top: 1px solid #eef2f5;
+
+        }
+
+
+
+        .environment-popup {
+
+            display: none;
+
+            position: absolute;
+
+            right: 0;
+
+            top: 42px;
+
+            width: 390px;
+
+            background: #ffffff;
+
+            border: 1px solid #e5eaf0;
+
+            border-radius: 14px;
+
+            z-index: 10000;
+
+            box-shadow: 0 18px 45px rgba(0, 0, 0, 0.18);
+
+            text-align: left;
+
+            overflow: hidden;
+
+        }
+
+
+
+        .environment-popup-header {
+
+            background: #3a8bca;
+
+            color: #ffffff;
+
+            padding: 14px 16px;
+
+            font-weight: bold;
+
+            font-size: 14px;
+
+        }
+
+
+
+        .environment-close {
+
+            float: right;
+
+            color: #ffffff;
+
+            text-decoration: none;
+
+            font-weight: bold;
+
+            font-size: 13px;
+
+            line-height: 18px;
+
+            width: 22px;
+
+            height: 22px;
+
+            text-align: center;
+
+            border-radius: 50%;
+
+            background: rgba(255, 255, 255, 0.18);
+
+        }
+
+
+
+        .environment-close:hover {
+
+            color: #ffffff !important;
+
+            background: rgba(255, 255, 255, 0.30);
+
+            text-decoration: none;
+
+        }
+
+
+
+        .environment-popup-body {
+
+            padding: 12px;
+
+            background: #f7f9fb;
+
+        }
+
+
+
+        .environment-card {
+
+            display: flex;
+
+            align-items: center;
+
+            padding: 12px;
+
+            border: 1px solid #e7edf3;
+
+            border-radius: 10px;
+
+            margin-bottom: 10px;
+
+            color: #263238;
+
+            text-decoration: none;
+
+            background: #ffffff;
+
+        }
+
+
+
+        .environment-card:hover {
+
+            background: #f4f8fb;
+
+            border-color: #c9ddea;
+
+            text-decoration: none;
+
+        }
+
+
+
+        .environment-icon {
+
+            width: 30px;
+
+            height: 30px;
+
+            vertical-align: top;
+
+            margin-right: 10px;
+
+        }
+
+
+
+        .environment-info {
+
+            display: inline-block;
+
+            width: 310px;
+
+        }
+
+
+
+        .environment-partner {
+
+            display: block;
+
+            font-weight: bold;
+
+            color: #263238;
+
+            font-size: 13px;
+
+        }
+
+
+
+        .environment-societe {
+
+            display: block;
+
+            color: #5d6d7e;
+
+            font-size: 12px;
+
+            margin-top: 3px;
+
+        }
+
+
+
+        .environment-id {
+
+            display: block;
+
+            color: #8a99a8;
+
+            font-size: 11px;
+
+            margin-top: 5px;
+
+        }
+
+    </style>
+
+
+
+    <TABLE CELLPADDING="0" CELLSPACING="0" background="/societe/images/fond_titre_menu.jpg" height="24" style="width: 995px; border-bottom: 1px solid #AAAAAA;" BORDER="0">
+
+        <TR>
+
+            <TD WIDTH="90px" style="border-right:1px solid #EEEEEE;padding-left:4px"><table cellpadding=0 cellspacing=0 border=0 height=19 width=81 onmouseover="this.background='/societe/images/bouton_a.png'" onmouseout="this.background=''"><tr><td>&nbsp;</td><td align=right><img src='/societe/images/accueil-a.png' border="0"></td><td>&nbsp;</td><td align='center' ><A border=0 class="connect_from_md5" connect_from_md5_url="index.php?rub=rech_complete" HREF="index.php?rub=rech_complete" style="color:#003399;font-weight:bold; text-decoration:none">&nbsp;ACCUEIL</A></td></tr></table></TD><TD WIDTH="145px" style="border-right:1px solid #EEEEEE;"><A border="0" CLASS="catmenu connect_from_md5" connect_from_md5_url="index.php?rub=moncompte" HREF="./index.php?rub=moncompte" onMouseOver="this.T_BGCOLOR='#FFFFFF';this.T_BORDERWIDTH=0;this.T_STICKY=true;this.T_FIX = [90, 74];this.T_WIDTH=158;return escape('<table cellpadding=\'0\' cellspacing=\'0\' border=\'0\' bgcolor=\'\' background=\'/societe/images/fond_menu.jpg\' width=\'150\'><tr><td><A connect_from_md5_url=\'index.php?rub=profil\' class=\'OKmenu connect_from_md5\' HREF=\'./index.php?rub=profil\'>Mes coordonnées</A></td></tr><tr><td><A class=\'OKmenu\' HREF=\'./index.php?rub=fiche\'>Ma fiche annuaire</A></td></tr><tr><td><A class=\'OKmenu\' HREF=\'./index.php?rub=certificat\'>Certificat</A></td></tr><tr><td><A connect_from_md5_url=\'index.php?rub=historique\' class=\'OKmenu connect_from_md5\' HREF=\'./index.php?rub=historique\'>Historique</A></td></tr><tr><td><A connect_from_md5_url=\'index.php?rub=historiqueConnexions\' class=\'OKmenu connect_from_md5\' HREF=\'./index.php?rub=HistoriqueConnexions\'>Historique de connexions</A></td></tr></table>');"><img src=/societe/images/puce1.png border='0'>&nbsp;MON COMPTE</A></TD><TD WIDTH="160px" style="border-right:1px solid #EEEEEE;"><A border="0" connect_from_md5_url="index.php?rub=menumesdocuments" CLASS="catmenu connect_from_md5" HREF="./index.php?rub=menumesdocuments" onMouseOver="this.T_BGCOLOR='#FFFFFF';this.T_BORDERWIDTH=0;this.T_STICKY=true;this.T_FIX = [222, 74];this.T_WIDTH=158;return escape('<table cellpadding=\'0\' cellspacing=\'0\' border=\'0\' bgcolor=\'\' background=\'/societe/images/fond_menu.jpg\' width=\'150\'><tr><td><A connect_from_md5_url=\'index.php?rub=formulaire\' class=\'OKmenu connect_from_md5\' HREF=\'./index.php?rub=formulaire\'>Mes formulaires</A></td></tr><tr><td><A connect_from_md5_url=\'index.php?rub=mes_attestations\' class=\'OKmenu connect_from_md5\' HREF=\'./index.php?rub=mes_attestations\'>Mes attestations</A></td></tr><tr><td><A connect_from_md5_url=\'index.php?rub=autres_documents\' class=\'OKmenu connect_from_md5\' HREF=\'./index.php?rub=autres_documents\'>Autres documents</A></td></tr></table>');"><img src=/societe/images/puce1.png border='0'>&nbsp;MES DOCUMENTS</A></TD><TD WIDTH="175px" style="border-right:1px solid #EEEEEE;"><A border="0" connect_from_md5_url="index.php?rub=menumesconcurrents" CLASS="catmenu connect_from_md5" HREF="./index.php?rub=menumesconcurrents" onMouseOver=";this.T_BGCOLOR='#FFFFFF';this.T_BORDERWIDTH=0;this.T_STICKY=true;this.T_FIX = [382, 74];this.T_WIDTH=158;return escape('<table cellpadding=\'0\' cellspacing=\'0\' border=\'0\' bgcolor=\'\' background=\'/societe/images/fond_menu.jpg\' width=\'150\'><tr><td><A connect_from_md5_url=\'index.php?rub=mes_concurrents_par_mots_cles\' class=\'OKmenu connect_from_md5\' HREF=\'./index.php?rub=mes_concurrents_par_mots_cles\'>Triés par mot clés</A></td></tr><tr><td><A connect_from_md5_url=\'index.php?rub=mes_concurrents_par_concurrents\' class=\'OKmenu connect_from_md5\' HREF=\'./index.php?rub=mes_concurrents_par_concurrents\'>Triés par attributaire</A></td></tr></table>');"><img src=/societe/images/puce1.png border='0'>&nbsp;MES CONCURRENTS</A></TD><TD WIDTH="70px" style="border-right:1px solid #EEEEEE;"><A border="0" connect_from_md5_url="index.php?rub=aide" CLASS="catmenu connect_from_md5" HREF="./index.php?rub=aide" onMouseOver="this.T_BGCOLOR='#FFFFFF';this.T_BORDERWIDTH=0;this.T_STICKY=true;this.T_FIX = [558, 74];this.T_WIDTH=158;return escape('<table cellpadding=\'0\' cellspacing=\'0\' border=\'0\' bgcolor=\'\' background=\'/societe/images/fond_menu.jpg\' width=\'150\'><tr><td><A connect_from_md5_url=\'index.php?rub=autoTest\' class=\'OKmenu connect_from_md5\' HREF=\'./index.php?rub=autoTest\'>Prérequis</A></td></tr><tr><td><A connect_from_md5_url=\'index.php?rub=faq\' class=\'OKmenu connect_from_md5\' HREF=\'./index.php?rub=faq\'>Questions fréquentes</A></td></tr><tr><td><A connect_from_md5_url=\'index.php?rub=tutoriel\' class=\'OKmenu connect_from_md5\' HREF=\'./index.php?rub=tutoriel\'>Tutoriels vidéo</A></td></tr><tr><td><A connect_from_md5_url=\'index.php?rub=guide\' class=\'OKmenu connect_from_md5\' HREF=\'./index.php?rub=guide\'>Guides</A></td></tr><tr><td><A connect_from_md5_url=\'index.php?rub=logiciels\' class=\'OKmenu connect_from_md5\' HREF=\'./index.php?rub=logiciels\'>Logiciels</A></td></tr><tr><td><A connect_from_md5_url=\'index.php?rub=parrainer_ami\' class=\'OKmenu connect_from_md5\' HREF=\'./index.php?rub=parrainer_ami\'>Parrainer un ami</A></td></tr></table>');"><img src=/societe/images/puce1.png border='0'>&nbsp;AIDE</A></TD>                <TD WIDTH="15px" style="border-right:1px solid #EEEEEE;text-align: center">
+
+                    <a style="float:left;margin-left: 10px;text-decoration: none" href="./index.php?rub=centre_messagerie">
+
+                                                    <img border="0" src="/common/centre_messagerie/images/enveloppe_vide.gif" style="float:right;margin-right:10px" />
+
+                            </a>
+
+                </td>
+
+                
+
+            <TD VALIGN="middle" width="160px" align="center">
+
+                                </TD>
+
+
+
+
+
+            <TD VALIGN="middle" align="center" width="200px">
+
+                <table cellpadding="0" cellspacing="0" border="0" width="100%">
+
+                    <tr>
+
+                        <td>&nbsp;</td>
+
+                        <td style="text-align: left;color: #000000;">
+
+                            <b>18/09/2026 - 22:56</b>
+
+                        </td>
+
+
+
+                        <td style="position: relative; text-align: end;">
+
+                            <div class="profile-menu">
+
+                                <div class="profile-trigger">
+
+                                    <img src="/societe/images/profil_user.png" border="0" style="vertical-align:middle;">
+
+                                    <span class="profile-chevron"></span>
+
+                                </div>
+
+
+
+                                <div class="profile-dropdown">
+
+                                    <a href="javascript:void(0);" id="change-environment-link" style="display:none;" onclick="return showEnvironmentPopup();">
+
+                                        Changer d'environnement
+
+                                    </a>
+
+
+
+                                    <a class="logout-button-field" href="?delog=1" >
+
+                                        Se déconnecter
+
+                                    </a>
+
+                                </div>
+
+                            </div>
+
+
+
+                            <div id="environment-popup" class="environment-popup" style="display:none;">
+
+                                <div class="environment-popup-header">
+
+                                    <span>Changer d'environnement</span>
+
+                                    <a href="javascript:void(0);" onclick="return closeEnvironmentPopup();" class="environment-close">X</a>
+
+                                </div>
+
+
+
+                                <div class="environment-popup-body" id="environment-popup-body">
+
+                                    <div class="environment-loading">Chargement...</div>
+
+                                </div>
+
+                            </div>
+
+                        </td>
+
+                    </tr>
+
+                </table>
+
+            </TD>
+
+        </TR>
+
+    </TABLE>
+
+    <div style="float: right"></div>
+
+<script type="text/javascript">
+
+    var environmentsLoaded = false;
+
+
+
+    function loadAvailableEnvironments() {
+
+        var xhr;
+
+
+
+        if (window.XMLHttpRequest) {
+
+            xhr = new XMLHttpRequest();
+
+        } else {
+
+            xhr = new ActiveXObject('Microsoft.XMLHTTP');
+
+        }
+
+
+
+        xhr.onreadystatechange = function () {
+
+            if (xhr.readyState === 4 && xhr.status === 200) {
+
+                var body = document.getElementById('environment-popup-body');
+
+                var link = document.getElementById('change-environment-link');
+
+
+
+                if (!body || !link) {
+
+                    return;
+
+                }
+
+
+
+                if (xhr.responseText && xhr.responseText !== 'EMPTY') {
+
+                    body.innerHTML = xhr.responseText;
+
+                    link.style.display = 'block';
+
+                    environmentsLoaded = true;
+
+                } else {
+
+                    link.style.display = 'none';
+
+                }
+
+            }
+
+        };
+
+
+
+        xhr.open('GET', '/societe/include/available_environments.php', true);
+
+        xhr.send(null);
+
+    }
+
+
+
+    function showEnvironmentPopup() {
+
+        var popup = document.getElementById('environment-popup');
+
+
+
+        if (!popup) {
+
+            return false;
+
+        }
+
+
+
+        popup.style.display = 'block';
+
+
+
+        return false;
+
+    }
+
+
+
+    function closeEnvironmentPopup() {
+
+        var popup = document.getElementById('environment-popup');
+
+
+
+        if (!popup) {
+
+            return false;
+
+        }
+
+
+
+        popup.style.display = 'none';
+
+
+
+        return false;
+
+    }
+
+
+
+    if (window.addEventListener) {
+
+        window.addEventListener('load', loadAvailableEnvironments, false);
+
+    } else if (window.attachEvent) {
+
+        window.attachEvent('onload', loadAvailableEnvironments);
+
+    } else {
+
+        window.onload = loadAvailableEnvironments;
+
+    }
+
+</script>
+
+</TD>
+
+    </TR>
+
+</TABLE>
+
+
+
+
+
+
+
+<!--  PUB  -->
+
+
+
+
+
+<TABLE style="width: 995px;position: relative;" BORDER="0">
+
+    <TR>
+
+        <TD>
+
+
+
+<table width="995px" border="0" cellspacing="0" cellpadding="0">
+
+        <tr>
+
+        <td height="26">
+
+                        <img  src="/images/puce_offre.gif">
+
+            <A
+
+                href="#"
+
+                onclick="javascript:window.open('archives_news.php', null, 'toolbar=0,scrollbars=1,location=0,statusbar=0,menubar=0,resizable=1,width=600,height=300,left=250,top=130');"
+
+                onMouseOver="this.T_WIDTH = 170;
+
+                        return escape('Toutes les dernières actualités et fonctionalités liées au site')">
+
+                    <font color="red"><b>Report : Nouveau mode de connexion à partir du 3 juin 2026</b></font>            </A>
+
+                        <BR><img  src="/images/puce_offre.gif"><A href="boncommande/Presentation-E-marchespublics.pdf" target="_blank">Télécharger la documentation</A>
+
+            <!--
+
+            BL 196
+
+            Supprimer le bon de commande veille qui est sur cette page détinitivement.
+
+            /societe/index.php?rub=alertes_valide&id_veille=####
+
+            RLE
+
+            Done
+
+            -->
+
+
+
+            <!--ENLEVER LA CONDITION QUI EMPECHE AFFICHAGE DU LIEN VEILLE ELARGIE-->
+
+            
+
+            <br><br>
+
+        </td>
+
+        <td align="right" valign="top" style="padding-right:6px; color: #21459A; font-size:12px;">
+
+                        <span style="font-weight:bold;color:green">Identifiant EMP: ######</span>
+
+                    </td>
+
+    </tr>
+
+</table>
+
+
+
+
+
+<script language="javascript">
+
+    function selection_puce(choix, puce_selection)
+
+    {
+
+        if (choix == 'recherche_manuel')
+
+        {
+
+            var array = new Array("text_tout", "text_travau", "text_fourniture", "text_service");
+
+            var add = array.length;
+
+        }
+
+        if (choix == '1')
+
+        {
+
+            var array = new Array("p_encours", "p_terminees", "p_supprimees");
+
+            var add = array.length;
+
+        }
+
+        if (choix == '2')
+
+        {
+
+            var array = new Array("c_parution", "c_departement", "c_source");
+
+            var add = array.length;
+
+        }
+
+
+
+
+
+        for (var i = 0; i < add; i++)
+
+        {
+
+            valeur = array[i];
+
+            if (valeur != puce_selection)
+
+            {
+
+                document.getElementById(valeur).style.color = '#0033CC';
+
+                document.getElementById(valeur).style.fontWeight = '';
+
+                document.getElementById(valeur).style.textDecoration = 'none';
+
+            } else
+
+            {
+
+                document.getElementById(valeur).style.textDecoration = 'underline';
+
+                document.getElementById(valeur).style.color = '#0033CC';
+
+                document.getElementById(valeur).style.fontWeight = 'bold';
+
+            }
+
+        }
+
+    }
+
+
+
+    function charge(valeur)
+
+    {
+
+        if (valeur == 1)
+
+        {
+
+            document.getElementById('chargement').innerHTML = '<img src="/societe/images/ajax-loader.gif" style="border:1px solid #999999">';
+
+        } else
+
+        {
+
+            document.getElementById('chargement').innerHTML = '';
+
+        }
+
+        document.getElementById('chargement').innerHTML = '';
+
+    }
+
+</script>
+
+
+
+<script language="javascript">
+
+    moisX = ["", "Janvier", "Fevrier", "Mars", "Avril", "Mai", "Juin", "Juillet", "Aout", "Septembre", "Octobre", "Novembre", "Decembre"];
+
+    JourM = ["Di", "Lu", "Ma", "Me", "Je", "Ve", "Sa"];
+
+
+
+    var fermable_microcal = true;
+
+    var select_old = null;
+
+
+
+    var startWeek = 0;//debut de la semaine 0=dim,1=lun,...
+
+    var jourPause = {0: true, 6: true}; //jour de pause de la semaine
+
+    var jourFeriee = {"1-1": "jour an", "1-5": "fête du travail", "8-5": "armistice", "14-7": "fête nationale", "15-8": "ascencion", "1-11": "armistice", "11-11": "toussain", "25-12": "noel"};
+
+
+
+    //structure la date
+
+    function strucDate(dateX)
+
+    {
+
+        return {"pos": dateX.getDay(), "jour": dateX.getDate(), "mois": dateX.getMonth() + 1, "annee": dateX.getFullYear()};
+
+    }
+
+
+
+
+
+    var dateS = strucDate(new Date());//date Selectionné
+
+    var dnow = strucDate(new Date());//date actuelle
+
+
+
+
+
+    //retourne le ième jour du 1er du mois
+
+    function premJourMois(mois, annee)
+
+    {
+
+        return (new Date(annee, mois - 1, 1).getDay());
+
+    }
+
+    //retourne le jour max du mois
+
+    function JmaxMois(mois, annee)
+
+    {
+
+        return (new Date(annee, mois, 0).getDate());
+
+    }
+
+
+
+
+
+    /* Test une date si elle est correct...spécial killer*/
+
+    function testTypeDate(dateEntree)
+
+    {
+
+        tst = false;
+
+        try
+
+        {
+
+            rc = dateEntree.split("/");
+
+            nd = new Date(rc[2], (rc[1] - 1), rc[0]);
+
+            tst = (rc[2] > 1800 && rc[2] < 2200 && rc[2] == nd.getFullYear() && rc[1] == (nd.getMonth() + 1) && rc[0] == nd.getDate());
+
+        } catch (e) {
+
+        }
+
+        return tst;
+
+    }
+
+
+
+    //selection de la zone avec la souris
+
+    function choix(koi, code)
+
+    {
+
+        if (code)
+
+        {
+
+            select_old = koi.style.background;
+
+            koi.style.background = '#c0c0FF';
+
+        } else
+
+        {
+
+            koi.style.background = select_old;
+
+        }
+
+    }
+
+
+
+
+
+    function testTravail(oldX, xx, jj, mm, aa)
+
+    {
+
+        styleX = "font-family:Tahoma;font-size:10px;text-align:center;";
+
+        styleX += (oldX) ? "" : "color:#e0e0e0;";
+
+        styleX += "cursor:pointer;border-right:1px #e0e0e0 solid;border-bottom:1px #e0e0e0 solid;";
+
+        if (jourPause[xx] || jourFeriee[jj + "-" + mm] != null)
+
+            styleX += "background:#f0f0f0;";
+
+        if (jj == dnow.jour && mm == dnow.mois && aa == dnow.annee)
+
+            styleX += "border:1px red solid;";
+
+        return styleX;
+
+    }
+
+
+
+    //test si année bissextile
+
+    function bissextile(annee) {
+
+        return (annee % 4 == 0 && annee % 100 != 0 || annee % 400 == 0);
+
+    }
+
+
+
+    //Retourne le nombre de jour depuis le 1er janvier (num de semaine)
+
+    function nbJAnnee(dateX) {
+
+        var nb_mois = [, 0, 31, 59, 90, 120, 151, 181, 212, 243, 273, 304, 334];
+
+        j = dateX.jour;
+
+        m = dateX.mois;
+
+        a = dateX.annee;
+
+        nb = nb_mois[m] + j - 1;
+
+        if (bissextile(a) && m > 2)
+
+            nb++;
+
+        return nb;
+
+    }
+
+
+
+    //affiche le calendrier
+
+    function view_microcal(actif, ki, source, mxS, axS)
+
+    {
+
+
+
+
+
+        if (actif)
+
+        {
+
+            //decalage du mois su on clique sur -/+
+
+            if (mxS != -1)
+
+            {
+
+                clearTimeout(cc);
+
+                document.getElementById(ki).focus();
+
+                fermable_microcal = true;
+
+                dateS.mois = mxS;
+
+                dateS.annee = axS;
+
+                if (dateS.mois < 1) {
+
+                    dateS.annee--;
+
+                    dateS.mois += 12;
+
+                }
+
+                if (dateS.mois > 12) {
+
+                    dateS.annee++;
+
+                    dateS.mois -= 12;
+
+                }
+
+            }
+
+            //init
+
+            Dstart = (premJourMois(dateS.mois, dateS.annee) + 7 - startWeek) % 7;
+
+            jmaxi = JmaxMois(dateS.mois, dateS.annee);
+
+            jmaxiAvant = JmaxMois((dateS.mois - 1), dateS.annee);
+
+            //si on veux ajouter le numero de la semaine ...
+
+            //idxWeek=parseInt(nbJAnnee(strucDate(new Date(dateS.mois+'-01-'+dateS.annee)))/7,10)+1;
+
+
+
+            ymaxi = parseInt((jmaxi + Dstart + 1) / 7, 10);
+
+
+
+            //generation du tableau
+
+            //--entête
+
+            htm = "<table width='160' style='border:1px solid #555555'><tr style='font-size:10px;font-family:Tahoma;text-align:center;'>";
+
+            htm += "<td style='cursor:pointer;' onclick=\"view_microcal(true,'" + ki + "','" + source + "'," + (dateS.mois - 1) + "," + dateS.annee + ");\">-</td>";
+
+            htm += "<td colspan='5'> <b> " + moisX[dateS.mois] + "</b>&nbsp;" + dateS.annee + "</td>";
+
+            htm += "<td style='cursor:hand;' onclick=\"view_microcal(true,'" + ki + "','" + source + "'," + (dateS.mois + 1) + "," + dateS.annee + ")\">+</td></tr>";
+
+            //--corps
+
+            htm += "<tr>";
+
+            //affichage des jours DLMMJVS
+
+            for (x = 0; x < 7; x++)
+
+                htm += "<td style='font-size:10px;font-family:Tahoma;'><b>" + JourM[(x + startWeek) % 7] + "</b></td>";
+
+            htm += "</tr>"
+
+
+
+
+
+            //------------------------
+
+            for (y = 0; y <= ymaxi; y++)
+
+            {
+
+                htm += "<tr>";
+
+                for (x = 0; x < 7; x++)
+
+                {
+
+                    idxP = y * 7 + x - Dstart + 1; //numero du jour
+
+                    aa = dateS.annee;
+
+                    xx = (x + startWeek) % 7;
+
+                    //jour du mois précedent
+
+                    if (idxP <= 0)
+
+                    {
+
+                        jj = idxP + jmaxiAvant;
+
+                        mm = dateS.mois - 1;
+
+                        if (mm == 0)
+
+                        {
+
+                            mm = 12;
+
+                            aa--;
+
+                        }
+
+                        htm += "<td style='" + testTravail(false, xx, jj, mm, aa) + "' onmouseover='choix(this,true)' onmouseout='choix(this,false)' onclick=\"" + ki + ".value='" + ((jj < 10) ? "0" : "") + jj + "/" + ((mm < 10) ? "0" : "") + mm + "/" + aa + "';" + ki + ".style.color='black';\">" + jj + "</td>";
+
+                    } else if (idxP > jmaxi) //jour du mois suivant
+
+                    {
+
+                        jj = idxP - jmaxi;
+
+                        mm = dateS.mois + 1;
+
+                        if (mm == 13)
+
+                        {
+
+                            mm = 1;
+
+                            aa++;
+
+                        }
+
+
+
+                        htm += "<td style='" + testTravail(false, xx, jj, mm, aa) + "' onmouseover='choix(this,true)' onmouseout='choix(this,false)' onclick=\"document.getElementById('" + ki + "').value='" + ((jj < 10) ? "0" : "") + jj + "/" + ((mm < 10) ? "0" : "") + mm + "/" + aa + "';document.getElementById('" + ki + "').style.color='black';\">" + jj + "</td>";
+
+                    } else //jour du mois en cours
+
+                    {
+
+                        jj = idxP;
+
+                        mm = dateS.mois;
+
+                        htm += "<td style='" + testTravail(true, xx, jj, mm, aa) + "' onmouseover='choix(this,true)' onmouseout='choix(this,false)' onclick=\"document.getElementById('" + ki + "').value='" + ((jj < 10) ? "0" : "") + jj + "/" + ((mm < 10) ? "0" : "") + mm + "/" + aa + "';document.getElementById('" + ki + "').style.color='black';\">" + jj + "</td>";
+
+                    }
+
+                }
+
+                htm += "</tr>"
+
+            }//-------------------------
+
+            htm += "</table>"
+
+            //affiche le tableau
+
+            document.getElementById(source).innerHTML = htm;
+
+            document.getElementById(source).style.visibility = "";
+
+        } else
+
+        {
+
+            //ferme le calendrier
+
+            if (fermable_microcal)
+
+                cc = setTimeout("document.getElementById('" + source + "').style.visibility='hidden'", 500);
+
+        }
+
+    }
+
+
+
+</script>
+
+
+
+
+
+
+
+<script language="javascript">
+
+    $(document).ready(function () {
+
+        var id_partenaire = 49;
+
+        var pref_height = 'auto';
+
+        if (id_partenaire != 101)
+
+            pref_height = 'auto';
+
+
+
+        //JQuery_1_8_13
+
+                $("#connexion_dialog").dialog({
+
+            modal: true,
+
+            resizable: false,
+
+            autoOpen: false,
+
+            width: 550,
+
+            height: pref_height,
+
+            buttons: {
+
+                Fermer: function () {
+
+                    $(this).dialog("close");
+
+                }
+
+            }
+
+        });
+
+        $('.ui-dialog-title-connexion_dialog').css('font-size', 13);
+
+        $('.ui-dialog-content').css('font-size', 13);
+
+
+
+        
+
+            });
+
+
+
+</script>
+
+
+
+<style>
+
+    #connexion_dialog {
+
+        text-align: center;
+
+        padding: 25px 30px !important;
+
+    }
+
+
+
+    #connexion_dialog .connexion-message {
+
+        font-size: 15px;
+
+        line-height: 22px;
+
+        color: #444;
+
+        margin-bottom: 25px;
+
+    }
+
+
+
+    #connexion_dialog .connexion-button {
+
+        display: inline-block;
+
+        padding: 10px 24px;
+
+        background: #b63827;
+
+        color: #fff;
+
+        font-size: 14px;
+
+        font-weight: bold;
+
+        text-decoration: none;
+
+        border-radius: 4px;
+
+    }
+
+
+
+    #connexion_dialog .connexion-button:hover {
+
+        background: #922d20;
+
+        color: #fff;
+
+    }
+
+</style>
+
+
+
+<div id="connexion_dialog" title="Accès aux fonctionnalités avancées" style="display:none">
+
+
+
+    <div class="connexion-message">
+
+        Pour accéder aux fonctionnalités avancées,<br />
+
+        connectez-vous à votre espace privatif sécurisé.
+
+    </div>
+
+
+
+    <a id="connexion_new_auth"
+
+       class="connexion-button"
+
+       href="/acces_membre_entreprise"
+
+       target="_blank">
+
+        Me connecter
+
+    </a>
+
+
+
+</div>
+
+
+
+<table cellpadding="0" cellspacing="0" border="0">
+
+    <tr>
+
+        <td id="onglet_recherche_complete" connect_from_md5_url="index.php?rub=rech_complete" class="connect_from_md5 onglet_blanc" height="37" width="104" align="center" onclick="document.location.href='index.php?rub=rech_complete'">Recherche manuelle</td>
+
+            
+
+        <td style="" id="onglet_profil_veille" connect_from_md5_url="index.php?rub=profil_veille" class="connect_from_md5 onglet_blanc" width="104" align="center" onclick="document.location.href='index.php?rub=profil_veille'">Mon profil de veille</td>
+
+
+
+        <td id="onglet_veille_flash" connect_from_md5_url="index.php?rub=rech_auto" class="connect_from_md5 onglet_ciel" width="104" align="center" onclick="document.location.href='index.php?rub=rech_auto'">Recherche automatique</td>
+
+        <td id="onglet_alerte_recues" connect_from_md5_url="index.php?rub=alertes_recues" class="connect_from_md5 onglet_blanc" width="104" align="center" onclick="document.location.href='index.php?rub=alertes_recues'">Mes alertes reçues</td>
+
+
+
+        <td id="onglet_selection_marches" connect_from_md5_url="index.php?rub=mes_marches&r=4" class="connect_from_md5 onglet_blanc" width="104" align="center" onclick="document.location.href='index.php?rub=mes_marches&r=4'">Mes favoris</td>
+
+                <td id="onglet_accords_cadres" connect_from_md5_url="index.php?rub=accord_cadre" class="connect_from_md5 onglet_blanc" width="104"align="center" onclick="document.location.href='index.php?rub=accord_cadre'">Mes procédures<br />spécifiques</td>
+
+
+
+                    <!-- ONGLET COFFRE-ATTESTATIONS -->
+
+            <td id="onglet_coffre_attestations" connect_from_md5_url="index.php?rub=coffre_attestations" class="connect_from_md5
+
+                onglet_blanc" width="104" align="center"
+
+                onclick="document.location.href='index.php?rub=coffre_attestations'">
+
+                Coffre<br>Attestations
+
+            </td>
+
+                    <td><input type="hidden" style="width:30px" id="readyState" value="2" /><div id="chargement" style="overflow:scroll;display:none">---</div></td>
+
+    </tr>
+
+</table>
+
+
+
+
+
+<div class="bandeau_ciel" style="height: 14px;"></div>
+
+<script>
+
+
+
+                       $(document).ready(function () {
+
+                           $('#loadingBdc').hide();
+
+                           $('#bdc').click(function () {
+
+
+
+                               // Afficher le loading, puis le cacher au bout de 5 scdes.
+
+                               $('#loadingBdc').show();
+
+                               setTimeout(function () {
+
+                                   $('#loadingBdc').hide();
+
+                               }, 4000);
+
+
+
+                               // Disable le bouton de téléchargement du BC, pendant 5 scdes.
+
+                               $('#bdc').hide();
+
+                               setTimeout(function () {
+
+                                   $('#bdc').show();
+
+                               }, 4000);
+
+
+
+                           });
+
+                       });
+
+
+
+</script>
+
+
+<table border="0" cellspacing="0" cellpadding="0" width="80%" style="padding-left:8px">
+							<TR>
+								<td><BR>
+									<div style="width:100%; border-bottom:1px solid #CC0000; padding:2px"><img src="/societe/images/puce_tri.png" /> <b style="color:#003399;font-size:13px">&nbsp;Avis de publicité :</b><BR><BR></div></td>
+							</tr>
+							<tr>
+								<TD><table border='0' cellspacing='5' cellpadding='0' width='100%' style='padding-top:5px;'><tr><td><input type='button' value='<< Retour' onclick='history.go(-1);'></td><td align='right'><a href="#" onClick = "window.open('memo_pop.php?id_avis=1181798','Commentaire','height=350px,width=490px');this.src='https://private.e-marchespublics.com/societe/images/logo_memo2.gif'">Mémo</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="avis_1181798.html?ong=auto">Avis</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="dossier_de_consultation_electronique_00000000-0000-4000-8000-000000000009.html?ong=auto">Dossier</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="?avis=1181798&type=question&rub=question&ong=auto">Questions</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="deposer_une_offre_par_voie_electronique_1181798.html?ong=auto">D&eacute;pots</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="index.php?ong=auto&avis=1181798&rub=formulaire">Formulaires</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<a href="index.php?ong=auto&avis=1181798&rub=journal">Historique</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+	</td></tr></table>
+	<!--startprint--><BR><TABLE WIDTH="100%" CELLPADDING=2 CELLSPACING=0 BORDER=0>
+							<TR><TD class="titre_AAPC" width='220'>Objet du marché</TD><TD COLSPAN=6 class="titre_AAPC"><B>SDIS 74 - Travaux de construction du centre d'incendie et de secours de Talloires Rive Plein Soleil</B></TD></TR><TR class="color_AAPC"><TD>Type procédure</TD><TD COLSPAN=6>Avis d'appel public à concurrence (Proc.Adapt.)</TD></TR><TR><TD>Référence</TD><TD COLSPAN=6>PAPT 8/2026</TD></TR><TR class="color_AAPC"><TD>Identifiant système</TD><TD COLSPAN=6>1181798</TD></TR><TR><TD>Catégorie</TD><TD COLSPAN=6>travaux</TD></TR><TR class="color_AAPC"><TD VALIGN=TOP>Date envoi publication</TD><TD COLSPAN=4>14/09/2026</TD><TD COLSPAN=2>Source : https://www.e-marchespublics.com</TD></TR><TR><TD HEIGHT=15 COLSPAN=4>&nbsp;</TD></TR><TR><TD colspan="7"></td></tr><TR><TD class="titre_AAPC" colspan="7">Annonce<div style='float:right;cursor:pointer' id='forward'>&nbsp;&nbsp;&nbsp;<img style='margin-top:10px;width:30px' src='/common/images/sendmail_icon.png'/></div><div style='float:right' onmouseover="Tip('Fonctionnalité réservée aux abonnés')"  onmouseout='UnTip() '>&nbsp;&nbsp;&nbsp;<img style='margin-top:6px;width:28px' src='/common/images/pdf_icon.png'/></div><div style='float:right;cursor:pointer' onclick='doPrint()'><img style='margin-top:6px;width:28px' src='/common/images/print_icon.png'/></div></TD></TR></table>            <table WIDTH="100%" CELLPADDING=2 CELLSPACING=0 BORDER=0 id="annonce">
+                <thead>
+                <tr>
+                    <th id="detail">&nbsp;</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <td><BR>
+                        <fieldset style="border:2px solid #0099cc; padding:25px;">
+    <legend style="color:#0099cc">Aperçu de l'annonce</legend>
+    <center><h4 style="color:#0099cc">FNS SIMPLIFIÉ AVIS DE MARCHÉ</h4></center>
+            <span>Annonce No :<b> 00000000-0000-4000-8000-000000000002</b></span>
+        <hr style="border: 0;height: 2px;background-image: linear-gradient(to right, rgba(0, 0, 0, 0), rgba( 0 , 115, 204 ,255), rgba(0, 0, 0, 0));">
+    <a class="lien" href="#I">I.</a>
+    <a class="lien" href="#II">II.</a>
+    <a class="lien" href="#III">III.</a>
+    <a class="lien" href="#IV">IV.</a>
+    <a class="lien" href="#V">V.</a>
+    <a class="lien" href="#VI">VI.</a>
+    <hr style="border: 0;height: 2px;background-image: linear-gradient(to right, rgba(0, 0, 0, 0), rgba( 0 , 115, 204 ,255), rgba(0, 0, 0, 0));">
+    <br/>
+    <div id="I" class="content">
+        <h4><u>Section 1 : Identification de l'acheteur</u></h4>
+        <span><i>Nom complet de l'acheteur :</i> SDIS 74</span><br/>
+        <span><i>Type de Numéro national d'identification :</i> SIRET</span><br/>
+        <span><i>N° National d'identification :</i> 28741020300015</span><br/>
+        <span><i>Code Postal :</i> 74960</span><br/>
+        <span><i>Ville :</i> Annecy</span><br/>
+        <span><i>Groupement de commandes :</i> Non</span><br/>
+            </div>
+    <br/>
+        <div id="II" class="content">
+        <h4><u>Section 2 : Communication</u></h4>
+                <spanp><i>Moyen d'accès aux documents de la consultation :</i></spanp>
+        <br/>
+                                    <span><i>Lien vers le profil d'acheteur :</i> https://sdis74.e-marchespublics.com</span><br/>
+                                                <span><i>Identifiant interne de la consultation :</i> PAPT 8/2026</span><br/>
+                            <span><i> L'intégralité des documents de la consultation se trouve sur le profil d'acheteur :</i>
+                                Oui<br/>
+                            </span>
+                            <span><i>Utilisation de moyens de communication non communément disponibles :</i></span>
+                            <span> Non</span><br/>
+                                        <span><i>Contact :</i> SADDIER Martial <br/> <i>email :</i> email@masque.invalid <br/> <i>Tél :</i> 0X XX XX XX XX</span>
+            <br/>
+            </div>
+    <br/>
+        <div id="III" class="content">
+        <h4><u>Section 3 : Procédure</u></h4>
+                    <span><i>Type de procédure :</i> Procédure adaptée ouverte</span><br/>
+                        <span><i>Condition de participation :</i></span><br/>
+                    <span><i>Aptitude à exercer l'activité professionnelle - conditions / moyens de preuve :</i></span><br/>
+            <span>voir règlement de consultation</span><br/>
+                            <span><i>Capacité économique et financière - conditions / moyens de preuve :</i></span><br/>
+            <span>voir règlement de consultation</span><br/>
+                            <span><i>Capacités techniques et professionnelles - conditions / moyens de preuve :</i></span><br/>
+            <span>voir règlement de consultation</span><br/>
+                                    <span><i>Technique d'achat :</i> Sans objet</span><br/>
+                            <span><i>Date et heure limites de réception des plis :</i> 12 Octobre 2026 à 12:00</span><br/>
+                            <span><i>Présentation des offres par catalogue électronique :</i> Interdite</span><br/>
+                            <span><i>Réduction du nombre de candidats :</i></span>
+                            <span> Non</span><br/>
+                                        <span><i>Possibilité d'attribution sans négociation (Attribution sur la base de
+                        l'offre initiale) :</i> Oui</span><br/>
+                            <span><i>L'acheteur exige la présentation de variantes :</i> Oui</span><br/>
+                            </div>
+    <br/>
+        <div id="IV" class="content">
+        <h4><u>Section 4 : Identification du marché</u></h4>
+                    <span><i>Intitulé du marché :</i> Travaux de construction du centre d&#039;incendie et de secours de Talloires Rive Plein Soleil</span><br/>
+                <div><i><i>CPV </i> - Objet principal : 45000000.<br>
+
+    </i></div>
+                    <span><i>Type de marché :</i> Travaux</span><br/>
+                            <span><i>Description succincte du marché :</i> Travaux de construction du centre d&#039;incendie et de secours de Talloires Rive Plein Soleil</span><br/>
+                            <span><i>Lieu principal d'exécution du marché :</i> 129 chemin pré monteux - 74290 Talloires-Montmin</span><br/>
+                            <span><i>Durée du marché (en mois) :</i> 15</span><br/>
+                                                        <span><i>La consultation comporte des tranches :</i> Non</span><br/>
+                            <span><i>La consultation prévoit une réservation de tout ou partie du marché :</i> Non</span>
+            <br/>
+                                        <span><i>Marché alloti :</i> Oui</span><br/>
+                            <span><i>Mots descripteurs </i>: Démolition, Terrassement, Gros oeuvre, Menuiserie, Cloison, faux plafond.
+</span>
+            </div>
+    <br/>
+        <div id="V" class="content">
+        <h4><u>Section 5 : Lots</u></h4>
+                                                <span><i>Description du lot :</i><br/>1 - Déconstruction - désamiantage</span><br/>
+                                                    <span><i><i>CPV </i> - Objet principal : 45111100.<br>
+
+    </i></span>
+                                                    <span><i>Lieu d'exécution du lot :</i> 129 chemin pré monteux - 74290 Talloires-Montmin </span><br/>
+                        <br/>
+                                                <span><i>Description du lot :</i><br/>2 - Terrassement - VRD - espaces verts</span><br/>
+                                                    <span><i><i>CPV </i> - Objet principal : 45112500.<br>
+
+    </i></span>
+                                                    <span><i>Lieu d'exécution du lot :</i> 129 chemin pré monteux - 74290 Talloires-Montmin </span><br/>
+                        <br/>
+                                                <span><i>Description du lot :</i><br/>3 - Bordures - traitement des surfaces</span><br/>
+                                                    <span><i><i>CPV </i> - Objet principal : 45111291.<br>
+
+    </i></span>
+                                                    <span><i>Lieu d'exécution du lot :</i> 129 chemin pré monteux - 74290 Talloires-Montmin </span><br/>
+                        <br/>
+                                                <span><i>Description du lot :</i><br/>4 - Clôtures - portails</span><br/>
+                                                    <span><i><i>CPV </i> - Objet principal : 45342000.<br>
+
+    </i></span>
+                                                    <span><i>Lieu d'exécution du lot :</i> 129 chemin pré monteux - 74290 Talloires-Montmin </span><br/>
+                        <br/>
+                                                <span><i>Description du lot :</i><br/>5 - Gros oeuvre</span><br/>
+                                                    <span><i><i>CPV </i> - Objet principal : 45223220.<br>
+
+    </i></span>
+                                                    <span><i>Lieu d'exécution du lot :</i> 129 chemin pré monteux - 74290 Talloires-Montmin </span><br/>
+                        <br/>
+                                                <span><i>Description du lot :</i><br/>6 - Charpente et ossature bois - couverture - zinguerie - bardage</span><br/>
+                                                    <span><i><i>CPV </i> - Objet principal : 45261100.<br>
+
+    </i></span>
+                                                    <span><i>Lieu d'exécution du lot :</i> 129 chemin pré monteux - 74290 Talloires-Montmin </span><br/>
+                        <br/>
+                                                <span><i>Description du lot :</i><br/>7 - Menuiseries extérieures bois - protection solaire</span><br/>
+                                                    <span><i><i>CPV </i> - Objet principal : 45421000.<br>
+
+    </i></span>
+                                                    <span><i>Lieu d'exécution du lot :</i> 129 chemin pré monteux - 74290 Talloires-Montmin </span><br/>
+                        <br/>
+                                                <span><i>Description du lot :</i><br/>8 - Portes sectionnelles</span><br/>
+                                                    <span><i><i>CPV </i> - Objet principal : 44221240.<br>
+
+    </i></span>
+                                                    <span><i>Lieu d'exécution du lot :</i> 129 chemin pré monteux - 74290 Talloires-Montmin </span><br/>
+                        <br/>
+                                                <span><i>Description du lot :</i><br/>9 - Serrurerie - charpente métallique</span><br/>
+                                                    <span><i><i>CPV </i> - Objet principal : 44316500.<br>
+
+    </i></span>
+                                                    <span><i>Lieu d'exécution du lot :</i> 129 chemin pré monteux - 74290 Talloires-Montmin </span><br/>
+                        <br/>
+                                                <span><i>Description du lot :</i><br/>10 - Cloisons - doublages - faux-plafonds</span><br/>
+                                                    <span><i><i>CPV </i> - Objet principal : 45421141.<br>
+
+    </i></span>
+                                                    <span><i>Lieu d'exécution du lot :</i> 129 chemin pré monteux - 74290 Talloires-Montmin </span><br/>
+                        <br/>
+                                                <span><i>Description du lot :</i><br/>11 - Menuiseries intérieures</span><br/>
+                                                    <span><i><i>CPV </i> - Objet principal : 45421000.<br>
+
+    </i></span>
+                                                    <span><i>Lieu d'exécution du lot :</i> 129 chemin pré monteux - 74290 Talloires-Montmin </span><br/>
+                        <br/>
+                                                <span><i>Description du lot :</i><br/>12 - Chape - carrelage - faïence</span><br/>
+                                                    <span><i><i>CPV </i> - Objet principal : 45262321.<br>
+
+    </i></span>
+                                                    <span><i>Lieu d'exécution du lot :</i> 129 chemin pré monteux - 74290 Talloires-Montmin </span><br/>
+                        <br/>
+                                                <span><i>Description du lot :</i><br/>13 - Sols souples</span><br/>
+                                                    <span><i><i>CPV </i> - Objet principal : 45432111.<br>
+
+    </i></span>
+                                                    <span><i>Lieu d'exécution du lot :</i> 129 chemin pré monteux - 74290 Talloires-Montmin </span><br/>
+                        <br/>
+                                                <span><i>Description du lot :</i><br/>14 - Peintures intérieures et extérieures</span><br/>
+                                                    <span><i><i>CPV </i> - Objet principal : 45442100.<br>
+
+    </i></span>
+                                                    <span><i>Lieu d'exécution du lot :</i> 129 chemin pré monteux - 74290 Talloires-Montmin </span><br/>
+                        <br/>
+                                                <span><i>Description du lot :</i><br/>15 - Électricité - courants forts et faibles - photovoltaïque</span><br/>
+                                                    <span><i><i>CPV </i> - Objet principal : 45311000.<br>
+
+    </i></span>
+                                                    <span><i>Lieu d'exécution du lot :</i> 129 chemin pré monteux - 74290 Talloires-Montmin </span><br/>
+                        <br/>
+                                                <span><i>Description du lot :</i><br/>16 - Chauffage - ventilation - sanitaire - incendie</span><br/>
+                                                    <span><i><i>CPV </i> - Objet principal : 45232141.<br>
+
+    </i></span>
+                                                    <span><i>Lieu d'exécution du lot :</i> 129 chemin pré monteux - 74290 Talloires-Montmin </span><br/>
+                        <br/>
+                                                <span><i>Description du lot :</i><br/>17 - Signalétique</span><br/>
+                                                    <span><i><i>CPV </i> - Objet principal : 44423400.<br>
+
+    </i></span>
+                                                    <span><i>Lieu d'exécution du lot :</i> 129 chemin pré monteux - 74290 Talloires-Montmin </span><br/>
+                        <br/>
+                                                <span><i>Description du lot :</i><br/>18 - Nettoyage</span><br/>
+                                                    <span><i><i>CPV </i> - Objet principal : 90910000.<br>
+
+    </i></span>
+                                                    <span><i>Lieu d'exécution du lot :</i> 129 chemin pré monteux - 74290 Talloires-Montmin </span><br/>
+                        <br/>
+                                                <span><i>Description du lot :</i><br/>19 - Pylône haubané</span><br/>
+                                                    <span><i><i>CPV </i> - Objet principal : 44212221.<br>
+
+    </i></span>
+                                                    <span><i>Lieu d'exécution du lot :</i> 129 chemin pré monteux - 74290 Talloires-Montmin </span><br/>
+                        <br/>
+            </div>
+    <br/>
+            <div id="VI" class="content">
+        <h4><u>Section 6 : Informations complémentaires</u></h4>
+                    <span><i>Visite obligatoire :</i></span>
+                            <span>Oui</span><br/>
+                                    <span><i>Détails sur la visite :</i>Obligatoire pour les lots 1 et 2, fortement conseillée pour les lots 5 et 6. Dates de visite du site : vendredi 25 sept
+embre à 10h et mardi 29 septembre à 10h. Autres visites pourront être organisées. Prise rendez-vous auprès de M. DE
+SPRÉS (tel : 0X XX XX XX XX / mail : email@masque.invalid)</span><br/>
+                                                        <span><i>Autres informations complémentaires :</i> Délai global prévisionnel d&#039;exécution des travaux de 15 mois à compter de la date de notification du marché, période de préparation comprise. Négociations possibles. Délai de validité des offres de 120 jours. Variantes obligatoires imposées par acheteur pour les lots 6, 7 et 16. Prestation supplémentaire éventuelle obligatoire pour le lot 5. Critères attribution : - lots 1-4-5-7-9-10-11-12-19 : Valeur technique 35 pts / Prix 60 pts / Valeur environnementale 5 pts. - lots 2-3-13-14-17-18 : Valeur technique 25 pts / Prix 70 pts / Valeur environnementale 5 pts. - lots 6-8-15-16 : Valeur technique 55 pts / Prix 40 pts / Valeur environnementale 5 pts </span><br/>
+                            <span><i>Date d'envoi du présent avis :</i> 14 Septembre 2026 </span><br/>
+            </div>
+</fieldset>
+<BR><BR><BR></td>
+                </tr>
+                </tbody>
+            </table>
+            </TD>
+            </TR>
+            </TABLE>
+            <!--endprint-->
+            <div id="div_mail_forward" style="font-size: 11px">
+    Envoyer cette annonce à un collègue ou un ami.<br>
+    (Indiquer ici une adresse e-mail : <span style="color: blue">email@masque.invalid</span> .
+    Votre adresse e-mail sera en expéditeur).<br><br>
+    <input type="text" size="35" id="mail_forward"/>
+</div>
+<div id="div_redirection_lien_profond" style="font-size: 11px">
+    <br/>
+    Vous allez quitter www.e-marchespublics.com et être redirigé.<br/><br/>
+    Merci pour votre visite.
+</div>
+
+<script type="text/javascript">
+    function doPrint() {
+        bdhtml = window.document.body.innerHTML;
+        sprnstr = "<!--startprint-->";
+        eprnstr = "<!--endprint-->";
+        prnhtml = bdhtml.substr(bdhtml.indexOf(sprnstr) + 17);
+        prnhtml = prnhtml.substring(0, prnhtml.indexOf(eprnstr));
+        window.document.body.innerHTML = prnhtml;
+        window.print();
+        window.document.body.innerHTML = bdhtml;
+    }
+
+    $(document).ready(function () {
+        $('#div_mail_forward').dialog({
+            autoOpen: false,
+            modal: true,
+            width: 350,
+            buttons: {
+                Envoyer: function () {
+
+                    //Validation
+                    $(".error").remove();
+                    var hasError = false;
+                    var emailReg = /^([\w-\.]+@([\w-]+\.)+[\w-]{2,4})?$/;
+                    var emailaddressVal = $("#mail_forward").val();
+                    if (emailaddressVal == '') {
+                        $("#mail_forward").after('<div class="error"><br><br><span class="ui-state-error ">Veuillez entrer une adresse e-mail.</span></div>');
+                        hasError = true;
+                    }
+                    else if (!emailReg.test(emailaddressVal)) {
+                        $("#mail_forward").after('<div class="error"><br><br><span class="ui-state-error ">Veuillez entrer une adresse e-mail valide.</span></div>');
+                        hasError = true;
+                    }
+                    if (hasError == true) {
+                        return false;
+                    }
+
+
+                    //Envoi
+                    $.ajax({
+                        type: "POST",
+                        url: "/societe/avis_1181798.html",
+                        data: "forward_mail=1&mail=" + $('#mail_forward').val() + "&id_avis_send=1181798&annonce_html=" + escape($('#annonce').html()),
+                        success: function () {
+                            alert("L'e-mail a bien été envoyé.");
+                            $('#div_mail_forward').dialog('close');
+                        },
+                        error: function () {
+                            alert("Une erreur s'est produite lors de l'envoi de l'e-mail.");
+                            $('#div_mail_forward').dialog('close');
+                        }
+
+                    });
+                }
+            }
+        });
+        $('#div_redirection_lien_profond').dialog({
+            autoOpen: false,
+            modal: true,
+            width: 400,
+            height: 200,
+            buttons: {
+                Annuler: function () {
+                    $(this).dialog("close");
+                },
+                Confirmer: function () {
+                    $(this).dialog("close");
+                    window.open($(this).data("lien_profond"));
+                }
+            }
+        });
+        $('.makepdf').live('click', function () {
+            $.ajax({
+                type: "POST",
+                url: "/societe/avis_1181798.html",
+                data: "makepdfavis=1&id_procedure=1181798&annonce_html=" + escape($('#annonce').html()),
+                success: function () {
+                    window.open("/societe/include/avis.php?id_procedure=1181798&getpdfavis=1");
+                }
+
+            });
+        });
+        $('#forward').live('click', function () {
+            $('#div_mail_forward').dialog('open');
+            $('.ui-button-text').css('font-size', '11px');
+        });
+        $(".lien_profond").live('click', function (e) {
+            e.preventDefault();
+            $('#div_redirection_lien_profond').data("lien_profond", $(this).attr("lien_profond"));
+            $('#div_redirection_lien_profond').dialog("open");
+        });
+        $(".ui-button-text").css("font-size", "11px");
+        $(".set_favori").click(function (e) {
+            var favori = $(this);
+            e.preventDefault();
+            $.ajax({
+                async: false,
+                type: "POST",
+                url: "set_favori.php",
+                data: id_procedure = "id_procedure=" + $(this).attr("id_procedure") + "&action=" + $(this).attr("action"),
+                success: function (data) {
+                    if (favori.attr("action") == "add") {
+                        favori.attr("action", "del");
+                        favori.html("Supprimer cette procédure de mes favoris");
+                    } else if (favori.attr("action") == "del") {
+                        favori.attr("action", "add");
+                        favori.html("Mettre en favori ce marché");
+                    }
+                }
+            });
+        });
+    });
+</script>
+
+                <div id="dce_express_never_ordered_dialog" title="DCExpress">
+
+            <div style="text-align:center">
+
+                <br /><br />
+
+                Ce dossier n'est pas disponible sur notre plate-forme.
+
+                <br /><br />
+
+                Dematis vous propose d'aller récupérer ce dossier pour vous.
+
+                <br /><br /><br />
+
+                <img src="/societe/images/dce_express_option_payante.png" />
+
+
+
+
+
+
+
+                <br /><br /><br />
+
+                <button id="fermer">Fermer</button>&nbsp;&nbsp;
+
+                <button id="dce_express_never_ordered_contact">Voir les tarifs</button>
+
+                <br /><br />
+
+            </div>
+
+        </div>
+
+        <script language="javascript">
+
+            $(document).ready(function() {
+
+                $("#dce_express_never_ordered_dialog").dialog({
+
+                    modal: true,
+
+                    resizable: false,
+
+                    autoOpen: false,
+
+                    width: 550,
+
+                    height: 375,
+
+                    open: function() {
+
+                        $('#fermer').blur();
+
+                        $('#dce_express_never_ordered_contact').focus();}
+
+                });
+
+                $("#dce_express_never_ordered_contact").click(function() {
+
+                     $.ajax({
+
+                        async: false,
+
+                        type: "POST",
+
+                        url: "/societe/dce_express/actionsAjax.php",
+
+                        data: "addClick=1&id_societe=000000",
+
+                        success: function(data) {
+
+                             window.open('../../societe/boncommande/BDC DCExpress.pdf','_blank');
+
+                            $("#dce_express_never_ordered_dialog").dialog("close");
+
+                        }
+
+                    });
+
+
+
+                });
+
+                $("#fermer").click(function(){
+
+                    $("#dce_express_never_ordered_dialog").dialog("close");
+
+                });
+
+            });
+
+
+
+        </script>
+
+                        <div id="dce_express_credit_available_dialog" title="Aidez-moi à récupérer ce DCE sur le web!">
+
+            <div>
+
+                <br />
+
+                <div style="float:right;">Crédit restant DCExpress : <span id="dce_express_credit_available"></span></div>
+
+                <div style="clear:both"></div>
+
+                <br />
+
+                <span style="font-weight:bold">Comment ça marche?</span><br />
+
+                <span style="font-style: italic">
+
+                    A compter de votre demande, les équipes Dematis se chargent de récupérer tous les éléments du DCE sur le site web de l'acheteur public ou sur sa plateforme.
+
+                    Dès réception (2 heures ou 24 heures selon demande), nous vous prévenons par mail, ainsi que par un voyant
+
+                    lumineux sur votre interface. Les fichiers se trouveront alors derrière le lien DCE habituel de la plateforme.<br />
+
+                    <br />
+
+                    Si vous envisagez de répondre à ce marché, nous vous recommandons de vous tenir informé sur les éventuelles modifications qui pourraient intervenir en cours de consultation.<br />
+
+                    <br />
+
+                    <u>Rappel</u> : si le DCE n'est disponible que sous une forme papier, ou s'il nécessite un paiement, Dematis ne pourra pas le récupérer.<br />
+
+                    <br /><br />
+
+                </span>
+
+                <div style="float:left;margin-left:50px"><button class="dce_express_order" delivery_time="2h">Je demande ce DCE en <span style="font-weight:bold;color:red">2</span> heures (2 crédits)</button><br /><div style="margin-left:50px">(Jours ouvrés de 8h00 à 17h00)</div></div>
+
+                <div style="float:left;margin-left:50px"><button class="dce_express_order" delivery_time="24h">Je demande ce DCE en <span style="font-weight:bold;color:red">24</span> heures (1 crédit)</button><br /><div style="margin-left:55px">(Hors weekends ou jours fériés)</div></div>
+
+            </div>
+
+        </div>
+
+        <script language="javascript">
+
+            $(document).ready(function() {
+
+                $("#dce_express_credit_available_dialog").dialog({
+
+                    modal: true,
+
+                    resizable: false,
+
+                    autoOpen: false,
+
+                    width: 850,
+
+                    height: 400
+
+                });
+
+                $(".dce_express_order").click(function() {
+
+                    var id_procedure = $("#dce_express_credit_available_dialog").data("id_procedure");
+
+                    if ($(this).attr("delivery_time") == "2h" && $("#dce_express_credit_available_dialog").data("credit") == "1")
+
+                        $("#dce_express_credit_insufficient_dialog").dialog("open");
+
+                    else {
+
+                        $.ajax({
+
+                            async: false,
+
+                            type: "POST",
+
+                            url: "/societe/dce_express/actionsAjax.php",
+
+                            data: "order=1&delivery_time=" + $(this).attr("delivery_time") + "&id_societe=000000&id_procedure=" + id_procedure,
+
+                            success: function(data) {
+
+                                $("#dce_express_credit_available_dialog").dialog("close");
+
+                                $("#dce_express_confirmation").dialog({title: "Aidez-moi à récupérer ce DCE sur le web!", width: 700, height: 225})
+
+                                $("#dce_express_confirmation").children("div").html('<br /><br /><span style="color:blue;font-weight: bold">Votre demande est enregistrée</span><br /><br /><span  style="font-style:italic">Nous vous préviendrons dès que votre DCE sera disponible sur votre espace.</span>');
+
+                                $("#dce_express_confirmation").dialog("open");
+
+                                $(".dce_express_link[id_procedure=" + id_procedure + "]").children("img").attr("src", "/societe/images/dce_express_brown.jpg");
+
+                                $(".dce_express_link[id_procedure=" + id_procedure + "]").attr("etat", "1");
+
+                            }
+
+                        });
+
+                    }
+
+                })
+
+            })
+
+        </script>
+
+                        <div id="dce_express_credit_sold_out_dialog" title="Aidez-moi à récupérer ce DCE sur le web">
+
+            <div style="text-align: center">
+
+                <br /><br />
+
+                <span style="color:red;font-weight:bold">Oups, votre crédit est épuisé!</span><br /><br />
+
+                <span style="font-style:italic">Vous pouvez recharger votre crédit rapidement.</span><br />
+
+                <br /> <br />
+
+                <button id="dce_express_credit_sold_out_contact">Contactez-moi pour recharger mon crédit</button>
+
+                <br /><br />
+
+            </div>
+
+        </div>
+
+        <script language="javascript">
+
+            $(document).ready(function() {
+
+                $("#dce_express_credit_sold_out_dialog").dialog({
+
+                    modal: true,
+
+                    resizable: false,
+
+                    autoOpen: false,
+
+                    width: 500,
+
+                    height: 220
+
+                });
+
+                $("#dce_express_credit_sold_out_contact").click(function() {
+
+                    $.ajax({
+
+                        async: false,
+
+                        type: "POST",
+
+                        url: "/societe/dce_express/actionsAjax.php",
+
+                        data: "sold_out=1&id_societe=000000&id_procedure=" + $("#dce_express_credit_sold_out_dialog").data("id_procedure"),
+
+                        success: function(data) {
+
+                            $("#dce_express_credit_sold_out_dialog").dialog("close");
+
+                            $("#dce_express_confirmation").dialog({title: "Rechargement de crédit", width: 400, height: 250})
+
+                            $("#dce_express_confirmation").children("div").html('<br /><br /><span style="color:blue;font-weight: bold">Votre demande a bien été prise en compte.</span><br /><br />Un conseiller va vous contacter rapidement.<br /><br />');
+
+                            $("#dce_express_confirmation").dialog("open")
+
+                        }
+
+                    });
+
+                });
+
+            })
+
+        </script>
+
+                        <div id="dce_express_credit_insufficient_dialog" title="Aidez-moi à récupérer ce DCE sur le web">
+
+            <div style="text-align: center">
+
+                <br /><br />
+
+                <span style="color:red;font-weight:bold">Oups, votre crédit est insuffisant<br />pour récupérer le DCE en 2 heures</span><br />
+
+                <br /><span style="font-style:italic">Vous pouvez recharger votre crédit rapidement.</span><br />
+
+                <br /> <br />
+
+                <button id="dce_express_credit_insufficient_contact">Contactez-moi pour recharger mon crédit</button>
+
+                <br /><br />
+
+            </div>
+
+        </div>
+
+        <script language="javascript">
+
+            $(document).ready(function() {
+
+                $("#dce_express_credit_insufficient_dialog").dialog({
+
+                    modal: true,
+
+                    resizable: false,
+
+                    autoOpen: false,
+
+                    width: 500,
+
+                    height: 235
+
+                });
+
+                $("#dce_express_credit_insufficient_contact").click(function() {
+
+                    $.ajax({
+
+                        async: false,
+
+                        type: "POST",
+
+                        url: "/societe/dce_express/actionsAjax.php",
+
+                        data: "insufficient=1&id_societe=000000&id_procedure=" + $("#dce_express_credit_available_dialog").data("id_procedure"),
+
+                        success: function(data) {
+
+                            $("#dce_express_credit_insufficient_dialog").dialog("close");
+
+                            $("#dce_express_confirmation").dialog({title: "Rechargement de crédit", width: 400, height: 250})
+
+                            $("#dce_express_confirmation").children("div").html('<br /><br /><span style="color:blue;font-weight: bold">Votre demande a bien été prise en compte.</span><br /><br />Un conseiller va vous contacter rapidement.<br /><br />');
+
+                            $("#dce_express_confirmation").dialog("open");
+
+                            $("#dce_express_credit_available_dialog").dialog("close");
+
+                        }
+
+                    });
+
+                });
+
+            })
+
+        </script>
+
+                        <script language="javascript">
+
+            $(document).ready(function() {
+
+                $("button").button();
+
+                $(".dce_express_link").click(function(e) {
+
+                    e.preventDefault();
+
+                    var etat = $(this).attr("etat");
+
+                    var id_procedure = $(this).attr("id_procedure");
+
+                    if (etat == 1 || etat == 3)
+
+                        $("#dce_express_waiting").dialog("open");
+
+                    else if (etat == 2) {
+
+
+
+                    }
+
+                    else if (etat == 0) {
+
+                        $.ajax({
+
+                            async: true,
+
+                            type: "POST", url: "/societe/dce_express/actionsAjax.php",
+
+                            data: "get_order_message=1&id_societe=000000",
+
+                            success: function(data) {
+
+                                var datas = jQuery.parseJSON(data);
+
+                                var dialog = null;
+
+                                if (datas.credit == "never_ordered")
+
+                                    dialog = "#dce_express_never_ordered_dialog";
+
+                                else if (datas.credit == "sold_out")
+
+                                    dialog = "#dce_express_credit_sold_out_dialog";
+
+                                else if (datas.credit == "available") {
+
+                                    dialog = "#dce_express_credit_available_dialog";
+
+                                    var point = "crédit";
+
+                                    var num = parseInt(datas.num);
+
+                                    if (num > 1)
+
+                                        point = "crédits";
+
+                                    else if (num == 1) {
+
+                                        //$(".dce_express_order[delivery_time=2h]").button({disabled: true})
+
+                                    }
+
+                                    $("#dce_express_credit_available").html('<span style="color:blue;font-weight:bold">' + num + '</span> ' + point);
+
+                                    $(dialog).data("credit", num);
+
+                                }
+
+                                $(dialog).dialog("open");
+
+                                $(dialog).data("id_procedure", id_procedure);
+
+                                $(dialog).data("etat", etat);
+
+                            }
+
+                        });
+
+                    }
+
+                    else if (etat == 4)
+
+                        $("#dce_express_non_dispo").dialog("open");
+
+                })
+
+            });
+
+        </script>
+
+                        <div id="dce_express_confirmation">
+
+            <div style="text-align: center">
+
+
+
+            </div>
+
+        </div>
+
+        <script language="javascript">
+
+            $(document).ready(function() {
+
+                $("#dce_express_confirmation").dialog({
+
+                    modal: true,
+
+                    resizable: false,
+
+                    autoOpen: false,
+
+                    width: 550,
+
+                    height: 250,
+
+                    buttons: {
+
+                        Fermer: function() {
+
+                            $(this).dialog("close");
+
+                        }
+
+                    }
+
+                });
+
+            });
+
+        </script>
+
+                        <div id="dce_express_waiting" title="Récupération du DCE par les équipes Dematis en cours">
+
+            <span style="font-style: italic"><br />
+
+                Les équipes Dematis sont en train de récupérer tous les éléments du DCE sur le site web de l'acheteur public ou sur sa plateforme.<br /><br />
+
+                Dès réception (2 heures ou 24 heures selon commande), nous vous prévenons par mail, ainsi que par un voyant
+
+                lumineux sur votre interface. Les fichiers se trouveront alors derrière le lien DCE habituel de la plateforme.<br />
+
+                <br /><br />
+
+            </span>
+
+        </div>
+
+        <script language="javascript">
+
+            $(document).ready(function() {
+
+                $("#dce_express_waiting").dialog({
+
+                    modal: true,
+
+                    resizable: false,
+
+                    autoOpen: false,
+
+                    width: 550,
+
+                    height: 275,
+
+                    buttons: {
+
+                        Fermer: function() {
+
+                            $(this).dialog("close");
+
+                        }
+
+                    }
+
+                });
+
+            });
+
+        </script>
+
+                        <div id="dce_express_non_dispo" title="DCE non disponible sur le WEB">
+
+            <span style="font-style: italic"><br />
+
+                Ce DCE n'est pas disponible sur le WEB.<br /><br />
+
+                Nous vous suggérons de vous rapprocher de l'acheteur.<br />
+
+                <br /><br />
+
+            </span>
+
+        </div>
+
+        <script language="javascript">
+
+            $(document).ready(function() {
+
+                $("#dce_express_non_dispo").dialog({
+
+                    modal: true,
+
+                    resizable: false,
+
+                    autoOpen: false,
+
+                    width: 550,
+
+                    height: 275,
+
+                    buttons: {
+
+                        Fermer: function() {
+
+                            $(this).dialog("close");
+
+                        }
+
+                    }
+
+                });
+
+            });
+
+        </script>
+
+                <script language="javascript">
+    $(document).ready(function () {
+        $('.ui-dialog-title').css('font-size', 13);
+        $('.ui-button-text').css('font-size', 13);
+        $('.ui-dialog-content').css('font-size', 13);
+    });
+</script>
+
+
+    <!-- CHAT -->
+    <!--Start of Tawk.to Script-->
+    <script type="text/javascript">
+        var Tawk_API = Tawk_API || {}, Tawk_LoadStart = new Date();
+
+        Tawk_API.onLoad = function () {
+            Tawk_API.setAttributes({
+                'Entreprise': "Al\\\'l flor",
+                'Id-societe': '000000',
+                'Id-usersociete': '413474',
+                'ABONNEMENT': 'GRATUIT'
+            }, function (error) {
+            });
+        };
+        (function () {
+            var s1 = document.createElement("script"), s0 = document.getElementsByTagName("script")[0];
+            s1.async = true;
+            s1.src = 'https://embed.tawk.to/56050687552804f233ccd180/default';
+            s1.charset = 'UTF-8';
+            s1.setAttribute('crossorigin', '*');
+            s0.parentNode.insertBefore(s1, s0);
+        })();
+    </script>
+    <!--End of Tawk.to Script-->
+    
+
+<BR>
+
+</TD>
+
+</TR>
+
+<TR>
+
+    <TD ALIGN="center">
+
+        <HR>
+
+        Copyright 2003-2026 - <a href="https://www.dematis.com/cgu/" target="_blank">Mentions légales</A>
+
+        - fourni par <a href="https://site.dematis.com" target="_blank">Dematis</A>
+
+    </TD>
+
+</TR>
+
+</TABLE>
+
+
+
+<!-- Marqueur ATINTERNET -->
+
+<!--<script type="text/javascript">
+
+
+
+xtnv = document;        //parent.document or top.document or document         
+
+xtsd = "https://logc406";
+
+xtsite = "559042";
+
+xtn2 = "";        // level 2 site ID
+
+xtpage = "";        //page name (with the use of :: to create chapters)
+
+xtdi = "";        //implication degree
+
+xt_multc = "";		//all the xi indicators (like "&x1=...&x2=....&x3=...")
+
+xt_an = "";        //user ID
+
+xt_ac = "";        //category ID
+
+//do not modify below
+
+if (window.xtparam!=null){window.xtparam+="&ac="+xt_ac+"&an="+xt_an+xt_multc;}
+
+else{window.xtparam="&ac="+xt_ac+"&an="+xt_an+xt_multc;};
+
+//
+
+</script>
+
+<script type="text/javascript" src="common/js/atinternet/xtcore.js"></script>
+
+<noscript>
+
+<img width="1" height="1" alt="" src="https://logc406.xiti.com/hit.xiti?s=559042&s2=&p=&di=&an=&ac=" >
+
+</noscript> -->
+
+</body>
+
+</html>

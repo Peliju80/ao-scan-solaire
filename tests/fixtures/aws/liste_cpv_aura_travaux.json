@@ -1,0 +1,3259 @@
+{
+ "criteres": {
+  "domaine": [
+   "Travaux"
+  ],
+  "localisation_pays": [
+   "FR"
+  ],
+  "localisation_region": [
+   "84"
+  ],
+  "minDateExp": [
+   "2026-09-19T08:00:47.000Z"
+  ],
+  "maxDatePub": [
+   "2026-09-19T08:00:47.000Z"
+  ],
+  "must_CPV": [
+   "45430000",
+   "45431000",
+   "45262321",
+   "44112200",
+   "45432100"
+  ]
+ },
+ "pages": [
+  {
+   "content": [
+    {
+     "referenceAWS": "CG42-62473",
+     "uuid": "d01f3bca-8343-4c94-8897-36cdd52ac97c",
+     "refAcheteur": null,
+     "objet": "Travaux de réhabilitation d'un bâtiment en commerce et logement",
+     "acheteurNom": "MAIRIE DE CHALMAZEL-JEANSAGNIERE",
+     "datePub": "2026-09-14",
+     "dateExp": "2026-10-05T10:00:00",
+     "rectifie": "2026-09-14T00:00:00",
+     "annule": null,
+     "lots": [
+      {
+       "uuid": "52c57b38-9117-4639-8de0-9e1f82efc036",
+       "numero": "1",
+       "libelle": "Démolition - Gros-oeuvre",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "423b8f6c-3a38-492e-840f-5cdc97bab429",
+       "numero": "2",
+       "libelle": "Charpente - couverture - Zinguerie",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "8d31548c-1f58-4d93-a8b0-6c72801ce2c1",
+       "numero": "3",
+       "libelle": "Traitement de façades",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "b1a0367e-c045-431e-9c80-a1c3f018f6f5",
+       "numero": "4",
+       "libelle": "Menuiseries Extérieures Bois Occultations",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "aa6b153f-7c1f-4e1e-901a-2d43109d4bab",
+       "numero": "5",
+       "libelle": "Métallerie",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "f6a3a670-b189-46e2-a365-931dc6c737f5",
+       "numero": "6",
+       "libelle": "Menuiseries Intérieures Bois",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "4c739980-78d2-4798-aa44-f05b1459e6a9",
+       "numero": "7",
+       "libelle": "Plafonds Plâtrerie Peinture",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "a06dcb30-8075-4448-b4ee-3468e78f712b",
+       "numero": "8",
+       "libelle": "Chape Carrelage Faïence",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "e4cb0a3e-41cf-4f68-ab41-f40aa4b43b6a",
+       "numero": "9",
+       "libelle": "Sols minces",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "78856a0a-827f-491b-96c0-d5d41f912297",
+       "numero": "10",
+       "libelle": "CVC Plomberie",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "0a6e76d7-a893-40f6-bcfb-bcf3b266d5bd",
+       "numero": "11",
+       "libelle": "Electricité courants forts et faibles",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "719875db-9fea-490f-915c-be1ed7d8f12b",
+       "numero": "12",
+       "libelle": "Monte charge",
+       "uuidOrigine": null
+      }
+     ],
+     "urlAnnonce": "https://loire.marches-publics.info/Annonces/CG42-pub-2026257001.htm",
+     "urlAvis": null,
+     "urlRC": "https://loire.marches-publics.info//avis/index.cfm?fuseaction=dce.dRC&IDM=62473",
+     "urlDCE": "https://loire.marches-publics.info//avis/index.cfm?fuseaction=dematEnt.login&type=DCE&IDM=62473",
+     "urlCorres": "https://loire.marches-publics.info//avis/index.cfm?fuseaction=entCom.poserQuestion&type=Quest&typeAff=client&IDM=62473",
+     "urlDemat": "https://loire.marches-publics.info//avis/index.cfm?fuseaction=demat.termes&IDM=62473",
+     "urlDematSource": "interne",
+     "urlDematProxy": "/aws_loire/avis/index.cfm?fuseaction=demat.termes&IDM=62473",
+     "diffusion": "publique",
+     "eoffreDetails": null,
+     "modeEcole": false,
+     "termes": null,
+     "prepaDepotUuid": null
+    },
+    {
+     "referenceAWS": "DL-76636",
+     "uuid": "d024b62a-23cf-44a5-a397-b5894190d46b",
+     "refAcheteur": "MAPA_TRVX_ESP_2026",
+     "objet": "Travaux de réaménagement de l’espace sportif polyvalent situé sur la commune de Boëge - Vallée Verte",
+     "acheteurNom": "Communauté de Communes de la Vallée Verte",
+     "datePub": "2026-09-16",
+     "dateExp": "2026-09-28T10:00:00",
+     "rectifie": "2026-09-16T00:00:00",
+     "annule": null,
+     "lots": [
+      {
+       "uuid": "2e4180b7-f097-4a00-8cbd-e3e5deb9dd14",
+       "numero": "1",
+       "libelle": "DEMOLITION TERRASSEMENT VRD",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "f5571faa-d8aa-4920-b02b-05183d2faea1",
+       "numero": "2",
+       "libelle": "GROS ŒUVRE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "669ce8a5-257a-4e96-8431-83bd62119693",
+       "numero": "3",
+       "libelle": "CHARPENTE - COUVERTURE - MOB",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "0bee7ea8-c52c-4696-afbc-b0d4ccf853fa",
+       "numero": "4",
+       "libelle": "FACADE - BARDAGE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "c395006a-35df-4d6b-b973-4d26a24d790b",
+       "numero": "5",
+       "libelle": "MENUISERIES EXTERIEURES - OCCULTATIONS",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "cb028235-3c43-4b17-9624-8f29fb197317",
+       "numero": "6",
+       "libelle": "METALLERIE - SERRURERIE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "6da887eb-a6ae-483d-9fea-59ec3259beec",
+       "numero": "7",
+       "libelle": "MENUISERIES INTERIEURES - MOBILIERS ET AGENGEMENTS",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "7ea32572-5fed-4586-91be-b5f9687eed62",
+       "numero": "8",
+       "libelle": "CLOISONS - DOUBLAGES - PLAFONDS SUSPENDUS",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "9884cd4e-2034-4657-abef-dd06e0d5b787",
+       "numero": "9",
+       "libelle": "PEINTURE - REVETEMENTS MURAUX",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "8ca22ae6-2917-481b-8cca-62f3c80776fc",
+       "numero": "10",
+       "libelle": "CARRELAGE - FAIENCE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "6b26f8c5-5e27-4df1-8bed-0b2c27c6d46f",
+       "numero": "11",
+       "libelle": "PLOMBERIE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "c04dda7a-78f1-4b49-aee5-b1de4030b005",
+       "numero": "12",
+       "libelle": "CVC",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "443321c9-e1db-494a-b9c5-f3719814fb73",
+       "numero": "13",
+       "libelle": "ELECTRICITE - CFO - CFA",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "84dcddbd-75b6-4954-98de-be01f9d7709e",
+       "numero": "14",
+       "libelle": "AMENAGEMENTS SPORTIFS ET PAYSAGERS",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "c1994c9f-7dc9-4bc6-b81a-4448f65138ee",
+       "numero": "15",
+       "libelle": "JEUX ENFANTS",
+       "uuidOrigine": null
+      }
+     ],
+     "urlAnnonce": "https://ledauphine.marchespublics-eurolegales.com/Annonces/DL-pub-2026259003.htm",
+     "urlAvis": null,
+     "urlRC": "https://dl.aws-achat.info//avis/index.cfm?fuseaction=dce.dRC&IDM=76636",
+     "urlDCE": "https://dl.aws-achat.info//avis/index.cfm?fuseaction=dematEnt.login&type=DCE&IDM=76636",
+     "urlCorres": "https://dl.aws-achat.info//avis/index.cfm?fuseaction=entCom.poserQuestion&type=Quest&typeAff=client&IDM=76636",
+     "urlDemat": "https://dl.aws-achat.info//avis/index.cfm?fuseaction=demat.termes&IDM=76636",
+     "urlDematSource": "interne",
+     "urlDematProxy": "/aws_dl/avis/index.cfm?fuseaction=demat.termes&IDM=76636",
+     "diffusion": "publique",
+     "eoffreDetails": null,
+     "modeEcole": false,
+     "termes": null,
+     "prepaDepotUuid": null
+    },
+    {
+     "referenceAWS": "MPI-1869629",
+     "uuid": "4a896b84-b7e3-4234-a899-e21fae309971",
+     "refAcheteur": "26REHA2ALAMAGNY-1",
+     "objet": "REHABILITATION ET CONSTRUCTION DE 11 LOGEMENTS 2 RUE DE L'ASILE ALAMAGNY SAINT CHAMOND - Reconsultation suite à procédure sans suite",
+     "acheteurNom": "HABITAT ET METROPOLE SAINT-ETIENNE",
+     "datePub": "2026-09-10",
+     "dateExp": "2026-10-08T10:00:00",
+     "rectifie": null,
+     "annule": null,
+     "lots": [
+      {
+       "uuid": "132ba3d2-0e6f-424d-b701-521f1aa578f4",
+       "numero": "01",
+       "libelle": "DEMOLIITION-GROS ŒUVRE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "c61f8795-c75d-432e-ac29-d15d6bfbdc7b",
+       "numero": "02",
+       "libelle": "CHARPENTE BOIS- COUVERTURE TUILES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "ca6be162-3959-4db3-8c56-00444c12ae00",
+       "numero": "03",
+       "libelle": "ETANCHEITE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "902b5578-0b38-43f9-8858-bda680058cc3",
+       "numero": "04",
+       "libelle": "FACADES - ITE - BARDAGES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "1ef1534c-afdc-4ace-85fe-01040af5ff56",
+       "numero": "05",
+       "libelle": "MENUISERIES EXTERIEURES ALU - OCCULTATIONS",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "23a9ea5c-28f5-4a9b-a899-5d2100c92dcb",
+       "numero": "06",
+       "libelle": "SERRURERIE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "5efce26d-fe25-4610-8116-c454d04c6ef7",
+       "numero": "07",
+       "libelle": "MENUISERIES INTERIEURES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "15141745-c3ee-4405-883d-c4cbcbb25251",
+       "numero": "08",
+       "libelle": "PLAFONDS - PLATRERIE PEINTURE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "a1ab7b48-beba-46bb-8e23-cbce113bff43",
+       "numero": "09",
+       "libelle": "CHAPES - CARRELAGES - FAIENCES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "29b99cad-9acb-444a-9343-69d56f687b66",
+       "numero": "10",
+       "libelle": "SOLS MINCES LAMES CLIPSEE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "1ebf5113-16d2-4d15-ab43-f5e17b60e741",
+       "numero": "11",
+       "libelle": "CHAUFFAGE - VMC - PLOMBERIE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "c6cb989b-95c1-41e0-a31e-8feaeedbcf0d",
+       "numero": "12",
+       "libelle": "ELECTRICITE - COURANTS FORTS & FAIBLES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "8b481571-f4e9-4ad3-89da-affd022c2c2d",
+       "numero": "13",
+       "libelle": "ASCENSEURS",
+       "uuidOrigine": null
+      }
+     ],
+     "urlAnnonce": "https://www.marches-publics.info/Annonces/MPI-pub-20262531570.htm",
+     "urlAvis": null,
+     "urlRC": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dce.dRC&IDM=1869629",
+     "urlDCE": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematEnt.login&type=DCE&IDM=1869629",
+     "urlCorres": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=entCom.poserQuestion&type=Quest&typeAff=client&IDM=1869629",
+     "urlDemat": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=demat.termes&IDM=1869629",
+     "urlDematSource": "interne",
+     "urlDematProxy": "/aws_mpiindex.cfm?fuseaction=demat.termes&IDM=1869629",
+     "diffusion": "publique",
+     "eoffreDetails": null,
+     "modeEcole": false,
+     "termes": null,
+     "prepaDepotUuid": null
+    },
+    {
+     "referenceAWS": "MPI-1875648",
+     "uuid": "6b4cadbc-aa0a-409c-93fb-bf625de55297",
+     "refAcheteur": "CLSG-_2026_C06",
+     "objet": "Aménagement d'un poste de PC Sécurité",
+     "acheteurNom": "Centre Hospitalier Sainte-Marie de Clermont-Ferrand",
+     "datePub": "2026-09-16",
+     "dateExp": "2026-10-26T11:00:00",
+     "rectifie": null,
+     "annule": null,
+     "lots": [
+      {
+       "uuid": "91191acc-9120-4c0e-8e40-a7f905b31c79",
+       "numero": "1",
+       "libelle": "Terrassement - Gros-oeuvre - VRD",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "5c9b3274-0e9e-4193-ab58-96fcbb87cf0a",
+       "numero": "2",
+       "libelle": "Charpente bois - bardage - façades",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "a28bf977-fd7f-4b2e-bece-b4c571b00949",
+       "numero": "3",
+       "libelle": "Etanchéité",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "904bef6a-eb59-47a8-b34f-05cf8bf68464",
+       "numero": "4",
+       "libelle": "Menuiseries extérieures aluminium",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "2095cf0a-abf0-4b5d-a172-f9fb8e281a52",
+       "numero": "5",
+       "libelle": "Serrurerie",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "0a70cdcb-6f47-475b-a803-380362455cee",
+       "numero": "6",
+       "libelle": "Menuiseries intérieures",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "1d53ac19-1561-406f-8e58-484c84b84c48",
+       "numero": "7",
+       "libelle": "Cloisonnement - peinture",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "0bd5ca15-6946-47ac-840e-dd88d0828ad0",
+       "numero": "8",
+       "libelle": "Sols souples",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "de12c2a6-4906-4ff9-bafe-40b3b209dbab",
+       "numero": "9",
+       "libelle": "Carrelage - faïence",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "a15e8be8-d492-4ede-a225-7014df2b74dc",
+       "numero": "10",
+       "libelle": "Chauffage - plomberie - VMC",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "5f940f4a-0aab-41a4-b039-f594919b6295",
+       "numero": "11",
+       "libelle": "Electricité",
+       "uuidOrigine": null
+      }
+     ],
+     "urlAnnonce": "https://www.marches-publics.info/Annonces/MPI-pub-20262591159.htm",
+     "urlAvis": null,
+     "urlRC": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dce.dRC&IDM=1875648",
+     "urlDCE": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematEnt.login&type=DCE&IDM=1875648",
+     "urlCorres": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=entCom.poserQuestion&type=Quest&typeAff=client&IDM=1875648",
+     "urlDemat": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=demat.termes&IDM=1875648",
+     "urlDematSource": "interne",
+     "urlDematProxy": "/aws_mpiindex.cfm?fuseaction=demat.termes&IDM=1875648",
+     "diffusion": "publique",
+     "eoffreDetails": null,
+     "modeEcole": false,
+     "termes": null,
+     "prepaDepotUuid": null
+    },
+    {
+     "referenceAWS": "MPI-1875292",
+     "uuid": "f47f1cd2-d82f-47bd-852e-e6e950d06246",
+     "refAcheteur": "20261898T01",
+     "objet": "Travaux de construction d'un programme immobilier - ZAC du Centre, Ilot S6C à VIRY (74)",
+     "acheteurNom": "TERACTEM",
+     "datePub": "2026-09-16",
+     "dateExp": "2026-10-19T06:00:00",
+     "rectifie": null,
+     "annule": null,
+     "lots": [
+      {
+       "uuid": "687c7d56-e2b8-4f02-807e-4e0e7926f9f1",
+       "numero": "06",
+       "libelle": "Gros œuvre",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "16241203-371b-48bd-a026-d441cf1c648f",
+       "numero": "08",
+       "libelle": "Flocage",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "bb22eba1-1263-418f-bd72-178160b31b36",
+       "numero": "10",
+       "libelle": "Etanchéité",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "c2bfdce3-23e1-49eb-b4bd-03e3956de399",
+       "numero": "11",
+       "libelle": "Menuiseries Extérieures PVC - Volet roulant",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "af84d3c0-90d1-4a18-aff7-07b8a0fe26f6",
+       "numero": "12",
+       "libelle": "Menuiseries Extérieures Métalliques",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "d91e3f74-c3d9-4f83-9fae-1dcdfce4b915",
+       "numero": "13",
+       "libelle": "Bardage",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "c7bd4fd8-afb0-48a2-a414-2d9e80c446cd",
+       "numero": "14",
+       "libelle": "Façades - ITE - Peintures extérieures",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "6b139fb7-e1ff-4f40-ac71-b38418481f1a",
+       "numero": "15",
+       "libelle": "Serrurerie - Métallerie",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "34d1a36f-078b-4f6b-a94c-86653bad7fb1",
+       "numero": "16",
+       "libelle": "Portes de garage",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "109fc01f-3e84-4741-9337-2743794999c4",
+       "numero": "17",
+       "libelle": "Cloisons - Doublages - Plafonds",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "f126870c-af12-40b4-8c9c-c9f594c46a6f",
+       "numero": "18",
+       "libelle": "Menuiseries Intérieures",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "6aa0abcd-e3d2-4d0c-aaed-2ee60166e033",
+       "numero": "19",
+       "libelle": "Chape",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "b81fce5a-4278-4c3f-bc06-41f3ef0b80c7",
+       "numero": "20",
+       "libelle": "Carrelage - Faïence",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "21c15135-a262-4cb4-9a4c-8b52c6a590ee",
+       "numero": "21",
+       "libelle": "Parquet - Sols souples",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "e8ed9083-f592-420f-9947-c0eb2ac8aefa",
+       "numero": "22",
+       "libelle": "Peintures Intérieures",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "e4154bbf-66ed-4a64-8f2a-9cfb09221d09",
+       "numero": "23",
+       "libelle": "Plomberie Sanitaire",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "e7c3ab6a-0d53-48eb-8548-18bde605eba3",
+       "numero": "24",
+       "libelle": "Chauffage Ventilation (CVC)",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "91387582-cceb-4b3f-b025-2a7936f7e929",
+       "numero": "25",
+       "libelle": "Electricité courants forts",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "cf50073b-1632-4586-937b-eac53f8acdb3",
+       "numero": "26",
+       "libelle": "Electricité courants faibles",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "0e98e8a0-7d7f-4305-a9b6-648c1b4583df",
+       "numero": "28",
+       "libelle": "Ascenseurs",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "b114c3b2-236f-4a1e-84d9-764f77e51e3d",
+       "numero": "31",
+       "libelle": "Nettoyage de chantier",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "9b283a16-373f-4e30-b12b-7334e160a795",
+       "numero": "32",
+       "libelle": "Echafaudage",
+       "uuidOrigine": null
+      }
+     ],
+     "urlAnnonce": "https://www.marches-publics.info/Annonces/MPI-pub-2026259834.htm",
+     "urlAvis": null,
+     "urlRC": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dce.dRC&IDM=1875292",
+     "urlDCE": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematEnt.login&type=DCE&IDM=1875292",
+     "urlCorres": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=entCom.poserQuestion&type=Quest&typeAff=client&IDM=1875292",
+     "urlDemat": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=demat.termes&IDM=1875292",
+     "urlDematSource": "interne",
+     "urlDematProxy": "/aws_mpiindex.cfm?fuseaction=demat.termes&IDM=1875292",
+     "diffusion": "publique",
+     "eoffreDetails": null,
+     "modeEcole": false,
+     "termes": null,
+     "prepaDepotUuid": null
+    },
+    {
+     "referenceAWS": "MPI-1860160",
+     "uuid": "13c80cc5-defd-413d-a5c9-00faaf0a97ed",
+     "refAcheteur": "T_26_2846_EPAGNY_Route_des_Rebattes",
+     "objet": "Construction de 28 logement locatifs sociaux, 28 garage en sous-sol boxés et 5 places de stationnement extérieures à EPAGNEY (74330), Route des Rebattes",
+     "acheteurNom": "HAUTE-SAVOIE HABITAT",
+     "datePub": "2026-08-07",
+     "dateExp": "2026-09-30T10:00:00",
+     "rectifie": null,
+     "annule": null,
+     "lots": [
+      {
+       "uuid": "4153b6e6-607b-483a-9ddf-6a22d9db61c8",
+       "numero": "1",
+       "libelle": "GROS-OEUVRE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "7364cee9-5b30-4590-b27e-c627fe7e6dad",
+       "numero": "2",
+       "libelle": "ETANCHEITE-ZINGUERIE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "b0b26946-1390-41d9-93ba-a83867a9bc85",
+       "numero": "3",
+       "libelle": "ISOLATION EXTERIEURE-REVETEMENTS DE FAÇADES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "1d37afc2-3369-4f56-8b0f-806329b5a457",
+       "numero": "4",
+       "libelle": "SERRURERIE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "b385d5bc-0be5-432b-bd37-70d987334a57",
+       "numero": "5",
+       "libelle": "MENUISERIE EXTERIEURE PVC-FERMETURE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "b93e5e5a-d68e-4a85-a9d2-89e942758633",
+       "numero": "6",
+       "libelle": "MENUISERIE INTERIEURE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "30e1f9be-b373-4918-b933-85a7893db940",
+       "numero": "7",
+       "libelle": "CLOISON-DOUBLAGE-PLAFOND",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "97f2984c-af33-45b0-a88d-bac6e7e705bc",
+       "numero": "8",
+       "libelle": "PEINTURE INTERIEURE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "5cd49042-207f-44f7-a539-e15212d62a62",
+       "numero": "9",
+       "libelle": "CHAPE-FAIENCE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "191010da-524c-4141-8c0a-7de5af67edbf",
+       "numero": "10",
+       "libelle": "SOLS SOUPLES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "62208da2-c8a7-40a3-8131-96ab1bb8cda1",
+       "numero": "11",
+       "libelle": "PORTES DE GARAGES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "a13f3e38-1bd1-4199-ab6b-cb9b27cb1691",
+       "numero": "12",
+       "libelle": "ASCENSEUR",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "992b899d-dc13-47fb-bf2f-59159ee7c4e7",
+       "numero": "13",
+       "libelle": "VENTILATION MECANIQUE CONTROLE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "9a1b0a3e-0ee5-45f8-8e15-ab20bac60453",
+       "numero": "14",
+       "libelle": "PLOMBERIE SANITAIRE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "80f3e76d-55eb-43c5-bff2-8a1717d3e586",
+       "numero": "15",
+       "libelle": "COURANTS FORTS-CHAUFFAGE ELECTRIQUE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "1654dc68-43d7-4502-a76d-00a987c3fe4d",
+       "numero": "16",
+       "libelle": "COURANTS FAIBLES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "62ca8713-9f09-44fd-b8d7-a288b430eff9",
+       "numero": "17",
+       "libelle": "NETTOYAGE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "923ca24d-2407-472a-a9ed-4e1c700b10a4",
+       "numero": "18",
+       "libelle": "ECHAFAUDAGES (LOT OPTIONNEL)",
+       "uuidOrigine": null
+      }
+     ],
+     "urlAnnonce": "https://www.marches-publics.info/Annonces/MPI-pub-20262191445.htm",
+     "urlAvis": null,
+     "urlRC": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dce.dRC&IDM=1860160",
+     "urlDCE": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematEnt.login&type=DCE&IDM=1860160",
+     "urlCorres": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=entCom.poserQuestion&type=Quest&typeAff=client&IDM=1860160",
+     "urlDemat": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=demat.termes&IDM=1860160",
+     "urlDematSource": "interne",
+     "urlDematProxy": "/aws_mpiindex.cfm?fuseaction=demat.termes&IDM=1860160",
+     "diffusion": "publique",
+     "eoffreDetails": null,
+     "modeEcole": false,
+     "termes": null,
+     "prepaDepotUuid": null
+    },
+    {
+     "referenceAWS": "MPI-1855349",
+     "uuid": "350605e1-72c8-46dd-a83b-6d783df60b5e",
+     "refAcheteur": "MC",
+     "objet": "Restructuration et extension de l’unité de soins critiques des Hôpitaux Drôme Nord",
+     "acheteurNom": "Centre Hospitalier de Valence - Etablissement support GHT DAV",
+     "datePub": "2026-07-27",
+     "dateExp": "2026-10-02T14:00:00",
+     "rectifie": null,
+     "annule": null,
+     "lots": [
+      {
+       "uuid": "de8b760a-ae1c-4eb2-9d86-40b5d1a35a1c",
+       "numero": "1",
+       "libelle": "DESAMIANTAGE - GROS-ŒUVRE - DEMOLITION - CURAGE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "f4a8aa37-a5af-40ed-8994-c92c51f741e1",
+       "numero": "2",
+       "libelle": "ETANCHEITE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "75bfe236-9eeb-4a95-b3c9-571694890c04",
+       "numero": "3",
+       "libelle": "MENUISERIE EXTERIEURE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "e9164534-a906-4bbd-b583-28c3416551d9",
+       "numero": "4",
+       "libelle": "SERRURERIE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "dbc68e9f-c4b9-40c2-8a3d-d78230cfc3f4",
+       "numero": "5",
+       "libelle": "CLOISON-DOUBLAGE-FAUX-PLAFONDS-PEINTURE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "8507f5ff-5bfc-4872-b5d2-303109601fd1",
+       "numero": "6",
+       "libelle": "MENUISERIE INTERIEURE - MOBILIER",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "9e79c06a-2fa7-4542-9c59-9c6d5ae739f3",
+       "numero": "7",
+       "libelle": "PORTES AUTOMATIQUES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "c2288b22-c630-4a3f-9462-24ab3c804460",
+       "numero": "8",
+       "libelle": "REVETEMENT DE SOLS",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "0d9fbf23-a1d9-4118-8852-2a74cc49732b",
+       "numero": "9",
+       "libelle": "LEVE-PERSONNES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "5920a4c0-b7bb-424d-b1a9-b5a302c9e118",
+       "numero": "10",
+       "libelle": "CVC-PLOMBERIE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "3fc907c5-132f-4b6b-8271-b63b82e88325",
+       "numero": "11",
+       "libelle": "ELECTRICITE-CFO-CFA",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "b6519225-f3a6-41c5-9437-6262a736577a",
+       "numero": "12",
+       "libelle": "FLUIDES MEDICAUX",
+       "uuidOrigine": null
+      }
+     ],
+     "urlAnnonce": "https://www.marches-publics.info/Annonces/MPI-pub-2026208927.htm",
+     "urlAvis": null,
+     "urlRC": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dce.dRC&IDM=1855349",
+     "urlDCE": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematEnt.login&type=DCE&IDM=1855349",
+     "urlCorres": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=entCom.poserQuestion&type=Quest&typeAff=client&IDM=1855349",
+     "urlDemat": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=demat.termes&IDM=1855349",
+     "urlDematSource": "interne",
+     "urlDematProxy": "/aws_mpiindex.cfm?fuseaction=demat.termes&IDM=1855349",
+     "diffusion": "publique",
+     "eoffreDetails": null,
+     "modeEcole": false,
+     "termes": null,
+     "prepaDepotUuid": null
+    },
+    {
+     "referenceAWS": "MPI-1862384",
+     "uuid": "b9c4cdf5-56d3-463c-bd13-98d2aca3d2fd",
+     "refAcheteur": "TVX/2186",
+     "objet": "Travaux d'acquisition-amélioration d'un ancien EPHAD en 25 logements (13 LODGES et 12 logements) répartis sur deux bâtiments - Rue du Moulin à ENNEZAT",
+     "acheteurNom": "OPHIS",
+     "datePub": "2026-08-25",
+     "dateExp": "2026-09-23T10:00:00",
+     "rectifie": null,
+     "annule": null,
+     "lots": [
+      {
+       "uuid": "ef6dd5a6-7801-4a30-bb2b-9117a37ed6d6",
+       "numero": "1",
+       "libelle": "DESAMIANTAGE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "3f0e9048-99fa-4c04-a5c4-59b274a0a497",
+       "numero": "2",
+       "libelle": "DEMOLITIONS - CURAGE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "791a18d9-756f-4636-a1b6-088f486f1396",
+       "numero": "3",
+       "libelle": "FONDATIONS SPECIALES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "8359801b-ace1-4e29-9fca-735ad9e21348",
+       "numero": "4",
+       "libelle": "TERRASSEMENT - VRD",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "19d6d9ec-81c3-498d-91fb-8e2c6a452d02",
+       "numero": "5",
+       "libelle": "GROS OEUVRE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "c15cd4e5-ecc9-4e45-a31f-4fa762c4a497",
+       "numero": "6",
+       "libelle": "ETANCHEITE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "d5cff9ba-5926-4d7d-a434-4aee3f6fbb0f",
+       "numero": "7",
+       "libelle": "MENUISERIES EXTERIEURES - VOLETS ROULANTS",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "c97a7243-d89e-414a-b016-a9723bb7ee9a",
+       "numero": "8",
+       "libelle": "CHARPENTE METALLIQUE - COUVERTURE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "157f915c-38e5-4332-bf07-bc33a1fc2c33",
+       "numero": "9",
+       "libelle": "METALLERIE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "96d9f8e0-4ddf-44cf-8d46-61a086e379b5",
+       "numero": "10",
+       "libelle": "FACADES - BARDAGE METALLIQUE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "f98cfba6-caeb-439c-9269-4d5248eadce2",
+       "numero": "11",
+       "libelle": "PLATRERIE - PEINTURE - NETTOYAGE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "38ddee7d-0092-43bc-b7bc-7957bb4ba2c8",
+       "numero": "12",
+       "libelle": "MENUISERIE INTERIEURE BOIS",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "16443093-8fa0-4085-8b9e-a14fb1543748",
+       "numero": "13",
+       "libelle": "CARRELAGE - FAIENCE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "8afcb105-8cf2-4a3c-bbfe-c9af3b40066e",
+       "numero": "14",
+       "libelle": "SOLS SOUPLES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "0e5f2dd9-8797-4d7c-ab7c-be85b6b93b0b",
+       "numero": "15",
+       "libelle": "ASCENSEUR",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "6337cdf1-0d4e-4867-ac7e-6f35a267395f",
+       "numero": "16",
+       "libelle": "FLOCAGE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "2650591f-bcb9-42e7-a5f7-bc2086e3ce15",
+       "numero": "17",
+       "libelle": "ELECTRICITE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "2d648a02-e300-42d1-8f51-09dbef38dce3",
+       "numero": "18",
+       "libelle": "CVC - PLOMBERIE SANITAIRE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "435f5c27-f43c-4c5e-ab2f-b5aef8f3efa6",
+       "numero": "19",
+       "libelle": "ESPACES VERTS",
+       "uuidOrigine": null
+      }
+     ],
+     "urlAnnonce": "https://www.marches-publics.info/Annonces/MPI-pub-20262371216.htm",
+     "urlAvis": null,
+     "urlRC": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dce.dRC&IDM=1862384",
+     "urlDCE": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematEnt.login&type=DCE&IDM=1862384",
+     "urlCorres": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=entCom.poserQuestion&type=Quest&typeAff=client&IDM=1862384",
+     "urlDemat": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=demat.termes&IDM=1862384",
+     "urlDematSource": "interne",
+     "urlDematProxy": "/aws_mpiindex.cfm?fuseaction=demat.termes&IDM=1862384",
+     "diffusion": "publique",
+     "eoffreDetails": null,
+     "modeEcole": false,
+     "termes": null,
+     "prepaDepotUuid": null
+    },
+    {
+     "referenceAWS": "MPI-1863337",
+     "uuid": "bf21ab8c-ae0c-4e94-96f6-4b840c0bb08c",
+     "refAcheteur": null,
+     "objet": "Réhabilitation d'un local commercial en Dojo",
+     "acheteurNom": "Ville de Bourgoin-Jallieu",
+     "datePub": "2026-08-20",
+     "dateExp": "2026-09-21T10:00:00",
+     "rectifie": null,
+     "annule": null,
+     "lots": [
+      {
+       "uuid": "f580569c-b672-41f5-90a9-bf714e280bfe",
+       "numero": "01",
+       "libelle": "DESAMIANTAGE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "9ac7dd6b-5a09-4f57-9af9-47303d3198ef",
+       "numero": "02",
+       "libelle": "DEMOLITION - GROS-OEUVRE - RENFORT METALLIQUE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "faba868a-99f7-409a-b2c3-03364f186f93",
+       "numero": "03",
+       "libelle": "CHARPENTE - COUVERTURE ZINGUERIE - BARDAGE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "fdec81b3-de47-4907-8e3b-cd0cd6350cc7",
+       "numero": "04",
+       "libelle": "ENDUITS - RAVALEMENT DE FACADE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "6b73c3f2-744d-4ffc-bc22-7e361902f8bc",
+       "numero": "05",
+       "libelle": "MENUISERIES EXTERIEURES ALUMINIUM - OCCULTATIONS - SERRURERIE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "3222dbae-acf5-45a0-9aad-f7b7e717f18c",
+       "numero": "06",
+       "libelle": "DOUBLAGES CLOISONS FAUX-PLAFONDS",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "df985564-4b77-452d-9094-10d3cdf0108d",
+       "numero": "07",
+       "libelle": "MENUISERIES INTERIEURES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "6aa2c213-fbbe-4b70-8fcc-660b28702b2a",
+       "numero": "08",
+       "libelle": "CHAPES – ISOLATION PROJETEE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "89189e3c-6ce8-4d8b-97a0-0bad59f6b75e",
+       "numero": "09",
+       "libelle": "CARRELAGE - FAIENCE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "4004cd42-dd8e-4644-8af6-6d26b93fc03e",
+       "numero": "10",
+       "libelle": "SOLS SOUPLES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "1cd7e8a1-9cb1-4c8e-8370-ceae796b2f27",
+       "numero": "11",
+       "libelle": "PEINTURES NETTOYAGE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "8b23fd5d-90ff-4d99-97af-01bdc7b2fdea",
+       "numero": "12",
+       "libelle": "PLOMBERIE - SANITAIRE - CHAUFFAGE - VENTILATION",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "dc332b80-67eb-4616-b3e2-7fd183bcc6e7",
+       "numero": "13",
+       "libelle": "ELECTRICITE - COURANTS FORTS ET FAIBLES",
+       "uuidOrigine": null
+      }
+     ],
+     "urlAnnonce": "https://www.marches-publics.info/Annonces/MPI-pub-20262321223.htm",
+     "urlAvis": null,
+     "urlRC": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dce.dRC&IDM=1863337",
+     "urlDCE": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematEnt.login&type=DCE&IDM=1863337",
+     "urlCorres": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=entCom.poserQuestion&type=Quest&typeAff=client&IDM=1863337",
+     "urlDemat": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=demat.termes&IDM=1863337",
+     "urlDematSource": "interne",
+     "urlDematProxy": "/aws_mpiindex.cfm?fuseaction=demat.termes&IDM=1863337",
+     "diffusion": "publique",
+     "eoffreDetails": null,
+     "modeEcole": false,
+     "termes": null,
+     "prepaDepotUuid": null
+    },
+    {
+     "referenceAWS": "MPI-1866278",
+     "uuid": "b7a6d889-6957-4276-a4d9-80907462abf7",
+     "refAcheteur": "26REHAPARE-1",
+     "objet": "REHABILITATION D'IMMEUBLES DE LOGEMENTS RUE PARE ET RUE MASARYK A SAINT ETIENNE - RECONSULTATION DES LOTS 9-10-13-18",
+     "acheteurNom": "HABITAT ET METROPOLE SAINT-ETIENNE",
+     "datePub": "2026-09-07",
+     "dateExp": "2026-10-01T10:00:00",
+     "rectifie": null,
+     "annule": null,
+     "lots": [
+      {
+       "uuid": "bd080ea7-84c1-4f2e-99d8-f8bb55e8f67d",
+       "numero": "09",
+       "libelle": "MENUISERIES EXTERIEURES ACIER - METALLERIE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "62acfd0d-4039-4912-a318-7d053cc7c676",
+       "numero": "10",
+       "libelle": "PORTAIL DE GARAGES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "0581270e-3ef2-4ccb-9ea2-7f0178e49402",
+       "numero": "13",
+       "libelle": "CHAPES - CARRELAGES - FAIENCES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "8fc60300-199b-45ff-87a2-45bffc9603d2",
+       "numero": "18",
+       "libelle": "VOIRIE ET RESEAUX DIVERS",
+       "uuidOrigine": null
+      }
+     ],
+     "urlAnnonce": "https://www.marches-publics.info/Annonces/MPI-pub-2026250976.htm",
+     "urlAvis": null,
+     "urlRC": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dce.dRC&IDM=1866278",
+     "urlDCE": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematEnt.login&type=DCE&IDM=1866278",
+     "urlCorres": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=entCom.poserQuestion&type=Quest&typeAff=client&IDM=1866278",
+     "urlDemat": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=demat.termes&IDM=1866278",
+     "urlDematSource": "interne",
+     "urlDematProxy": "/aws_mpiindex.cfm?fuseaction=demat.termes&IDM=1866278",
+     "diffusion": "publique",
+     "eoffreDetails": null,
+     "modeEcole": false,
+     "termes": null,
+     "prepaDepotUuid": null
+    },
+    {
+     "referenceAWS": "MPI-1869911",
+     "uuid": "2b913a80-361f-42f0-958e-fdcfb9c4e0cc",
+     "refAcheteur": "2026TXDPD0157",
+     "objet": "Restructuration de la laverie vaisselle et de la distribution",
+     "acheteurNom": "Conseil départemental du Cantal",
+     "datePub": "2026-09-11",
+     "dateExp": "2026-10-05T21:59:00",
+     "rectifie": null,
+     "annule": null,
+     "lots": [
+      {
+       "uuid": "2a0837d8-5f46-48a7-b42d-5856d2b0e273",
+       "numero": "01",
+       "libelle": "Désamiantage",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "1e6642bd-13be-44bb-a2bd-34a45c5ec4fe",
+       "numero": "02",
+       "libelle": "Maçonnerie",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "e296aa8f-f29f-4fc9-9b54-b1c610b667dc",
+       "numero": "03",
+       "libelle": "Finitions carrelage",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "1ac14519-f4e9-4681-94d8-1fb14debe429",
+       "numero": "04",
+       "libelle": "Electricité générale",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "0187c9e3-6976-498e-bf04-0901e1584b28",
+       "numero": "05",
+       "libelle": "Plomberie ventilation",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "24b184df-43cc-4f57-9103-9cc9c58cf84f",
+       "numero": "06",
+       "libelle": "Equipement cuisine",
+       "uuidOrigine": null
+      }
+     ],
+     "urlAnnonce": "https://www.marches-publics.info/Annonces/MPI-pub-20262543341.htm",
+     "urlAvis": null,
+     "urlRC": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dce.dRC&IDM=1869911",
+     "urlDCE": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematEnt.login&type=DCE&IDM=1869911",
+     "urlCorres": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=entCom.poserQuestion&type=Quest&typeAff=client&IDM=1869911",
+     "urlDemat": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=demat.termes&IDM=1869911",
+     "urlDematSource": "interne",
+     "urlDematProxy": "/aws_mpiindex.cfm?fuseaction=demat.termes&IDM=1869911",
+     "diffusion": "publique",
+     "eoffreDetails": null,
+     "modeEcole": false,
+     "termes": null,
+     "prepaDepotUuid": null
+    },
+    {
+     "referenceAWS": "DL-77230",
+     "uuid": "827c1a8c-a8d3-4ac5-ab37-d379ec9148a0",
+     "refAcheteur": null,
+     "objet": "Travaux d'aménagement de locaux - Bar-Restaurant-Epicerie",
+     "acheteurNom": "Mairie de COPPONEX",
+     "datePub": "2026-09-14",
+     "dateExp": "2026-10-09T10:00:00",
+     "rectifie": null,
+     "annule": null,
+     "lots": [
+      {
+       "uuid": "8c4ad7c0-4eed-49d8-82ad-963012cd0516",
+       "numero": "06 A",
+       "libelle": "PLATRERIE - DOUBLAGES - CLOISONS",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "a9ff99a1-a766-47b8-80f3-877d3b4ec262",
+       "numero": "06 B",
+       "libelle": "FAUX-PLAFONDS DEMONTABLES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "9fe08a2f-a4a7-46db-8025-ba753bb39c13",
+       "numero": "07 A",
+       "libelle": "MENUISERIES INTERIEURES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "72f4ab09-4999-4f8d-ae76-36f79439b73f",
+       "numero": "07 B",
+       "libelle": "PORTES AUTOMATIQUES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "7907b8ed-b185-4c5f-88ad-8fa23d307721",
+       "numero": "09 A",
+       "libelle": "CHAPES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "6ed211dc-0c00-4916-ac28-0ae79660a8cc",
+       "numero": "09 B",
+       "libelle": "CARRELAGES & FAIENCES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "1780f062-65cb-4d60-b910-b4f7c325a4e2",
+       "numero": "11 A",
+       "libelle": "PLOMBERIE-SANITAIRES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "159aebe3-e888-4bc9-a41a-6ad81d3cc15a",
+       "numero": "11 B",
+       "libelle": "VENTILATION",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "02f6a8c4-a720-4fc7-bfa6-9038bf64adb2",
+       "numero": "12",
+       "libelle": "CHAUFFAGE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "c19eb39b-7892-43c0-be7f-677bde096a6a",
+       "numero": "13",
+       "libelle": "ELECTRICITE Cfo & Cfa",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "d2b949f6-56aa-4781-ad8b-511c49c5ed7b",
+       "numero": "15",
+       "libelle": "PEINTURES INT & EXT",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "5e61dd1f-a008-4fb6-9a82-7a36ebefc0b6",
+       "numero": "16",
+       "libelle": "PROTECTIONS SOLAIRES",
+       "uuidOrigine": null
+      }
+     ],
+     "urlAnnonce": "https://ledauphine.marchespublics-eurolegales.com/Annonces/DL-pub-2026257001.htm",
+     "urlAvis": null,
+     "urlRC": "https://dl.aws-achat.info//avis/index.cfm?fuseaction=dce.dRC&IDM=77230",
+     "urlDCE": "https://dl.aws-achat.info//avis/index.cfm?fuseaction=dematEnt.login&type=DCE&IDM=77230",
+     "urlCorres": "https://dl.aws-achat.info//avis/index.cfm?fuseaction=entCom.poserQuestion&type=Quest&typeAff=client&IDM=77230",
+     "urlDemat": "https://dl.aws-achat.info//avis/index.cfm?fuseaction=demat.termes&IDM=77230",
+     "urlDematSource": "interne",
+     "urlDematProxy": "/aws_dl/avis/index.cfm?fuseaction=demat.termes&IDM=77230",
+     "diffusion": "publique",
+     "eoffreDetails": null,
+     "modeEcole": false,
+     "termes": null,
+     "prepaDepotUuid": null
+    },
+    {
+     "referenceAWS": "MPI-1856792",
+     "uuid": "7c8201b2-ee13-4369-b940-f0139888a068",
+     "refAcheteur": "2629",
+     "objet": "TRAVAUX SUR LE PARC IMMOBILIER DE LA VILLE DE CHAMBERY ET SON CCAS",
+     "acheteurNom": "Ville de Chambéry",
+     "datePub": "2026-07-29",
+     "dateExp": "2026-09-21T10:00:00",
+     "rectifie": null,
+     "annule": null,
+     "lots": [
+      {
+       "uuid": "408b8da6-a133-4e8a-8705-a6fb699d587e",
+       "numero": "01",
+       "libelle": "GROS ŒUVRE / MAÇONNERIE / DÉMOLITION / VRD",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "5ecdb573-53e9-45f2-bd6c-633ef860c711",
+       "numero": "02",
+       "libelle": "ÉTANCHÉITÉ / TOITURE-TERRASSE / BARDAGE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "bb5f1708-e471-4c7f-a34c-6f0776d65edd",
+       "numero": "03",
+       "libelle": "COUVERTURE CHARPENTE / CHARPENTE / ZINGUERIE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "3136404b-dfaf-4a64-9c97-ba614af012bb",
+       "numero": "04",
+       "libelle": "MÉTALLERIE / SERRURERIE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "03d3e051-8700-475e-b5e4-cade64eb381d",
+       "numero": "05",
+       "libelle": "MENUISERIES EXTÉRIEURES ET INTÉRIEURES BOIS / SOL BOIS",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "66c32fd0-7db3-49a0-a12a-1603908da07a",
+       "numero": "06",
+       "libelle": "MENUISERIES EXTÉRIEURES ET INTÉRIEURES ALUMINIUM",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "e810062e-cc64-4159-97cc-7f5f4d902aee",
+       "numero": "07",
+       "libelle": "OCCULTATIONS / PROTECTIONS SOLAIRES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "43ebeaa8-1779-42d3-ba2f-2de89578beb5",
+       "numero": "08",
+       "libelle": "PEINTURES INTÉRIEURES / PAPIERS PEINTS",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "1b380cca-4293-4a4e-aa8e-d22862b9b5aa",
+       "numero": "09",
+       "libelle": "CLOISONS / PLÂTRERIE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "76f25c96-894e-487b-95b5-50cd418867ee",
+       "numero": "10",
+       "libelle": "FAUX PLAFOND",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "18fad31a-b4f5-4bf4-9035-b6579e11db4d",
+       "numero": "11",
+       "libelle": "CARRELAGE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "a54d1aa8-99e4-4011-b7de-82e9845b704b",
+       "numero": "12",
+       "libelle": "REVÊTEMENTS SOLS SOUPLES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "434676bb-4fd0-4164-b9e2-a03fb61e08b1",
+       "numero": "13",
+       "libelle": "PLOMBERIE / SANITAIRES / CHAUFFAGE / VENTILATION / CLIMATISATION",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "f437cd10-9ccf-472c-91f7-a1a91ee75880",
+       "numero": "14",
+       "libelle": "ÉLECTRICITÉ / COURANTS FORTS / COURANTS FAIBLES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "81c5fc0e-89e9-4e19-925b-0ceab80e43a9",
+       "numero": "15",
+       "libelle": "DÉSAMIANTAGE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "a84254e8-54a7-4f7c-aad3-bf767dca2458",
+       "numero": "16",
+       "libelle": "DÉRATISATION / DÉSINSECTISATION / DÉSINFECTION",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "5aec7c03-7a4c-41a7-b57e-75cdee504e4f",
+       "numero": "17",
+       "libelle": "NETTOYAGE DE CHANTIER",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "098575f9-4c6d-465d-a4f5-afa62379666c",
+       "numero": "18",
+       "libelle": "DIAGNOSTIC AMIANTE ET PLOMB AVANT TRAVAUX",
+       "uuidOrigine": null
+      }
+     ],
+     "urlAnnonce": "https://www.marches-publics.info/Annonces/MPI-pub-2026212799.htm",
+     "urlAvis": null,
+     "urlRC": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dce.dRC&IDM=1856792",
+     "urlDCE": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematEnt.login&type=DCE&IDM=1856792",
+     "urlCorres": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=entCom.poserQuestion&type=Quest&typeAff=client&IDM=1856792",
+     "urlDemat": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=demat.termes&IDM=1856792",
+     "urlDematSource": "interne",
+     "urlDematProxy": "/aws_mpiindex.cfm?fuseaction=demat.termes&IDM=1856792",
+     "diffusion": "publique",
+     "eoffreDetails": null,
+     "modeEcole": false,
+     "termes": null,
+     "prepaDepotUuid": null
+    },
+    {
+     "referenceAWS": "MPI-1867787",
+     "uuid": "d9f1a096-750a-4d51-8cb4-9a747c6f11c3",
+     "refAcheteur": "26S031",
+     "objet": "Travaux d'aménagement du bâtiment principal Lyon FAUBOURG en salle de réunion pour séminaire au RDC (ERP) et chambres à l'étage (gîte)",
+     "acheteurNom": "Ville de Saint-Priest",
+     "datePub": "2026-09-07",
+     "dateExp": "2026-09-30T14:00:00",
+     "rectifie": null,
+     "annule": null,
+     "lots": [
+      {
+       "uuid": "6350499d-223f-40b1-8aec-cc9c1b26934e",
+       "numero": "1",
+       "libelle": "Plâtrerie - Peinture - Faux plafonds - Projection coupe-feu",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "a3782e5a-b572-452f-bf7a-4b7e4b6c4377",
+       "numero": "2",
+       "libelle": "Démolition - Maçonnerie - VRD",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "44fdd42a-5061-47b1-92ce-829d5947d860",
+       "numero": "3",
+       "libelle": "Menuiserie - Bois - Agencement",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "e1976a3a-3121-485a-9740-ee47382bc5e9",
+       "numero": "4",
+       "libelle": "Revêtement de sol souple",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "ba84cb10-9935-4dbe-89af-5f94bb73f8b8",
+       "numero": "5",
+       "libelle": "Carrelage - Faïence",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "a51ed769-a996-4549-898e-cd7d898f7972",
+       "numero": "6",
+       "libelle": "Chauffage - Ventilation - Climatisation - Plomberie - Sanitaire",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "f58c7825-be23-45d0-b2e3-73d7415da000",
+       "numero": "7",
+       "libelle": "Electricité - Courants faibles",
+       "uuidOrigine": null
+      }
+     ],
+     "urlAnnonce": "https://www.marches-publics.info/Annonces/MPI-pub-2026250964.htm",
+     "urlAvis": null,
+     "urlRC": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dce.dRC&IDM=1867787",
+     "urlDCE": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematEnt.login&type=DCE&IDM=1867787",
+     "urlCorres": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=entCom.poserQuestion&type=Quest&typeAff=client&IDM=1867787",
+     "urlDemat": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=demat.termes&IDM=1867787",
+     "urlDematSource": "interne",
+     "urlDematProxy": "/aws_mpiindex.cfm?fuseaction=demat.termes&IDM=1867787",
+     "diffusion": "publique",
+     "eoffreDetails": null,
+     "modeEcole": false,
+     "termes": null,
+     "prepaDepotUuid": null
+    },
+    {
+     "referenceAWS": "CG42-62253",
+     "uuid": "a9fcb0a8-9f48-4fc9-8176-ec301e2a9389",
+     "refAcheteur": null,
+     "objet": "Construction d'une micro-crèche à VIOLAY",
+     "acheteurNom": "Mairie de Violay",
+     "datePub": "2026-07-28",
+     "dateExp": "2026-09-30T16:00:00",
+     "rectifie": null,
+     "annule": null,
+     "lots": [
+      {
+       "uuid": "3a2d23d2-f8ba-4a31-88ac-b5479c120258",
+       "numero": "1",
+       "libelle": "TERRASSEMENTS – GROS-OEUVRE – RESEAUX – AMENAGEMENTS EXTERIEURS",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "b29dc7ce-e78f-45d8-b76b-a67e970db1ae",
+       "numero": "2",
+       "libelle": "OSSATURE – CHARPENTE – BARDAGE BOIS – COUVERTURE TUILES - ZINGUERIE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "c3a2e935-4e12-4289-ac59-0c60d0047b48",
+       "numero": "3",
+       "libelle": "ETANCHEITE - ZINGUERIE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "a06ff86b-ecb2-4a25-98c9-82e709328010",
+       "numero": "4",
+       "libelle": "MENUSIERIES EXTERIEURES ALUMINIUM VITREES - OCCULTATIONS",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "2c5bbfa3-d247-4fd4-abfa-5e693e5e3d15",
+       "numero": "5",
+       "libelle": "METALLERIE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "7931c618-d1c7-49a2-a052-47660902f651",
+       "numero": "6",
+       "libelle": "MENUISERIES INTERIEURES BOIS - AGENCEMENTS",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "12c3e9bb-b9fb-422c-afaa-90ebb7b23dec",
+       "numero": "7",
+       "libelle": "PLATRERIE – ISOLATION – PEINTURES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "322e752e-80ec-45a3-ae0c-d5fc06fa6ad0",
+       "numero": "8",
+       "libelle": "CHAPES FLOTTANTES – CARRELAGE MURAL",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "172a1118-b3e0-4055-9eae-e311d6e69e21",
+       "numero": "9",
+       "libelle": "SOLS SOUPLES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "c4ba39f9-ad56-46e9-bfc1-c13aa9f57198",
+       "numero": "10",
+       "libelle": "ENDUITS DE FACADES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "8331ae48-4c5d-4d0f-9615-09fa02a0e3b4",
+       "numero": "11",
+       "libelle": "PLOMBERIE – SANITAIRE – CVC",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "608dae09-22fb-4733-a8fa-f1a273ccfc72",
+       "numero": "12",
+       "libelle": "ELECTRICITE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "e7a98757-c0e7-497f-8f95-e6c4557d5f7e",
+       "numero": "13",
+       "libelle": "EQUIPEMENTS CUISINES ET BUANDERIE",
+       "uuidOrigine": null
+      }
+     ],
+     "urlAnnonce": "https://loire.marches-publics.info/Annonces/CG42-pub-2026209008.htm",
+     "urlAvis": null,
+     "urlRC": "https://loire.marches-publics.info//avis/index.cfm?fuseaction=dce.dRC&IDM=62253",
+     "urlDCE": "https://loire.marches-publics.info//avis/index.cfm?fuseaction=dematEnt.login&type=DCE&IDM=62253",
+     "urlCorres": "https://loire.marches-publics.info//avis/index.cfm?fuseaction=entCom.poserQuestion&type=Quest&typeAff=client&IDM=62253",
+     "urlDemat": "https://loire.marches-publics.info//avis/index.cfm?fuseaction=demat.termes&IDM=62253",
+     "urlDematSource": "interne",
+     "urlDematProxy": "/aws_loire/avis/index.cfm?fuseaction=demat.termes&IDM=62253",
+     "diffusion": "publique",
+     "eoffreDetails": null,
+     "modeEcole": false,
+     "termes": null,
+     "prepaDepotUuid": null
+    },
+    {
+     "referenceAWS": "MPI-1856472",
+     "uuid": "e522d8ae-d65e-4bdf-a378-7a633e27a4df",
+     "refAcheteur": "MC",
+     "objet": "Travaux de réhabilitation du bâtiment V120 de l’hôpital de Villeneuve de Berg",
+     "acheteurNom": "Centre Hospitalier de Valence - Etablissement support GHT DAV",
+     "datePub": "2026-07-29",
+     "dateExp": "2026-10-05T14:00:00",
+     "rectifie": null,
+     "annule": null,
+     "lots": [
+      {
+       "uuid": "b54cdb57-f9c7-409d-a311-9ab293c953be",
+       "numero": "1",
+       "libelle": "DESAMIANTAGE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "eed61adc-8522-415c-a6d0-04606046a66f",
+       "numero": "2",
+       "libelle": "GROS ŒUVRE - MACONNERIE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "b7ae75c4-6b32-42e5-8b06-fa8b9a99d0c4",
+       "numero": "3",
+       "libelle": "CHARPENTE – COUVERTURE BACS – ZINGUERIE – OSSATURE BOIS",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "c094c864-758a-4edc-bf8a-8f5601974c69",
+       "numero": "4",
+       "libelle": "ETANCHEITE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "3e7999db-338a-4829-877e-dff3d161550c",
+       "numero": "5",
+       "libelle": "MENUISERIES EXTERIEURES ALUMINIUM",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "75cbbe4c-ea28-486e-8837-20af2844e88f",
+       "numero": "6",
+       "libelle": "SERRURERIE – METALLERIE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "27dfdb9e-860f-44f0-807f-692a1ec1bec5",
+       "numero": "7",
+       "libelle": "MENUISERIES INTERIEURES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "3edc9e79-74d0-4998-8665-8590757121da",
+       "numero": "8",
+       "libelle": "FAUX PLAFONDS",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "b2026850-345f-4b2c-8ef3-51ee02904b77",
+       "numero": "9",
+       "libelle": "CARRELAGES FAIENCES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "b21d1686-c957-4ff4-90bb-4546ef3ea662",
+       "numero": "10",
+       "libelle": "SOLS SOUPLES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "66b0025d-b3e2-4d3b-91cf-435322296e9d",
+       "numero": "11",
+       "libelle": "PLATRERIE PEINTURE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "20540b57-d97c-4915-bf61-b8a21b99955d",
+       "numero": "12",
+       "libelle": "FACADES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "7cf188db-469d-4b8c-b2f8-1c86c064d985",
+       "numero": "13",
+       "libelle": "ELECTRICITE – COURANTS FAIBLES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "f848959a-efc8-457c-bc70-225f8c19c76c",
+       "numero": "14",
+       "libelle": "CVC – PLOMBERIE – RAFRAICHISSEMENT – DESENFUMAGE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "dc903364-bc61-4eae-8633-e34e3ad5e81c",
+       "numero": "15",
+       "libelle": "FLUIDES MEDICAUX",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "21225d75-6796-4f96-a576-d4988fb0032c",
+       "numero": "16",
+       "libelle": "GESTION TECHNIQUE CENTRALISEE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "ba31e6c5-c92a-40e5-8944-4bb769b95e0d",
+       "numero": "17",
+       "libelle": "V R D",
+       "uuidOrigine": null
+      }
+     ],
+     "urlAnnonce": "https://www.marches-publics.info/Annonces/MPI-pub-2026211775.htm",
+     "urlAvis": null,
+     "urlRC": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dce.dRC&IDM=1856472",
+     "urlDCE": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematEnt.login&type=DCE&IDM=1856472",
+     "urlCorres": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=entCom.poserQuestion&type=Quest&typeAff=client&IDM=1856472",
+     "urlDemat": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=demat.termes&IDM=1856472",
+     "urlDematSource": "interne",
+     "urlDematProxy": "/aws_mpiindex.cfm?fuseaction=demat.termes&IDM=1856472",
+     "diffusion": "publique",
+     "eoffreDetails": null,
+     "modeEcole": false,
+     "termes": null,
+     "prepaDepotUuid": null
+    },
+    {
+     "referenceAWS": "CG42-62314",
+     "uuid": "3e4c1e2c-ca56-4895-beea-55e00cf2ac35",
+     "refAcheteur": "26AT-DAJCP-2390-V",
+     "objet": "Construction d’un nouveau centre départemental d’entretien et d’exploitation (CD2E) à PELUSSIN.",
+     "acheteurNom": "Département de la Loire",
+     "datePub": "2026-08-05",
+     "dateExp": "2026-09-24T14:00:00",
+     "rectifie": null,
+     "annule": null,
+     "lots": [
+      {
+       "uuid": "7b25a823-cadc-48d0-8f0f-ba33ce3dfa6e",
+       "numero": "1",
+       "libelle": "Terrassement VRD",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "bf0097b9-87ed-449a-af24-91795ec4aaf5",
+       "numero": "2",
+       "libelle": "Blindage de parois",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "aae455a7-388a-42c0-9082-5373a891e868",
+       "numero": "3",
+       "libelle": "Maçonnerie",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "58207cff-e37e-4999-9723-14d37ff5cca6",
+       "numero": "4",
+       "libelle": "Etanchéité",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "930fe66e-0768-4258-bb84-876fd085a29f",
+       "numero": "5",
+       "libelle": "Charpente bois / bardage / couverture",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "a2f3aade-fe82-4c8d-b176-9c77ece78081",
+       "numero": "6",
+       "libelle": "Serrurerie Métallerie",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "8b41e1cc-2530-47fd-8d07-927670611d40",
+       "numero": "7",
+       "libelle": "Portail sectionnel",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "ca621da8-43a0-485f-bedb-455d48255b2a",
+       "numero": "8",
+       "libelle": "Menuiserie Extérieure",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "f568fedc-13b4-43c9-b4cd-75d545df0038",
+       "numero": "9",
+       "libelle": "Plâtrerie / Peinture / Faux plafond",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "0950bd48-7eb9-47d2-80fc-6789c773e3b4",
+       "numero": "10",
+       "libelle": "Menuiserie Intérieure",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "204ed4ce-2922-469f-a304-50782de1da1d",
+       "numero": "11",
+       "libelle": "Carrelage faïence",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "07c8f134-8677-4fe9-bff5-d5743b1fa350",
+       "numero": "12",
+       "libelle": "Plomberie / Chauffage / Ventilation",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "589ccfb1-3321-42ab-9b00-d94889c007df",
+       "numero": "13",
+       "libelle": "Electricité",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "97640cc3-346b-47f0-99c9-4fa7ba712cad",
+       "numero": "14",
+       "libelle": "Installation photovoltaïque",
+       "uuidOrigine": null
+      }
+     ],
+     "urlAnnonce": "https://loire.marches-publics.info/Annonces/CG42-pub-2026217005.htm",
+     "urlAvis": null,
+     "urlRC": "https://loire.marches-publics.info//avis/index.cfm?fuseaction=dce.dRC&IDM=62314",
+     "urlDCE": "https://loire.marches-publics.info//avis/index.cfm?fuseaction=dematEnt.login&type=DCE&IDM=62314",
+     "urlCorres": "https://loire.marches-publics.info//avis/index.cfm?fuseaction=entCom.poserQuestion&type=Quest&typeAff=client&IDM=62314",
+     "urlDemat": "https://loire.marches-publics.info//avis/index.cfm?fuseaction=demat.termes&IDM=62314",
+     "urlDematSource": "interne",
+     "urlDematProxy": "/aws_loire/avis/index.cfm?fuseaction=demat.termes&IDM=62314",
+     "diffusion": "publique",
+     "eoffreDetails": null,
+     "modeEcole": false,
+     "termes": null,
+     "prepaDepotUuid": null
+    },
+    {
+     "referenceAWS": "MPI-1853794",
+     "uuid": "0c628085-09ff-48bf-8c9e-296235dde9b1",
+     "refAcheteur": "26LESHAIES01",
+     "objet": "CONSTRUCTION D’UN RESTAURANT MULTI SERVICES",
+     "acheteurNom": "Les Haies",
+     "datePub": "2026-07-22",
+     "dateExp": "2026-09-30T10:00:00",
+     "rectifie": null,
+     "annule": null,
+     "lots": [
+      {
+       "uuid": "6aa6c4bd-4fc9-48c0-b188-0c4105a365b8",
+       "numero": "1",
+       "libelle": "TERRASSEMENT – VRD – ESPACES VERTS",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "f86adb23-b414-4628-8c02-ce6076504d0a",
+       "numero": "2",
+       "libelle": "GROS-ŒUVRE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "f9c1008a-1a22-4a8a-8d1f-34889b04e8f2",
+       "numero": "3",
+       "libelle": "CHARPENTE - COUVERTURE - ZINGUERIE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "dbefaae7-89b4-467c-96ef-6a7471b124e9",
+       "numero": "4",
+       "libelle": "ETANCHEITE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "eaee773c-6e1e-4da9-af0d-420a12b0d7b9",
+       "numero": "5",
+       "libelle": "ENDUIT DE FACADE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "f2a3d484-0833-437c-a3c5-41396d451431",
+       "numero": "6",
+       "libelle": "MENUISERIES EXTERIEURES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "d0c650b7-2bf3-448e-88ad-ab9233c1aa02",
+       "numero": "7",
+       "libelle": "SERRURERIE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "a9c47f69-1d6f-4888-8b26-144c0408697f",
+       "numero": "8",
+       "libelle": "PLATRERIE – PLAFONDS - PEINTURE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "9b23d4de-28be-4088-8d9c-76735488a4ea",
+       "numero": "9",
+       "libelle": "CARRELAGE - FAÏENCES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "c3c844ff-9e87-45a1-b105-859ec214a238",
+       "numero": "10",
+       "libelle": "MENUISERIES INTERIEURES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "4f2d7516-c483-4d0e-90fc-08b97cef0972",
+       "numero": "11",
+       "libelle": "ELECTRICITE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "231ee619-ee90-4114-a68d-7a7cc53bd286",
+       "numero": "12",
+       "libelle": "PLOMBERIE – CHAUFFAGE - VENTILLATION",
+       "uuidOrigine": null
+      }
+     ],
+     "urlAnnonce": "https://www.marches-publics.info/Annonces/MPI-pub-20262031564.htm",
+     "urlAvis": null,
+     "urlRC": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dce.dRC&IDM=1853794",
+     "urlDCE": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematEnt.login&type=DCE&IDM=1853794",
+     "urlCorres": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=entCom.poserQuestion&type=Quest&typeAff=client&IDM=1853794",
+     "urlDemat": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=demat.termes&IDM=1853794",
+     "urlDematSource": "interne",
+     "urlDematProxy": "/aws_mpiindex.cfm?fuseaction=demat.termes&IDM=1853794",
+     "diffusion": "publique",
+     "eoffreDetails": null,
+     "modeEcole": false,
+     "termes": null,
+     "prepaDepotUuid": null
+    },
+    {
+     "referenceAWS": "MPI-1864232",
+     "uuid": "bcacb0b6-602d-43ca-9bf7-18107899d434",
+     "refAcheteur": "2130/TVX",
+     "objet": "Construction d'une caserne de gendarmerie et de 14 logements en collectif à ROMAGNAT",
+     "acheteurNom": "OPHIS",
+     "datePub": "2026-08-24",
+     "dateExp": "2026-09-25T14:00:00",
+     "rectifie": null,
+     "annule": null,
+     "lots": [
+      {
+       "uuid": "6169fd5c-6ba5-452e-bc83-708f9b0fa85c",
+       "numero": "1",
+       "libelle": "LOT 02 TERRASSEMENT / VRD / AMENAGEMENTS EXTERIEURS",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "a34dffc7-a529-4b66-9060-2048b0c13ad0",
+       "numero": "2",
+       "libelle": "LOT 03 FONDATIONS SPECIALES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "7a685528-7dd6-4eb4-8d49-3dd4eb5157cf",
+       "numero": "3",
+       "libelle": "LOT 04 GROS-OEUVRE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "ac694073-ba49-472a-8cf5-d5d6e19986cc",
+       "numero": "4",
+       "libelle": "LOT 05 CHARPENTE BOIS",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "a440bc8c-1339-4597-9ee1-1284d2c82561",
+       "numero": "5",
+       "libelle": "LOT 06 ETANCHEITE / COUVERTURE BAC ACIER",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "f696a0e7-9d7c-4f9a-9102-00f165029b7c",
+       "numero": "6",
+       "libelle": "LOT 07 REVETEMENT DE FACADE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "e0c54cd8-9432-4471-b668-42c9ebbbccd7",
+       "numero": "7",
+       "libelle": "LOT 08 MENUISERIES EXTERIEURES / OCCULTATIONS",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "fd49752c-96d6-4446-9a71-c9558189dde6",
+       "numero": "8",
+       "libelle": "LOT 09 SERRURERIE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "5fc160f5-b4aa-4893-879c-7ee1a03b5adc",
+       "numero": "9",
+       "libelle": "LOT 10 MENUISERIES INTERIEURES BOIS",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "cc2607b7-d305-4c94-89ac-8e7cb7da1aa2",
+       "numero": "10",
+       "libelle": "LOT 11 DOUBLAGE / CLOISONS / PLAFONDS / PEINTURES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "b11847fc-2217-4ade-8e05-88d3972caa3d",
+       "numero": "11",
+       "libelle": "LOT 12 SOLS SOUPLES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "cc11ab81-c0bd-4c9c-97c0-8ac6ca156f5f",
+       "numero": "12",
+       "libelle": "LOT 13 CARRELAGE / FAIENCES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "f585005c-1b68-4e90-9770-f14611459776",
+       "numero": "13",
+       "libelle": "LOT 14 PLOMBERIE-SANITAIRE / CHAUFFAGE / VENTILATION",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "23d1da53-86da-452b-bd05-5bac3cb68785",
+       "numero": "14",
+       "libelle": "LOT 15 ELECTRICITE",
+       "uuidOrigine": null
+      }
+     ],
+     "urlAnnonce": "https://www.marches-publics.info/Annonces/MPI-pub-20262361568.htm",
+     "urlAvis": null,
+     "urlRC": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dce.dRC&IDM=1864232",
+     "urlDCE": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematEnt.login&type=DCE&IDM=1864232",
+     "urlCorres": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=entCom.poserQuestion&type=Quest&typeAff=client&IDM=1864232",
+     "urlDemat": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=demat.termes&IDM=1864232",
+     "urlDematSource": "interne",
+     "urlDematProxy": "/aws_mpiindex.cfm?fuseaction=demat.termes&IDM=1864232",
+     "diffusion": "publique",
+     "eoffreDetails": null,
+     "modeEcole": false,
+     "termes": null,
+     "prepaDepotUuid": null
+    },
+    {
+     "referenceAWS": "MPI-1834842",
+     "uuid": "80d36c9d-6485-42d3-a044-2fdb26fd74fe",
+     "refAcheteur": "26-DPEB-048",
+     "objet": "Restructuration du bâtiment F1-F2 pour accueillir l'unité d'hébergement \"SAS\" à l'IDEF (Institut Départemental de l'Enfance et de la Famille) - 12 lots",
+     "acheteurNom": "Métropole de Lyon",
+     "datePub": "2026-08-31",
+     "dateExp": "2026-10-05T15:00:00",
+     "rectifie": null,
+     "annule": null,
+     "lots": [
+      {
+       "uuid": "35480080-9c6a-4408-9101-9925329ef1e2",
+       "numero": "1",
+       "libelle": "Démolition Gros Œuvre",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "90577904-6ac0-45df-8ea6-23a871aa0dee",
+       "numero": "2",
+       "libelle": "Façade",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "4f707139-0741-4175-9166-243859f88010",
+       "numero": "3",
+       "libelle": "Menuiserie Ext., Serrurerie, Metallerie",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "4a7c7d4f-e7ce-4e59-862d-e47f27191558",
+       "numero": "4",
+       "libelle": "Menuiseries intérieures bois",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "e5dde967-c335-4302-8514-8c9b5d7bab6b",
+       "numero": "5",
+       "libelle": "Mobiliers, Agencements",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "212b0c2e-df22-4ff9-b8d5-0368579bb3ce",
+       "numero": "6",
+       "libelle": "Cloisons, Plafonds, Peinture",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "0db0924e-4cbf-48b6-ac52-3cf06d12c4ff",
+       "numero": "7",
+       "libelle": "Revêtements Sols Souples",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "d2d5ad01-0a26-4b19-9d05-990c5034197d",
+       "numero": "8",
+       "libelle": "Carrelage, Faïences",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "1b3f2e6f-ee11-4979-afe0-23acf036883e",
+       "numero": "9",
+       "libelle": "Flocage (isolation thermique)",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "ff3ae1a8-37f9-4b8b-bdcc-5b9533a8275c",
+       "numero": "10",
+       "libelle": "Chauffage, Ventilation, Plomberie",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "4af2dce9-204d-45fa-9985-be28420b798f",
+       "numero": "11",
+       "libelle": "Courants forts, courants faibles, SS",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "0a861411-15b3-442a-8cfe-8b7a887d0756",
+       "numero": "12",
+       "libelle": "VRD-Espaces verts",
+       "uuidOrigine": null
+      }
+     ],
+     "urlAnnonce": "https://www.marches-publics.info/Annonces/MPI-pub-2026243840.htm",
+     "urlAvis": null,
+     "urlRC": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dce.dRC&IDM=1834842",
+     "urlDCE": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematEnt.login&type=DCE&IDM=1834842",
+     "urlCorres": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=entCom.poserQuestion&type=Quest&typeAff=client&IDM=1834842",
+     "urlDemat": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=demat.termes&IDM=1834842",
+     "urlDematSource": "interne",
+     "urlDematProxy": "/aws_mpiindex.cfm?fuseaction=demat.termes&IDM=1834842",
+     "diffusion": "publique",
+     "eoffreDetails": null,
+     "modeEcole": false,
+     "termes": null,
+     "prepaDepotUuid": null
+    },
+    {
+     "referenceAWS": "MPI-1868848",
+     "uuid": "ca601ccd-4978-4a80-866b-bc46448565ac",
+     "refAcheteur": "2640",
+     "objet": "TRAVAUX DE REPRISE DE MALFACONS ET DE RESERVES NON LEVEES DU LOT CARRELAGE DU CHAMBERY SAVOIE STADIUM",
+     "acheteurNom": "Ville de Chambéry",
+     "datePub": "2026-09-08",
+     "dateExp": "2026-09-29T10:00:00",
+     "rectifie": null,
+     "annule": null,
+     "lots": [],
+     "urlAnnonce": "https://www.marches-publics.info/Annonces/MPI-pub-2026251909.htm",
+     "urlAvis": null,
+     "urlRC": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dce.dRC&IDM=1868848",
+     "urlDCE": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematEnt.login&type=DCE&IDM=1868848",
+     "urlCorres": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=entCom.poserQuestion&type=Quest&typeAff=client&IDM=1868848",
+     "urlDemat": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=demat.termes&IDM=1868848",
+     "urlDematSource": "interne",
+     "urlDematProxy": "/aws_mpiindex.cfm?fuseaction=demat.termes&IDM=1868848",
+     "diffusion": "publique",
+     "eoffreDetails": null,
+     "modeEcole": false,
+     "termes": null,
+     "prepaDepotUuid": null
+    },
+    {
+     "referenceAWS": "MPI-1859852",
+     "uuid": "6cc6146f-3fc6-496f-ab39-fd247b6b4745",
+     "refAcheteur": "DMOSP_IS_Villefranche_LP",
+     "objet": "VILLEFRANCHE SUR SAONE (69400) – 55 rue Louis Plasse - Construction de 8 logements locatifs et de 8 parkings",
+     "acheteurNom": "RHONE HABITAT",
+     "datePub": "2026-08-06",
+     "dateExp": "2026-09-29T14:00:00",
+     "rectifie": "2026-09-16T00:00:00",
+     "annule": null,
+     "lots": [
+      {
+       "uuid": "58d518c8-9f74-4572-aa0f-6a46e38b01f5",
+       "numero": "1",
+       "libelle": "Désamiantage et déconstruction",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "2bfc028f-4050-4b97-b6e9-c71d3dad2e47",
+       "numero": "2",
+       "libelle": "Terrassements - VRD - Aménagements extérieurs",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "8c44c4ab-9e2f-43c0-9250-ccae631b9ccd",
+       "numero": "3",
+       "libelle": "Gros-œuvre",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "a4aa34b7-2782-4a3c-af52-f1c2acf4adb4",
+       "numero": "4",
+       "libelle": "Charpente - Couverture - Zinguerie",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "cdea450c-f0e3-4fd0-82ed-2690d733ed61",
+       "numero": "5",
+       "libelle": "Etanchéité",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "ba5f58aa-e0f9-4423-8fc0-e2dec29ece97",
+       "numero": "6",
+       "libelle": "Façades",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "0ddf23b2-d749-4f29-895e-cde1a8b18cfb",
+       "numero": "7",
+       "libelle": "Menuiseries extérieures bois - aluminium – VR PVC",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "449f00f7-21da-4ed1-90eb-2d14d9b01d06",
+       "numero": "8",
+       "libelle": "Métallerie - Portes de garage",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "e164126f-017c-4c3b-84c3-00bb226a67c9",
+       "numero": "9",
+       "libelle": "Menuiseries intérieures bois - Parquets",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "7e890f5a-6e29-4210-81ec-aabe64aed437",
+       "numero": "10",
+       "libelle": "Cloisons - Doublages - Peinture - Projection",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "b83091d7-9e8c-4c58-874c-308b27e5c974",
+       "numero": "11",
+       "libelle": "Chapes - Carrelages - faïences",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "b45972e5-7dbc-454c-9f5f-c29e0d0d62cb",
+       "numero": "12",
+       "libelle": "Plomberie - Chauffage - Ventilation",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "1dcc8a67-06f1-4bfc-bf10-f65eb380ea81",
+       "numero": "13",
+       "libelle": "Electricité - CFO - CFA",
+       "uuidOrigine": null
+      }
+     ],
+     "urlAnnonce": "https://www.marches-publics.info/Annonces/MPI-pub-20262181602.htm",
+     "urlAvis": null,
+     "urlRC": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dce.dRC&IDM=1859852",
+     "urlDCE": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematEnt.login&type=DCE&IDM=1859852",
+     "urlCorres": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=entCom.poserQuestion&type=Quest&typeAff=client&IDM=1859852",
+     "urlDemat": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=demat.termes&IDM=1859852",
+     "urlDematSource": "interne",
+     "urlDematProxy": "/aws_mpiindex.cfm?fuseaction=demat.termes&IDM=1859852",
+     "diffusion": "publique",
+     "eoffreDetails": null,
+     "modeEcole": false,
+     "termes": null,
+     "prepaDepotUuid": null
+    },
+    {
+     "referenceAWS": "MPI-1863396",
+     "uuid": "5eb555ea-f1e3-4c69-bc0X XX XX XX XXb695",
+     "refAcheteur": "2026-076/090",
+     "objet": "Construction neuve d’un immeuble collectif 16 logements et 2 locaux d'activité - Quartier Abbaye",
+     "acheteurNom": "ACTIS OPH",
+     "datePub": "2026-08-26",
+     "dateExp": "2026-10-01T10:00:00",
+     "rectifie": null,
+     "annule": null,
+     "lots": [
+      {
+       "uuid": "5c9f6e45-a0c1-4a10-bbcb-c5f0a0e0eba0",
+       "numero": "1",
+       "libelle": "TERRASSEMENTS / VRD",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "8e9c2534-1228-41b7-a608-4a1c632fc9dc",
+       "numero": "2",
+       "libelle": "GROS OEUVRE FACADES METALERIE CHAPPES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "bd422743-b8d4-47a4-92af-b4892d38fd64",
+       "numero": "3",
+       "libelle": "ETANCHEITE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "fd30d167-0d4a-4c13-8ac9-8b538ec7f639",
+       "numero": "4",
+       "libelle": "MENUISERIES EXT. BOIS / OCCULTATIONS",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "04a55cce-47a3-49d2-9957-753f0bb9cac1",
+       "numero": "5",
+       "libelle": "SERRURERIE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "8a29ed91-9f57-4204-a8f3-3f4709fd454f",
+       "numero": "6",
+       "libelle": "PLATRERIE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "83beecb9-29f8-4884-93da-c4b7a54ee109",
+       "numero": "7",
+       "libelle": "MENUISERIES INT. BOIS",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "41c9d884-0027-4aac-b533-0747fb76695d",
+       "numero": "8",
+       "libelle": "CARRELAGE / FAIENCES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "2a179980-21eb-4ba6-9fa5-94f598f7ba64",
+       "numero": "9",
+       "libelle": "SOLS SOUPLES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "19cf2684-d1ac-4dcf-9ac7-becc9ab23ad3",
+       "numero": "10",
+       "libelle": "ASCENSEUR",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "d75f69f8-82dd-463b-a5eb-16d979f437ce",
+       "numero": "11",
+       "libelle": "PEINTURE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "a9fc5b9e-8cac-4acf-87b5-40530399f1dc",
+       "numero": "12",
+       "libelle": "CHAUFFAGE / SANITAIRE / VENTILATION",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "e1fea051-b7c9-4544-98f4-cbdef02e6bfb",
+       "numero": "13",
+       "libelle": "ELECTRICITE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "d55c0d65-8ab8-40f9-be4c-a6f103e39521",
+       "numero": "14",
+       "libelle": "CONFORTEMENTS / FONDATIONS SPECIALES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "3d6c1e80-d43d-494c-89f8-3865fff8d4cd",
+       "numero": "15",
+       "libelle": "PHOTOVOLTAIQUE",
+       "uuidOrigine": null
+      }
+     ],
+     "urlAnnonce": "https://www.marches-publics.info/Annonces/MPI-pub-20262381648.htm",
+     "urlAvis": null,
+     "urlRC": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dce.dRC&IDM=1863396",
+     "urlDCE": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematEnt.login&type=DCE&IDM=1863396",
+     "urlCorres": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=entCom.poserQuestion&type=Quest&typeAff=client&IDM=1863396",
+     "urlDemat": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=demat.termes&IDM=1863396",
+     "urlDematSource": "interne",
+     "urlDematProxy": "/aws_mpiindex.cfm?fuseaction=demat.termes&IDM=1863396",
+     "diffusion": "publique",
+     "eoffreDetails": null,
+     "modeEcole": false,
+     "termes": null,
+     "prepaDepotUuid": null
+    },
+    {
+     "referenceAWS": "MPI-1867686",
+     "uuid": "ed6df63d-7742-4760-b071-f8715fa1aa44",
+     "refAcheteur": "26AT-CP-0274-B",
+     "objet": "REVETEMENT RESINE DANS LE CADRE DE LA CONSTRUCTION DE VESTIAIRES ET DE LOGEMENTS SUR LE TERRAIN DE FOOTBALL MUNICIPAL (RELANCE)",
+     "acheteurNom": "Commune d'HUEZ",
+     "datePub": "2026-09-04",
+     "dateExp": "2026-10-05T10:00:00",
+     "rectifie": null,
+     "annule": null,
+     "lots": [],
+     "urlAnnonce": "https://www.marches-publics.info/Annonces/MPI-pub-2026247855.htm",
+     "urlAvis": null,
+     "urlRC": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dce.dRC&IDM=1867686",
+     "urlDCE": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematEnt.login&type=DCE&IDM=1867686",
+     "urlCorres": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=entCom.poserQuestion&type=Quest&typeAff=client&IDM=1867686",
+     "urlDemat": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=demat.termes&IDM=1867686",
+     "urlDematSource": "interne",
+     "urlDematProxy": "/aws_mpiindex.cfm?fuseaction=demat.termes&IDM=1867686",
+     "diffusion": "publique",
+     "eoffreDetails": null,
+     "modeEcole": false,
+     "termes": null,
+     "prepaDepotUuid": null
+    },
+    {
+     "referenceAWS": "MPI-1869473",
+     "uuid": "a5c3974b-c123-4e10-9779-e61897dc6dcf",
+     "refAcheteur": null,
+     "objet": "Réhabilitation de l’ancien bâtiment des bains de l’espace de La Charité en Maison de santé pluridisciplinaire",
+     "acheteurNom": "LAVAULT-SAINTE-ANNE",
+     "datePub": "2026-09-08",
+     "dateExp": "2026-10-02T10:00:00",
+     "rectifie": null,
+     "annule": null,
+     "lots": [
+      {
+       "uuid": "c5846d5b-5bec-4e98-a180-446f72741a00",
+       "numero": "1",
+       "libelle": "VRD – ABORDS - PLANTATIONS",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "f09de285-af40-4961-a03f-0171f1a44049",
+       "numero": "2",
+       "libelle": "MACONNERIE - GROS ŒUVRE - ENDUITS",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "e92346f3-01c8-4c72-8a7a-db38238bd0bf",
+       "numero": "3",
+       "libelle": "CHARPENTE & PLANCHER BOIS",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "4c103ec8-e979-404f-93bf-1529808916c3",
+       "numero": "4",
+       "libelle": "MENUISERIES INTERIEURES BOIS",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "b567d568-6e8d-4b2b-8751-4a74549ee383",
+       "numero": "5",
+       "libelle": "PLATRERIE – ISOLATION – PEINTURE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "ad039b36-b783-491b-833d-0b02dd9f3136",
+       "numero": "6",
+       "libelle": "CARRELAGE - FAIENCE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "fc566110-0735-416b-aca9-46010ff0a26d",
+       "numero": "7",
+       "libelle": "SOL SOUPLE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "2c9f7a47-ae4b-46ca-990d-424144f65046",
+       "numero": "8",
+       "libelle": "ELECTRICITE – COURANTS FAIBLES - LUSTRERIE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "f76a7dab-2604-403f-978e-a5ad64e0ee77",
+       "numero": "9",
+       "libelle": "PLOMBERIE – SANITAIRES – VENTILATION - CHAUFFAGE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "8f65ae95-99d4-4a47-8c8f-c0738405c408",
+       "numero": "10",
+       "libelle": "ASCENSEUR",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "9b3c4319-e313-4581-bf14-40d2833f9103",
+       "numero": "11",
+       "libelle": "MOBILIERS DE BUREAU",
+       "uuidOrigine": null
+      }
+     ],
+     "urlAnnonce": "https://www.marches-publics.info/Annonces/MPI-pub-20262511516.htm",
+     "urlAvis": null,
+     "urlRC": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dce.dRC&IDM=1869473",
+     "urlDCE": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematEnt.login&type=DCE&IDM=1869473",
+     "urlCorres": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=entCom.poserQuestion&type=Quest&typeAff=client&IDM=1869473",
+     "urlDemat": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=demat.termes&IDM=1869473",
+     "urlDematSource": "interne",
+     "urlDematProxy": "/aws_mpiindex.cfm?fuseaction=demat.termes&IDM=1869473",
+     "diffusion": "publique",
+     "eoffreDetails": null,
+     "modeEcole": false,
+     "termes": null,
+     "prepaDepotUuid": null
+    },
+    {
+     "referenceAWS": "MPI-1846826",
+     "uuid": "8b38250c-6ac7-47f8-b64d-a2460e26656e",
+     "refAcheteur": "2026_DIME_0184",
+     "objet": "HALLE DU REPOS – Travaux de sauvegarde des réserves du Musée / Muséum",
+     "acheteurNom": "VILLE DE GRENOBLE",
+     "datePub": "2026-09-10",
+     "dateExp": "2026-09-21T18:00:00",
+     "rectifie": "2026-09-10T00:00:00",
+     "annule": null,
+     "lots": [
+      {
+       "uuid": "f8d13859-b211-45a8-994e-639591503574",
+       "numero": "01",
+       "libelle": "Désamiantage",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "8fb154df-9653-459a-8704-61f481b3e51a",
+       "numero": "02",
+       "libelle": "Gros-oeuvre",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "9bbc39c6-9197-4705-ae17-b89f8edfb190",
+       "numero": "03",
+       "libelle": "Charpente métallique",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "85466250-2225-4233-9f53-df80125535de",
+       "numero": "04",
+       "libelle": "Couverture - Bardage",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "dcb78ed2-62ec-4142-98e6-25f67a1ff21c",
+       "numero": "05",
+       "libelle": "Serrurerie – Menuiseries extérieures",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "0d953e6f-9d2b-40dd-a140-72586dc83724",
+       "numero": "06",
+       "libelle": "Plâtrerie – Peinture",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "9cd16ac0-3973-4b55-8f55-7655d47d5b0d",
+       "numero": "07",
+       "libelle": "Menuiseries intérieures",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "d344c604-9341-409c-8986-fd96f9b7d1b7",
+       "numero": "08",
+       "libelle": "Revêtements de sol",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "a5b99825-7a41-4b45-b0fd-935e15a5c61c",
+       "numero": "09",
+       "libelle": "Électricité - Courants faibles",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "f1079226-1a44-498e-bfe7-fd155bbfa7ba",
+       "numero": "10",
+       "libelle": "CVC - Plomberie - RIA",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "f20f8894-42e4-45e3-aeae-634766d4445b",
+       "numero": "11",
+       "libelle": "Aménagements extérieurs – VRD",
+       "uuidOrigine": null
+      }
+     ],
+     "urlAnnonce": "https://www.marches-publics.info/Annonces/MPI-pub-20262531651.htm",
+     "urlAvis": null,
+     "urlRC": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dce.dRC&IDM=1846826",
+     "urlDCE": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematEnt.login&type=DCE&IDM=1846826",
+     "urlCorres": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=entCom.poserQuestion&type=Quest&typeAff=client&IDM=1846826",
+     "urlDemat": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=demat.termes&IDM=1846826",
+     "urlDematSource": "interne",
+     "urlDematProxy": "/aws_mpiindex.cfm?fuseaction=demat.termes&IDM=1846826",
+     "diffusion": "publique",
+     "eoffreDetails": null,
+     "modeEcole": false,
+     "termes": null,
+     "prepaDepotUuid": null
+    },
+    {
+     "referenceAWS": "MPI-1854220",
+     "uuid": "4ca749c7-1404-4ead-8633-3aa83d46f1b5",
+     "refAcheteur": "2026-DBPE-0015",
+     "objet": "Aménagement de groupes de vie \"VILLA ARIANE\" sur le site du Centre Départemental de l'Enfance et de la Famille (CDEF) de CHAMALIERES",
+     "acheteurNom": "Département du Puy-de-Dôme",
+     "datePub": "2026-09-07",
+     "dateExp": "2026-09-21T10:00:00",
+     "rectifie": "2026-09-07T00:00:00",
+     "annule": null,
+     "lots": [
+      {
+       "uuid": "a4642681-678e-4327-a73f-c56dc62fc91d",
+       "numero": "01",
+       "libelle": "Démolitions maconnerie",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "8f58232e-e6cc-4db8-ae13-00f1385bc368",
+       "numero": "02",
+       "libelle": "Facades",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "42bd9222-a884-4856-bcae-aac3ed00e313",
+       "numero": "03",
+       "libelle": "Serrurerie",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "1dc97486-a093-4682-b50f-043dadd58bb8",
+       "numero": "04",
+       "libelle": "Menuiseries extèrieures",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "e3e99b61-d910-4420-8e3d-8e987857b2df",
+       "numero": "05",
+       "libelle": "Menuiseries intèrieuses",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "d104fad0-64ae-46f3-be7c-7d9022127e09",
+       "numero": "06",
+       "libelle": "Platrerie, Isolation, Peinture",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "cb964326-c94c-4592-8ae5-2f3b7976efef",
+       "numero": "07",
+       "libelle": "Sols souples - Faience",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "c1821ac8-7874-48b2-8ac6-955bba7ff265",
+       "numero": "08",
+       "libelle": "Electricité",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "718bd438-e299-4831-bb43-6df8af42b844",
+       "numero": "09",
+       "libelle": "Chauffage-Ventilation-sanitaires",
+       "uuidOrigine": null
+      }
+     ],
+     "urlAnnonce": "https://www.marches-publics.info/Annonces/MPI-pub-2026250951.htm",
+     "urlAvis": null,
+     "urlRC": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dce.dRC&IDM=1854220",
+     "urlDCE": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematEnt.login&type=DCE&IDM=1854220",
+     "urlCorres": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=entCom.poserQuestion&type=Quest&typeAff=client&IDM=1854220",
+     "urlDemat": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=demat.termes&IDM=1854220",
+     "urlDematSource": "interne",
+     "urlDematProxy": "/aws_mpiindex.cfm?fuseaction=demat.termes&IDM=1854220",
+     "diffusion": "publique",
+     "eoffreDetails": null,
+     "modeEcole": false,
+     "termes": null,
+     "prepaDepotUuid": null
+    },
+    {
+     "referenceAWS": "MPI-1863110",
+     "uuid": "9a1ab769-60ca-41ce-91b5-48772cacef97",
+     "refAcheteur": "26046TVX01",
+     "objet": "COURCHEVEL 1650 (ST BON TARENTAISE) La Grande Brouve - Réhabilitation de 50 logements locatifs - Marchés de travaux",
+     "acheteurNom": "OPAC SAVOIE",
+     "datePub": "2026-08-21",
+     "dateExp": "2026-10-05T14:00:00",
+     "rectifie": null,
+     "annule": null,
+     "lots": [
+      {
+       "uuid": "791a5813-fa42-4162-ac1f-a7afcd28c251",
+       "numero": "OOC",
+       "libelle": "ECHAFAUDAGES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "61dc9e61-27ab-4e51-98e1-3acdff8742ea",
+       "numero": "01B",
+       "libelle": "MACONNERIE PIERRE EXTERIEURE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "8ae4a8cf-fec9-40b8-b4f5-631ba456beba",
+       "numero": "01C",
+       "libelle": "ABORDS EXTERIEURS ESPACES VERTS",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "4640e3af-123d-4aaa-8572-557549b0d072",
+       "numero": "02",
+       "libelle": "TOITURE COUVERTURE ISOLATION",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "7e7aa89c-12e8-4e98-86c2-c6bb393f090a",
+       "numero": "02B",
+       "libelle": "ISOLATION EXTERIEURE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "35223267-8456-4856-a9ba-076424fea3ba",
+       "numero": "02T",
+       "libelle": "ETANCHEITE BALCONS ET PARKING",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "af1a1bd1-7e31-43b9-84cd-3db077a10d1a",
+       "numero": "03",
+       "libelle": "MENUISERIES INTERIEURES ET EXTERIEURES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "44364ce9-c11d-483d-89ad-e9db1a9010a3",
+       "numero": "08",
+       "libelle": "CARRELAGES FAIENCES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "c818e911-2e66-48bd-bc58-3fb3fc646033",
+       "numero": "09",
+       "libelle": "PLOMBERIE SANITAIRE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "2b36800e-c62c-4540-89a0-63a45314602f",
+       "numero": "09C",
+       "libelle": "VENTILATION",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "83689013-2b41-4efb-9e9a-921cfde1fe53",
+       "numero": "10",
+       "libelle": "ELECTRICITE CHAUFFAGE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "385def9c-7018-4f69-9f7a-21b3e64aa789",
+       "numero": "12",
+       "libelle": "PORTES DE GARAGES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "78cc9ab4-7922-4c85-8e9b-e0f87a957049",
+       "numero": "13",
+       "libelle": "SERRURERIE METALLERIE",
+       "uuidOrigine": null
+      }
+     ],
+     "urlAnnonce": "https://www.marches-publics.info/Annonces/MPI-pub-20262331227.htm",
+     "urlAvis": null,
+     "urlRC": null,
+     "urlDCE": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematEnt.login&type=DCE&IDM=1863110",
+     "urlCorres": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=entCom.poserQuestion&type=Quest&typeAff=client&IDM=1863110",
+     "urlDemat": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=demat.termes&IDM=1863110",
+     "urlDematSource": "interne",
+     "urlDematProxy": "/aws_mpiindex.cfm?fuseaction=demat.termes&IDM=1863110",
+     "diffusion": "publique",
+     "eoffreDetails": null,
+     "modeEcole": false,
+     "termes": null,
+     "prepaDepotUuid": null
+    },
+    {
+     "referenceAWS": "MPI-1867759",
+     "uuid": "eebecfe9-340a-46f8-9ae3-c0cd0b501b13",
+     "refAcheteur": "736/Consultation LOTS 8-10-11",
+     "objet": "Restructuration et extension de l’EHPAD \"Le Grand Megnaud\" LA TOUR D'AUVERGNE Reconsultation des lots : lot N°8 - Cloisons/Doublage-Faux/Plafonds/Peinture, lot N°10 - Carrelage/Faïences lot N°11 - Sols souples",
+     "acheteurNom": "Assemblia agissant au nom et pour le compte de l'EHPAD Le Grand Megnaud",
+     "datePub": "2026-09-07",
+     "dateExp": "2026-10-09T10:00:00",
+     "rectifie": null,
+     "annule": null,
+     "lots": [
+      {
+       "uuid": "e008e4a9-68d3-40d0-a79e-885a750f5ccd",
+       "numero": "08",
+       "libelle": "Cloisons/Doublage-Faux/Plafonds/Peinture",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "fdc42552-19d7-404c-9008-4001f4b21069",
+       "numero": "10",
+       "libelle": "Carrelage/Faïences",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "b567e1a1-245a-4729-a4f4-d67194087ae2",
+       "numero": "11",
+       "libelle": "Sols souples",
+       "uuidOrigine": null
+      }
+     ],
+     "urlAnnonce": "https://www.marches-publics.info/Annonces/MPI-pub-20262501550.htm",
+     "urlAvis": null,
+     "urlRC": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dce.dRC&IDM=1867759",
+     "urlDCE": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematEnt.login&type=DCE&IDM=1867759",
+     "urlCorres": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=entCom.poserQuestion&type=Quest&typeAff=client&IDM=1867759",
+     "urlDemat": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=demat.termes&IDM=1867759",
+     "urlDematSource": "interne",
+     "urlDematProxy": "/aws_mpiindex.cfm?fuseaction=demat.termes&IDM=1867759",
+     "diffusion": "publique",
+     "eoffreDetails": null,
+     "modeEcole": false,
+     "termes": null,
+     "prepaDepotUuid": null
+    },
+    {
+     "referenceAWS": "MPI-1855295",
+     "uuid": "63aa143d-75a8-4af8-a4db-43063ee00296",
+     "refAcheteur": "26041SQU00",
+     "objet": "Requalification des squashs du centre nautique intercommunal de Crolles en bureaux",
+     "acheteurNom": "Communauté de communes LE GRESIVAUDAN",
+     "datePub": "2026-07-24",
+     "dateExp": "2026-09-28T10:00:00",
+     "rectifie": null,
+     "annule": null,
+     "lots": [
+      {
+       "uuid": "46ba17df-988c-479f-b1e3-1047fa65f05a",
+       "numero": "1",
+       "libelle": "GROS OEUVRE - DEMOLITION",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "14fba48e-4a46-4b69-aed2-3445a3ec63e5",
+       "numero": "2",
+       "libelle": "OSSATURE MÉTAL",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "24195a3b-ed72-4c5b-951a-b4201c46a33a",
+       "numero": "3",
+       "libelle": "OSSATURE ET CHARPENTE BOIS",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "95edce3c-0eb0-4629-b482-9fb4fd18c26a",
+       "numero": "4",
+       "libelle": "ETANCHEITE - COUVERTURE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "e04498f1-e6f2-4f55-b29d-d02256e17f5b",
+       "numero": "5",
+       "libelle": "FAÇADES / ITE / ENDUIT / BARDAGE BOIS",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "d573beed-3b3c-47dc-a7d6-7215ef627932",
+       "numero": "6",
+       "libelle": "MENUISERIES EXTÉRIEURES BOIS",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "05e344ed-6df5-472f-8490-b9e143cff7d8",
+       "numero": "7",
+       "libelle": "SERRURERIE - MÉTALLERIE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "353d3b56-2f99-4969-9f5b-d29664a4d776",
+       "numero": "8",
+       "libelle": "CLOISONS - DOUBLAGE - FAUX-PLAFONDS",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "e19aa9e9-4d2d-48ca-83cd-a88b742760ff",
+       "numero": "9",
+       "libelle": "CLOISONS DÉMONTABLES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "7dc457cb-0X XX XX XX XXc8-32ab14d4a3de",
+       "numero": "10",
+       "libelle": "MENUISERIES INTERIEURES BOIS",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "0f93180e-60a9-49be-80e4-41ef778661bb",
+       "numero": "11",
+       "libelle": "CARRELAGE - FAÏENCE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "8ed026e7-7191-46aa-8632-7a5392f0d526",
+       "numero": "12",
+       "libelle": "SOLS SOUPLES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "7bf44206-b508-40a2-b3d1-4bc9aeef50f2",
+       "numero": "13",
+       "libelle": "PEINTURE - REVÊTEMENTS MURAUX",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "9ff9a9e9-a1f0-4cf8-8e2b-40b495d3cc9a",
+       "numero": "14",
+       "libelle": "PROJECTION - ISOLATION",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "016b68f6-ff6c-4a87-9d27-14864afcd9f4",
+       "numero": "15",
+       "libelle": "ÉLÉVATEURS PMR",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "ff51bd22-b182-4557-b8f9-efb656ea5ab3",
+       "numero": "16",
+       "libelle": "ELECTRICITE - COURANTS FAIBLES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "b8779597-2376-4bde-ae76-e3cbb384aa8a",
+       "numero": "17",
+       "libelle": "PLOMBERIE - SANITAIRE - CHAUFFAGE - VMC",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "b9c2fc41-2c7d-4fc1-9b9a-573accf37ba4",
+       "numero": "18",
+       "libelle": "VOIRIE ET RESEAUX DIVERS",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "98802f8b-d362-40cd-b708-d1af90919be8",
+       "numero": "19",
+       "libelle": "PANNEAUX PHOTOVOLTAÏQUES",
+       "uuidOrigine": null
+      }
+     ],
+     "urlAnnonce": "https://www.marches-publics.info/Annonces/MPI-pub-20262051881.htm",
+     "urlAvis": null,
+     "urlRC": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dce.dRC&IDM=1855295",
+     "urlDCE": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematEnt.login&type=DCE&IDM=1855295",
+     "urlCorres": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=entCom.poserQuestion&type=Quest&typeAff=client&IDM=1855295",
+     "urlDemat": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=demat.termes&IDM=1855295",
+     "urlDematSource": "interne",
+     "urlDematProxy": "/aws_mpiindex.cfm?fuseaction=demat.termes&IDM=1855295",
+     "diffusion": "publique",
+     "eoffreDetails": null,
+     "modeEcole": false,
+     "termes": null,
+     "prepaDepotUuid": null
+    },
+    {
+     "referenceAWS": "MPI-1877124",
+     "uuid": "d6a6467f-a384-4cc4-afac-4d9a9538eb6f",
+     "refAcheteur": "T_26_5500.6702_5400.6701",
+     "objet": "Travaux de rénovation et l’aménagement de deux locaux associatifs situés à CHAMONIX-MONT-BLANC (74400)",
+     "acheteurNom": "HAUTE-SAVOIE HABITAT",
+     "datePub": "2026-09-18",
+     "dateExp": "2026-10-19T10:00:00",
+     "rectifie": null,
+     "annule": null,
+     "lots": [
+      {
+       "uuid": "f4f8aac5-2faf-4c37-893d-dc15e5bc7bbc",
+       "numero": "1",
+       "libelle": "GROS OEUVRE - DEMOLITION",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "c06e97cc-48e5-4d11-bae1-1c2fd9892968",
+       "numero": "2",
+       "libelle": "OSSATURE BOIS",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "0ac7a9a0-68be-48e7-8af6-5dfe5c9ca0d9",
+       "numero": "3",
+       "libelle": "MENUISERIES EXTERIEURES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "72f19b89-988c-4109-9d85-92af26e1bc1e",
+       "numero": "4",
+       "libelle": "PLATRERIE PEINTURE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "6365ef1d-0b7d-4e96-b15c-26ea31535187",
+       "numero": "5",
+       "libelle": "REVETEMENTS INTERIEURS",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "16f8ef13-c832-44fa-a074-a77396ece623",
+       "numero": "6",
+       "libelle": "MENUISERIES INTERIEURES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "edade8c4-82fd-4e4e-b9ba-6bc411b1c224",
+       "numero": "9",
+       "libelle": "VOIRIE ET RESEAUX DIVERS",
+       "uuidOrigine": null
+      }
+     ],
+     "urlAnnonce": "https://www.marches-publics.info/Annonces/MPI-pub-20262611578.htm",
+     "urlAvis": null,
+     "urlRC": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dce.dRC&IDM=1877124",
+     "urlDCE": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematEnt.login&type=DCE&IDM=1877124",
+     "urlCorres": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=entCom.poserQuestion&type=Quest&typeAff=client&IDM=1877124",
+     "urlDemat": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=demat.termes&IDM=1877124",
+     "urlDematSource": "interne",
+     "urlDematProxy": "/aws_mpiindex.cfm?fuseaction=demat.termes&IDM=1877124",
+     "diffusion": "publique",
+     "eoffreDetails": null,
+     "modeEcole": false,
+     "termes": null,
+     "prepaDepotUuid": null
+    },
+    {
+     "referenceAWS": "MPI-1874327",
+     "uuid": "9e319347-0543-4ba9-8464-9b2fb1049a55",
+     "refAcheteur": "24MG040-5",
+     "objet": "Travaux de restructuration du collège de Bissy à Chambéry (73) - LOT 17 Chapes - carrelage - faïence",
+     "acheteurNom": "Département de la Savoie",
+     "datePub": "2026-09-17",
+     "dateExp": "2026-10-15T10:00:00",
+     "rectifie": null,
+     "annule": null,
+     "lots": [
+      {
+       "uuid": "6ea5d288-1a9e-4c76-a7fd-ac28b8a5a1ad",
+       "numero": "17",
+       "libelle": "17 - Chapes - carrelage - faïence",
+       "uuidOrigine": null
+      }
+     ],
+     "urlAnnonce": "https://www.marches-publics.info/Annonces/MPI-pub-2026260825.htm",
+     "urlAvis": null,
+     "urlRC": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dce.dRC&IDM=1874327",
+     "urlDCE": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematEnt.login&type=DCE&IDM=1874327",
+     "urlCorres": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=entCom.poserQuestion&type=Quest&typeAff=client&IDM=1874327",
+     "urlDemat": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=demat.termes&IDM=1874327",
+     "urlDematSource": "interne",
+     "urlDematProxy": "/aws_mpiindex.cfm?fuseaction=demat.termes&IDM=1874327",
+     "diffusion": "publique",
+     "eoffreDetails": null,
+     "modeEcole": false,
+     "termes": null,
+     "prepaDepotUuid": null
+    },
+    {
+     "referenceAWS": "MPI-1859890",
+     "uuid": "6017adfa-48e0-44e6-b07f-879c44e8134a",
+     "refAcheteur": "26A004",
+     "objet": "Aménagement de l'EAJE Franch'mômes",
+     "acheteurNom": "COMMUNE DE FRANCHEVILLE",
+     "datePub": "2026-09-01",
+     "dateExp": "2026-10-02T10:30:00",
+     "rectifie": null,
+     "annule": null,
+     "lots": [
+      {
+       "uuid": "2c8c6073-5891-4416-8dc1-04a2cdb937c0",
+       "numero": "1",
+       "libelle": "Plâtrerie - Peinture - Faux plafonds",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "f188f685-e3dc-4a7e-902a-53d32e2ffff3",
+       "numero": "2",
+       "libelle": "Menuiseries intérieures bois - Mobilier",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "35c7e3fd-b0f1-4214-9a9c-9ae7baa7d9c7",
+       "numero": "3",
+       "libelle": "Carrelage - Chapes - Faïences",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "5cb39432-1b83-4ee6-af8c-50e365ada17b",
+       "numero": "4",
+       "libelle": "Sols souples",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "9b7935b3-9d74-4fcd-89c7-07613b181e92",
+       "numero": "5",
+       "libelle": "Aménagements extérieurs",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "67a5007e-93be-4555-8394-bb1083ef2ec9",
+       "numero": "6",
+       "libelle": "Plomberie - Chauffage - Ventilation",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "96089f34-c075-439b-bee8-ede6aa945cd5",
+       "numero": "7",
+       "libelle": "Electricité CFO-CFA",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "aacca49e-86cf-4a5e-aec0-3620ae21489a",
+       "numero": "8",
+       "libelle": "Equipements de cuisine",
+       "uuidOrigine": null
+      }
+     ],
+     "urlAnnonce": "https://www.marches-publics.info/Annonces/MPI-pub-20262441803.htm",
+     "urlAvis": null,
+     "urlRC": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dce.dRC&IDM=1859890",
+     "urlDCE": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematEnt.login&type=DCE&IDM=1859890",
+     "urlCorres": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=entCom.poserQuestion&type=Quest&typeAff=client&IDM=1859890",
+     "urlDemat": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=demat.termes&IDM=1859890",
+     "urlDematSource": "interne",
+     "urlDematProxy": "/aws_mpiindex.cfm?fuseaction=demat.termes&IDM=1859890",
+     "diffusion": "publique",
+     "eoffreDetails": null,
+     "modeEcole": false,
+     "termes": null,
+     "prepaDepotUuid": null
+    },
+    {
+     "referenceAWS": "MPI-1876718",
+     "uuid": "24732b54-89e9-40c6-af50-7fbca12f72f4",
+     "refAcheteur": "2154 TRAVAUX",
+     "objet": "Construction d’une résidence inclusive de 14 logements et locaux associatifs 1 rue George Sand à CEBAZAT",
+     "acheteurNom": "OPHIS",
+     "datePub": "2026-09-18",
+     "dateExp": "2026-10-14T14:00:00",
+     "rectifie": null,
+     "annule": null,
+     "lots": [
+      {
+       "uuid": "636a1713-dfb9-428f-91fb-66812ccfe91a",
+       "numero": "1",
+       "libelle": "LOT 01 TERRASSEMENT GENERAUX - VRD",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "6dca0X XX XX XX XXfe-81b7-9be0628a07d5",
+       "numero": "2",
+       "libelle": "LOT 02 GROS ŒUVRE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "49543489-a90e-49f7-8bbd-579d98688eb5",
+       "numero": "3",
+       "libelle": "LOT 03 RAVALEMENT DE FACADES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "ab0f2f13-b92e-4a4a-8476-fd291fcc91ef",
+       "numero": "4",
+       "libelle": "LOT 04 CHARPENTE BOIS",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "3e22e39d-51b8-4112-88fb-0294ff6696a5",
+       "numero": "5",
+       "libelle": "LOT 05 ETANCHEITE ZINGUERIE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "901c2ca6-d5d3-428c-9744-e8f07d063ead",
+       "numero": "6",
+       "libelle": "LOT 06 MENUISERIE EXTERIEURE PVC",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "39a8b127-204c-4123-b81f-c45bd37e0fce",
+       "numero": "7",
+       "libelle": "LOT 07 SERRURERIE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "950da8e0-f364-41ca-a162-5c22fd79c639",
+       "numero": "8",
+       "libelle": "LOT 08 MENUISERIE INTERIEURE BOIS",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "d4838be8-9e48-4fff-abbe-862d6542045c",
+       "numero": "9",
+       "libelle": "LOT 09 PLATRERIE / FAUX PLAFOND / PEINTURE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "08cf2e1b-795a-4198-b4b2-be046fdc12e3",
+       "numero": "10",
+       "libelle": "LOT 10 SOLS SOUPLES",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "6636c180-8944-41c4-a165-78d07da7b118",
+       "numero": "11",
+       "libelle": "LOT 11 CARRELAGE/ FAIENCE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "ddac6b9b-3d23-4c41-b65f-4380c22d3bf9",
+       "numero": "12",
+       "libelle": "LOT 12 CHAUFFAGE / VENTILATION / PLOMBERIE SANITAIRE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "5efdd1d3-c4eb-4d71-8a5f-b09761ec8e2e",
+       "numero": "13",
+       "libelle": "LOT 13 ELECTRICITE",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "bff1b79c-33a5-4115-b30f-8a1b4231dc77",
+       "numero": "14",
+       "libelle": "LOT 14 ASCENSEUR",
+       "uuidOrigine": null
+      },
+      {
+       "uuid": "f3f205c7-61e2-46e3-945c-b5fbd021cc24",
+       "numero": "15",
+       "libelle": "LOT 15 ESPACES VERTS",
+       "uuidOrigine": null
+      }
+     ],
+     "urlAnnonce": "https://www.marches-publics.info/Annonces/MPI-pub-20262611107.htm",
+     "urlAvis": null,
+     "urlRC": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dce.dRC&IDM=1876718",
+     "urlDCE": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=dematEnt.login&type=DCE&IDM=1876718",
+     "urlCorres": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=entCom.poserQuestion&type=Quest&typeAff=client&IDM=1876718",
+     "urlDemat": "https://www.marches-publics.info/mpiaws/index.cfm?fuseaction=demat.termes&IDM=1876718",
+     "urlDematSource": "interne",
+     "urlDematProxy": "/aws_mpiindex.cfm?fuseaction=demat.termes&IDM=1876718",
+     "diffusion": "publique",
+     "eoffreDetails": null,
+     "modeEcole": false,
+     "termes": null,
+     "prepaDepotUuid": null
+    }
+   ],
+   "totalElements": 34,
+   "totalPages": 1,
+   "number": 0,
+   "size": 50,
+   "first": true,
+   "last": true,
+   "numberOfElements": 34,
+   "empty": false,
+   "maxScore": 0.0,
+   "scrollId": null,
+   "aggregations": null
+  }
+ ]
+}

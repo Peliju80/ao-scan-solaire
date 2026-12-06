@@ -1,0 +1,1010 @@
+<div class="display-right">
+    <div
+            class="form-inline"
+            id="paginate"
+            data-search="{&quot;exclude_ids&quot;:[],&quot;filters&quot;:{&quot;notice_type&quot;:&quot;AAPC&quot;,&quot;date&quot;:&quot;after&quot;,&quot;procedure_type&quot;:[],&quot;what&quot;:[],&quot;where&quot;:[&quot;01&quot;,&quot;03&quot;,&quot;07&quot;,&quot;15&quot;,&quot;26&quot;,&quot;38&quot;,&quot;42&quot;,&quot;43&quot;,&quot;63&quot;,&quot;69&quot;,&quot;73&quot;,&quot;74&quot;],&quot;category&quot;:&quot;travaux&quot;,&quot;is_demo&quot;:false},&quot;sort&quot;:[],&quot;paginate&quot;:{&quot;per_page&quot;:10,&quot;page&quot;:2},&quot;percentage&quot;:null,&quot;***}"
+            ***
+            data-notice-type="AAPC">
+
+        <select name="tri" id="tri" class="selectresult" onchange="updateSearch('tri',$(this).val())">
+            <option value="default">Dernier avis mis en ligne</option>
+            <option value="dept" >
+                Département croissant
+            </option>
+                            <option value="limite_asc" >
+                    Date limite croissante
+                </option>
+                <option value="limite_desc" >
+                    Date limite décroissante
+                </option>
+                    </select>
+        <button type="button" class="filter" style="display: none;" onclick="filter();"><i
+                    aria-hidden="true" class="fas fa-cog"></i> Filtrer
+        </button>
+
+        <div class="pages-prev pages-up">
+            Page :
+                            <i
+                        aria-hidden="true" class="fas fa-angle-double-left"
+                        onclick="event.stopPropagation(); updateSearch('page', 1); document.documentElement.scrollTop = 0;"></i>
+                |
+                <i
+                        aria-hidden="true" class="fas fa-angle-left"
+                        onclick="event.stopPropagation(); updateSearch('page', parseInt(2 - 1)); document.documentElement.scrollTop = 0;"></i>
+                        <strong>2</strong> / 50
+                            <i
+                        aria-hidden="true" class="fas fa-angle-right"
+                        onclick="event.stopPropagation(); updateSearch('page', parseInt(2 + 1)); document.documentElement.scrollTop = 0;"></i>
+                |
+                <i
+                        aria-hidden="true" class="fas fa-angle-double-right"
+                        onclick="event.stopPropagation(); updateSearch('page', parseInt(50)); document.documentElement.scrollTop = 0;"></i>
+                    </div>
+    </div>
+
+        <form action="/notices" method="post" id="reset">
+        <input type="hidden" name="_token" value="***">        <input type="hidden" name="category" value="Tous">
+        <input type="hidden" name="notice_type" value="">
+        <input type="hidden" name="what" value="">
+        <input type="hidden" name="where" value="all">
+    </form>
+
+    <div id="result-panel">
+                                    <div class="box">
+        <div class="box-header">
+            <div class="box-header-title">
+                <div class="texttruncate noselect" onclick="$(this).parent().submit();">
+                    Travaux de rehabilitation 
+
+0682 – « résidence logitop grand angle » - 118 logements
+travaux axés sur les économies d&#039;énergies 
+74160 archamps
+travaux en site occupé
+                </div>
+            </div>
+        </div>
+        <div class="box-body">
+            <div class="box-body-top">
+                <span>HALPADES</span>
+                <div class="body-top-action">
+                                            <a href="http://halpades.e-marchespublics.com" target="_blank">
+                            <i
+                                    aria-hidden="true" class="fas fa-globe"
+                                    style="margin-right: 5px;"></i>
+                            Accéder au site acheteur
+                        </a>
+                                    </div>
+            </div>
+            <div class="body-middle" id="list-result">
+                <div class="col1">
+                    <p>
+                        <i
+                                aria-hidden="true"
+                                class="coll-ico fas fa-map-marker-alt"></i>74000 ANNECY
+                    </p>
+                    <p>
+                        <i
+                                aria-hidden="true"
+                                class="coll-ico far fa-file-alt"></i>Travaux
+                        - Procédure Adaptée
+                    </p>
+                </div>
+                <div class="col3 text-right">
+                                                                <p> 
+                            <i aria-hidden="true" class="coll-ico far fa-clock"></i>
+                            Date limite de l'offre :
+                            <span class="pink">
+                                            30/09/2026 à 12h00
+                                                                                                                                </span>
+                        </p>
+
+                                            
+                </div>
+            </div>
+            <div class="box-footer">
+                                    <div class="mb-0" style="width: 100%;">
+                        <form
+                                method="post" class="d-flex"
+                                action="">
+                            <a
+                                    href=/appel-offre/auvergne-rhone-alpes/haute-savoie/annecy/1181317/8570
+                                    class="notice-a">
+                                <i aria-hidden="true" class="far fa-file-alt"></i>&nbsp;Avis
+                            </a>
+
+                            <a
+                                    href=/appel-offre/auvergne-rhone-alpes/haute-savoie/annecy/1181317/8570#tabs-2
+                                    class="notice-a">
+                                <i aria-hidden="true" class="fas fa-book"></i>&nbsp;
+                                RC
+                            </a>
+
+                            <a
+                                    href=/appel-offre/auvergne-rhone-alpes/haute-savoie/annecy/1181317/8570#tabs-3
+                                    class="notice-a">
+                                <i aria-hidden="true" class="far fa-folder-open"></i>&nbsp;
+                                Dossier
+                            </a>
+                            <a
+                                    href=/appel-offre/auvergne-rhone-alpes/haute-savoie/annecy/1181317/8570#tabs-4
+                                    class="notice-a">
+                                <i aria-hidden="true" class="far fa-question-circle"></i>&nbsp;
+                                Questions
+                            </a>
+                            <a
+                                    href=/appel-offre/auvergne-rhone-alpes/haute-savoie/annecy/1181317/8570#tabs-5
+                                    class="notice-a">
+                                <i aria-hidden="true" class="fas fa-file-download"></i>&nbsp;
+                                Dépôt
+                            </a>
+
+                        </form>
+                    </div>
+
+                                                </div>
+        </div>
+    </div>
+
+
+
+
+                                                            <div class="box">
+        <div class="box-header">
+            <div class="box-header-title">
+                <div class="texttruncate noselect" onclick="$(this).parent().submit();">
+                    Réalisation de travaux de voiries communales 2026 : enrobé ou bicouche
+                </div>
+            </div>
+        </div>
+        <div class="box-body">
+            <div class="box-body-top">
+                <span>ST HAON</span>
+                <div class="body-top-action">
+                                    </div>
+            </div>
+            <div class="body-middle" id="list-result">
+                <div class="col1">
+                    <p>
+                        <i
+                                aria-hidden="true"
+                                class="coll-ico fas fa-map-marker-alt"></i>43340 ST HAON
+                    </p>
+                    <p>
+                        <i
+                                aria-hidden="true"
+                                class="coll-ico far fa-file-alt"></i>Travaux
+                        - Procédure Adaptée
+                    </p>
+                </div>
+                <div class="col3 text-right">
+                                                                <p> 
+                            <i aria-hidden="true" class="coll-ico far fa-clock"></i>
+                            Date limite de l'offre :
+                            <span class="pink">
+                                            25/09/2026 à 12h00
+                                                                                                                                </span>
+                        </p>
+
+                                            
+                </div>
+            </div>
+            <div class="box-footer">
+                                    <div class="mb-0" style="width: 100%;">
+                        <form
+                                method="post" class="d-flex"
+                                action="">
+                            <a
+                                    href=/appel-offre/auvergne-rhone-alpes/haute-loire/st-haon/1180877/9694
+                                    class="notice-a">
+                                <i aria-hidden="true" class="far fa-file-alt"></i>&nbsp;Avis
+                            </a>
+
+                            <a
+                                    href=/appel-offre/auvergne-rhone-alpes/haute-loire/st-haon/1180877/9694#tabs-2
+                                    class="notice-a">
+                                <i aria-hidden="true" class="fas fa-book"></i>&nbsp;
+                                RC
+                            </a>
+
+                            <a
+                                    href=/appel-offre/auvergne-rhone-alpes/haute-loire/st-haon/1180877/9694#tabs-3
+                                    class="notice-a">
+                                <i aria-hidden="true" class="far fa-folder-open"></i>&nbsp;
+                                Dossier
+                            </a>
+                            <a
+                                    href=/appel-offre/auvergne-rhone-alpes/haute-loire/st-haon/1180877/9694#tabs-4
+                                    class="notice-a">
+                                <i aria-hidden="true" class="far fa-question-circle"></i>&nbsp;
+                                Questions
+                            </a>
+                            <a
+                                    href=/appel-offre/auvergne-rhone-alpes/haute-loire/st-haon/1180877/9694#tabs-5
+                                    class="notice-a">
+                                <i aria-hidden="true" class="fas fa-file-download"></i>&nbsp;
+                                Dépôt
+                            </a>
+
+                        </form>
+                    </div>
+
+                                                </div>
+        </div>
+    </div>
+
+
+
+
+                                                            <div class="box">
+        <div class="box-header">
+            <div class="box-header-title">
+                <div class="texttruncate noselect" onclick="$(this).parent().submit();">
+                    Travaux de sondes géothermiques et raccordement sur pac - mairie et école de jullié
+                </div>
+            </div>
+        </div>
+        <div class="box-body">
+            <div class="box-body-top">
+                <span>Commune de Jullié</span>
+                <div class="body-top-action">
+                                    </div>
+            </div>
+            <div class="body-middle" id="list-result">
+                <div class="col1">
+                    <p>
+                        <i
+                                aria-hidden="true"
+                                class="coll-ico fas fa-map-marker-alt"></i>69840 Jullié
+                    </p>
+                    <p>
+                        <i
+                                aria-hidden="true"
+                                class="coll-ico far fa-file-alt"></i>Travaux
+                        - Procédure Adaptée
+                    </p>
+                </div>
+                <div class="col3 text-right">
+                                                                <p> 
+                            <i aria-hidden="true" class="coll-ico far fa-clock"></i>
+                            Date limite de l'offre :
+                            <span class="pink">
+                                            09/10/2026 à 12h00
+                                                                                                                                </span>
+                        </p>
+
+                                            
+                </div>
+            </div>
+            <div class="box-footer">
+                                    <div class="mb-0" style="width: 100%;">
+                        <form
+                                method="post" class="d-flex"
+                                action="">
+                            <a
+                                    href=/appel-offre/auvergne-rhone-alpes/rhone/jullie/1180949/25278
+                                    class="notice-a">
+                                <i aria-hidden="true" class="far fa-file-alt"></i>&nbsp;Avis
+                            </a>
+
+                            <a
+                                    href=/appel-offre/auvergne-rhone-alpes/rhone/jullie/1180949/25278#tabs-2
+                                    class="notice-a">
+                                <i aria-hidden="true" class="fas fa-book"></i>&nbsp;
+                                RC
+                            </a>
+
+                            <a
+                                    href=/appel-offre/auvergne-rhone-alpes/rhone/jullie/1180949/25278#tabs-3
+                                    class="notice-a">
+                                <i aria-hidden="true" class="far fa-folder-open"></i>&nbsp;
+                                Dossier
+                            </a>
+                            <a
+                                    href=/appel-offre/auvergne-rhone-alpes/rhone/jullie/1180949/25278#tabs-4
+                                    class="notice-a">
+                                <i aria-hidden="true" class="far fa-question-circle"></i>&nbsp;
+                                Questions
+                            </a>
+                            <a
+                                    href=/appel-offre/auvergne-rhone-alpes/rhone/jullie/1180949/25278#tabs-5
+                                    class="notice-a">
+                                <i aria-hidden="true" class="fas fa-file-download"></i>&nbsp;
+                                Dépôt
+                            </a>
+
+                        </form>
+                    </div>
+
+                                                </div>
+        </div>
+    </div>
+
+
+
+
+                                                            <div class="box">
+        <div class="box-header">
+            <div class="box-header-title">
+                <div class="texttruncate noselect" onclick="$(this).parent().submit();">
+                    Tp 2026- multi-lots -- multi-sites -- travaux en sites occupes - consultation entreprises
+                </div>
+            </div>
+        </div>
+        <div class="box-body">
+            <div class="box-body-top">
+                <span>HALPADES</span>
+                <div class="body-top-action">
+                                            <a href="http://halpades.e-marchespublics.com" target="_blank">
+                            <i
+                                    aria-hidden="true" class="fas fa-globe"
+                                    style="margin-right: 5px;"></i>
+                            Accéder au site acheteur
+                        </a>
+                                    </div>
+            </div>
+            <div class="body-middle" id="list-result">
+                <div class="col1">
+                    <p>
+                        <i
+                                aria-hidden="true"
+                                class="coll-ico fas fa-map-marker-alt"></i>74000 ANNECY
+                    </p>
+                    <p>
+                        <i
+                                aria-hidden="true"
+                                class="coll-ico far fa-file-alt"></i>Travaux
+                        - Procédure Adaptée
+                    </p>
+                </div>
+                <div class="col3 text-right">
+                                                                <p> 
+                            <i aria-hidden="true" class="coll-ico far fa-clock"></i>
+                            Date limite de l'offre :
+                            <span class="pink">
+                                            25/09/2026 à 12h00
+                                                                                                                                </span>
+                        </p>
+
+                                            
+                </div>
+            </div>
+            <div class="box-footer">
+                                    <div class="mb-0" style="width: 100%;">
+                        <form
+                                method="post" class="d-flex"
+                                action="">
+                            <a
+                                    href=/appel-offre/auvergne-rhone-alpes/haute-savoie/annecy/1180690/8570
+                                    class="notice-a">
+                                <i aria-hidden="true" class="far fa-file-alt"></i>&nbsp;Avis
+                            </a>
+
+                            <a
+                                    href=/appel-offre/auvergne-rhone-alpes/haute-savoie/annecy/1180690/8570#tabs-2
+                                    class="notice-a">
+                                <i aria-hidden="true" class="fas fa-book"></i>&nbsp;
+                                RC
+                            </a>
+
+                            <a
+                                    href=/appel-offre/auvergne-rhone-alpes/haute-savoie/annecy/1180690/8570#tabs-3
+                                    class="notice-a">
+                                <i aria-hidden="true" class="far fa-folder-open"></i>&nbsp;
+                                Dossier
+                            </a>
+                            <a
+                                    href=/appel-offre/auvergne-rhone-alpes/haute-savoie/annecy/1180690/8570#tabs-4
+                                    class="notice-a">
+                                <i aria-hidden="true" class="far fa-question-circle"></i>&nbsp;
+                                Questions
+                            </a>
+                            <a
+                                    href=/appel-offre/auvergne-rhone-alpes/haute-savoie/annecy/1180690/8570#tabs-5
+                                    class="notice-a">
+                                <i aria-hidden="true" class="fas fa-file-download"></i>&nbsp;
+                                Dépôt
+                            </a>
+
+                        </form>
+                    </div>
+
+                                                </div>
+        </div>
+    </div>
+
+
+
+
+                                                            <div class="box">
+        <div class="box-header">
+            <div class="box-header-title">
+                <div class="texttruncate noselect" onclick="$(this).parent().submit();">
+                    Travaux de remise en état des logements vides et occupés et d&#039;entretien des parties communes
+                </div>
+            </div>
+        </div>
+        <div class="box-body">
+            <div class="box-body-top">
+                <span>Poste Habitat Rhône-Alpes</span>
+                <div class="body-top-action">
+                                            <a href="http://poste-habitat-rhonealpes.e-marchespublics.com" target="_blank">
+                            <i
+                                    aria-hidden="true" class="fas fa-globe"
+                                    style="margin-right: 5px;"></i>
+                            Accéder au site acheteur
+                        </a>
+                                    </div>
+            </div>
+            <div class="body-middle" id="list-result">
+                <div class="col1">
+                    <p>
+                        <i
+                                aria-hidden="true"
+                                class="coll-ico fas fa-map-marker-alt"></i>6 Lyon Cedex 02
+                    </p>
+                    <p>
+                        <i
+                                aria-hidden="true"
+                                class="coll-ico far fa-file-alt"></i>Travaux
+                        - Procédure Adaptée
+                    </p>
+                </div>
+                <div class="col3 text-right">
+                                                                <p> 
+                            <i aria-hidden="true" class="coll-ico far fa-clock"></i>
+                            Date limite de l'offre :
+                            <span class="pink">
+                                            19/10/2026 à 12h00
+                                                                                                                                </span>
+                        </p>
+
+                                            
+                </div>
+            </div>
+            <div class="box-footer">
+                                    <div class="mb-0" style="width: 100%;">
+                        <form
+                                method="post" class="d-flex"
+                                action="">
+                            <a
+                                    href=/appel-offre/auvergne-rhone-alpes/rhone/lyon/1180587/9017
+                                    class="notice-a">
+                                <i aria-hidden="true" class="far fa-file-alt"></i>&nbsp;Avis
+                            </a>
+
+                            <a
+                                    href=/appel-offre/auvergne-rhone-alpes/rhone/lyon/1180587/9017#tabs-2
+                                    class="notice-a">
+                                <i aria-hidden="true" class="fas fa-book"></i>&nbsp;
+                                RC
+                            </a>
+
+                            <a
+                                    href=/appel-offre/auvergne-rhone-alpes/rhone/lyon/1180587/9017#tabs-3
+                                    class="notice-a">
+                                <i aria-hidden="true" class="far fa-folder-open"></i>&nbsp;
+                                Dossier
+                            </a>
+                            <a
+                                    href=/appel-offre/auvergne-rhone-alpes/rhone/lyon/1180587/9017#tabs-4
+                                    class="notice-a">
+                                <i aria-hidden="true" class="far fa-question-circle"></i>&nbsp;
+                                Questions
+                            </a>
+                            <a
+                                    href=/appel-offre/auvergne-rhone-alpes/rhone/lyon/1180587/9017#tabs-5
+                                    class="notice-a">
+                                <i aria-hidden="true" class="fas fa-file-download"></i>&nbsp;
+                                Dépôt
+                            </a>
+
+                        </form>
+                    </div>
+
+                                                </div>
+        </div>
+    </div>
+
+
+
+
+                                                            <div class="box">
+        <div class="box-header">
+            <div class="box-header-title">
+                <div class="texttruncate noselect" onclick="$(this).parent().submit();">
+                    Consultation dans le cadre de la construction d&#039;un bâtiment collectif de 16 logements sur la commune de scionzier - rue du crêtet (74950)
+                </div>
+            </div>
+        </div>
+        <div class="box-body">
+            <div class="box-body-top">
+                <span>HALPADES</span>
+                <div class="body-top-action">
+                                            <a href="http://halpades.e-marchespublics.com" target="_blank">
+                            <i
+                                    aria-hidden="true" class="fas fa-globe"
+                                    style="margin-right: 5px;"></i>
+                            Accéder au site acheteur
+                        </a>
+                                    </div>
+            </div>
+            <div class="body-middle" id="list-result">
+                <div class="col1">
+                    <p>
+                        <i
+                                aria-hidden="true"
+                                class="coll-ico fas fa-map-marker-alt"></i>74000 ANNECY
+                    </p>
+                    <p>
+                        <i
+                                aria-hidden="true"
+                                class="coll-ico far fa-file-alt"></i>Travaux
+                        - Procédure Adaptée
+                    </p>
+                </div>
+                <div class="col3 text-right">
+                                                                <p> 
+                            <i aria-hidden="true" class="coll-ico far fa-clock"></i>
+                            Date limite de l'offre :
+                            <span class="pink">
+                                            28/09/2026 à 12h00
+                                                                                                                                </span>
+                        </p>
+
+                                            
+                </div>
+            </div>
+            <div class="box-footer">
+                                    <div class="mb-0" style="width: 100%;">
+                        <form
+                                method="post" class="d-flex"
+                                action="">
+                            <a
+                                    href=/appel-offre/auvergne-rhone-alpes/haute-savoie/annecy/1180176/8570
+                                    class="notice-a">
+                                <i aria-hidden="true" class="far fa-file-alt"></i>&nbsp;Avis
+                            </a>
+
+                            <a
+                                    href=/appel-offre/auvergne-rhone-alpes/haute-savoie/annecy/1180176/8570#tabs-2
+                                    class="notice-a">
+                                <i aria-hidden="true" class="fas fa-book"></i>&nbsp;
+                                RC
+                            </a>
+
+                            <a
+                                    href=/appel-offre/auvergne-rhone-alpes/haute-savoie/annecy/1180176/8570#tabs-3
+                                    class="notice-a">
+                                <i aria-hidden="true" class="far fa-folder-open"></i>&nbsp;
+                                Dossier
+                            </a>
+                            <a
+                                    href=/appel-offre/auvergne-rhone-alpes/haute-savoie/annecy/1180176/8570#tabs-4
+                                    class="notice-a">
+                                <i aria-hidden="true" class="far fa-question-circle"></i>&nbsp;
+                                Questions
+                            </a>
+                            <a
+                                    href=/appel-offre/auvergne-rhone-alpes/haute-savoie/annecy/1180176/8570#tabs-5
+                                    class="notice-a">
+                                <i aria-hidden="true" class="fas fa-file-download"></i>&nbsp;
+                                Dépôt
+                            </a>
+
+                        </form>
+                    </div>
+
+                                                </div>
+        </div>
+    </div>
+
+
+
+
+                                                            <div class="box">
+        <div class="box-header">
+            <div class="box-header-title">
+                <div class="texttruncate noselect" onclick="$(this).parent().submit();">
+                    Réhabilitation du service hématologie du bâtiment 3b nord du centre leon berard
+                </div>
+            </div>
+        </div>
+        <div class="box-body">
+            <div class="box-body-top">
+                <span>CENTRE LEON BERARD</span>
+                <div class="body-top-action">
+                                            <a href="http://unicancer.e-marchespublics.com" target="_blank">
+                            <i
+                                    aria-hidden="true" class="fas fa-globe"
+                                    style="margin-right: 5px;"></i>
+                            Accéder au site acheteur
+                        </a>
+                                    </div>
+            </div>
+            <div class="body-middle" id="list-result">
+                <div class="col1">
+                    <p>
+                        <i
+                                aria-hidden="true"
+                                class="coll-ico fas fa-map-marker-alt"></i>69373 LYON Cedex 08
+                    </p>
+                    <p>
+                        <i
+                                aria-hidden="true"
+                                class="coll-ico far fa-file-alt"></i>Travaux
+                        - Procédure Adaptée
+                    </p>
+                </div>
+                <div class="col3 text-right">
+                                                                <p> 
+                            <i aria-hidden="true" class="coll-ico far fa-clock"></i>
+                            Date limite de l'offre :
+                            <span class="pink">
+                                            25/09/2026 à 12h00
+                                                                                                                                </span>
+                        </p>
+
+                                            
+                </div>
+            </div>
+            <div class="box-footer">
+                                    <div class="mb-0" style="width: 100%;">
+                        <form
+                                method="post" class="d-flex"
+                                action="">
+                            <a
+                                    href=/appel-offre/auvergne-rhone-alpes/rhone/lyon/1174373/10616
+                                    class="notice-a">
+                                <i aria-hidden="true" class="far fa-file-alt"></i>&nbsp;Avis
+                            </a>
+
+                            <a
+                                    href=/appel-offre/auvergne-rhone-alpes/rhone/lyon/1174373/10616#tabs-2
+                                    class="notice-a">
+                                <i aria-hidden="true" class="fas fa-book"></i>&nbsp;
+                                RC
+                            </a>
+
+                            <a
+                                    href=/appel-offre/auvergne-rhone-alpes/rhone/lyon/1174373/10616#tabs-3
+                                    class="notice-a">
+                                <i aria-hidden="true" class="far fa-folder-open"></i>&nbsp;
+                                Dossier
+                            </a>
+                            <a
+                                    href=/appel-offre/auvergne-rhone-alpes/rhone/lyon/1174373/10616#tabs-4
+                                    class="notice-a">
+                                <i aria-hidden="true" class="far fa-question-circle"></i>&nbsp;
+                                Questions
+                            </a>
+                            <a
+                                    href=/appel-offre/auvergne-rhone-alpes/rhone/lyon/1174373/10616#tabs-5
+                                    class="notice-a">
+                                <i aria-hidden="true" class="fas fa-file-download"></i>&nbsp;
+                                Dépôt
+                            </a>
+
+                        </form>
+                    </div>
+
+                                            <div class="d-flex mb-0" style="width: 100%;">
+                                                                                                                                        <a
+                                                class="footer-form-a footer-rectif"
+                                                href="/appel-offre/auvergne-rhone-alpes/rhone/lyon/1182937/10616">
+                                            <i aria-hidden="true" class="far fa-file-alt"></i>&nbsp;
+                                            Rectificatif
+                                        </a>
+                                                                                                                                                    </div>
+                                                </div>
+        </div>
+    </div>
+
+
+
+
+                                                            <div class="box">
+        <div class="box-header">
+            <div class="box-header-title">
+                <div class="texttruncate noselect" onclick="$(this).parent().submit();">
+                    Réhabilitation des ponts du fieu et de la papeterie
+                </div>
+            </div>
+        </div>
+        <div class="box-body">
+            <div class="box-body-top">
+                <span>TENCE</span>
+                <div class="body-top-action">
+                                    </div>
+            </div>
+            <div class="body-middle" id="list-result">
+                <div class="col1">
+                    <p>
+                        <i
+                                aria-hidden="true"
+                                class="coll-ico fas fa-map-marker-alt"></i>43190 TENCE
+                    </p>
+                    <p>
+                        <i
+                                aria-hidden="true"
+                                class="coll-ico far fa-file-alt"></i>Travaux
+                        - Procédure Adaptée
+                    </p>
+                </div>
+                <div class="col3 text-right">
+                                                                <p> 
+                            <i aria-hidden="true" class="coll-ico far fa-clock"></i>
+                            Date limite de l'offre :
+                            <span class="pink">
+                                            28/09/2026 à 12h00
+                                                                                                                                </span>
+                        </p>
+
+                                            
+                </div>
+            </div>
+            <div class="box-footer">
+                                    <div class="mb-0" style="width: 100%;">
+                        <form
+                                method="post" class="d-flex"
+                                action="">
+                            <a
+                                    href=/appel-offre/auvergne-rhone-alpes/haute-loire/tence/1173824/9730
+                                    class="notice-a">
+                                <i aria-hidden="true" class="far fa-file-alt"></i>&nbsp;Avis
+                            </a>
+
+                            <a
+                                    href=/appel-offre/auvergne-rhone-alpes/haute-loire/tence/1173824/9730#tabs-2
+                                    class="notice-a">
+                                <i aria-hidden="true" class="fas fa-book"></i>&nbsp;
+                                RC
+                            </a>
+
+                            <a
+                                    href=/appel-offre/auvergne-rhone-alpes/haute-loire/tence/1173824/9730#tabs-3
+                                    class="notice-a">
+                                <i aria-hidden="true" class="far fa-folder-open"></i>&nbsp;
+                                Dossier
+                            </a>
+                            <a
+                                    href=/appel-offre/auvergne-rhone-alpes/haute-loire/tence/1173824/9730#tabs-4
+                                    class="notice-a">
+                                <i aria-hidden="true" class="far fa-question-circle"></i>&nbsp;
+                                Questions
+                            </a>
+                            <a
+                                    href=/appel-offre/auvergne-rhone-alpes/haute-loire/tence/1173824/9730#tabs-5
+                                    class="notice-a">
+                                <i aria-hidden="true" class="fas fa-file-download"></i>&nbsp;
+                                Dépôt
+                            </a>
+
+                        </form>
+                    </div>
+
+                                            <div class="d-flex mb-0" style="width: 100%;">
+                                                                                                                                        <a
+                                                class="footer-form-a footer-rectif"
+                                                href="/appel-offre/auvergne-rhone-alpes/haute-loire/tence/1175837/9730">
+                                            <i aria-hidden="true" class="far fa-file-alt"></i>&nbsp;
+                                            Rectificatif
+                                        </a>
+                                                                                                                                                    </div>
+                                                </div>
+        </div>
+    </div>
+
+
+
+
+                                                            <div class="box">
+        <div class="box-header">
+            <div class="box-header-title">
+                <div class="texttruncate noselect" onclick="$(this).parent().submit();">
+                    Accord cadre travaux a bons de commande pour :
+-travaux (investissement) et travaux d&#039;entretien (fonctionnement)
+                </div>
+            </div>
+        </div>
+        <div class="box-body">
+            <div class="box-body-top">
+                <span>Centre Hospitalier Moulins-Yzeure</span>
+                <div class="body-top-action">
+                                            <a href="http://ch-moulins-yzeure.e-marchespublics.com" target="_blank">
+                            <i
+                                    aria-hidden="true" class="fas fa-globe"
+                                    style="margin-right: 5px;"></i>
+                            Accéder au site acheteur
+                        </a>
+                                    </div>
+            </div>
+            <div class="body-middle" id="list-result">
+                <div class="col1">
+                    <p>
+                        <i
+                                aria-hidden="true"
+                                class="coll-ico fas fa-map-marker-alt"></i>03000 MOULINS
+                    </p>
+                    <p>
+                        <i
+                                aria-hidden="true"
+                                class="coll-ico far fa-file-alt"></i>Travaux
+                        - Procédure Adaptée
+                    </p>
+                </div>
+                <div class="col3 text-right">
+                                                                <p> 
+                            <i aria-hidden="true" class="coll-ico far fa-clock"></i>
+                            Date limite de l'offre :
+                            <span class="pink">
+                                            28/09/2026 à 12h00
+                                                                                                                                </span>
+                        </p>
+
+                                            
+                </div>
+            </div>
+            <div class="box-footer">
+                                    <div class="mb-0" style="width: 100%;">
+                        <form
+                                method="post" class="d-flex"
+                                action="">
+                            <a
+                                    href=/appel-offre/auvergne-rhone-alpes/allier/moulins/1172656/7746
+                                    class="notice-a">
+                                <i aria-hidden="true" class="far fa-file-alt"></i>&nbsp;Avis
+                            </a>
+
+                            <a
+                                    href=/appel-offre/auvergne-rhone-alpes/allier/moulins/1172656/7746#tabs-2
+                                    class="notice-a">
+                                <i aria-hidden="true" class="fas fa-book"></i>&nbsp;
+                                RC
+                            </a>
+
+                            <a
+                                    href=/appel-offre/auvergne-rhone-alpes/allier/moulins/1172656/7746#tabs-3
+                                    class="notice-a">
+                                <i aria-hidden="true" class="far fa-folder-open"></i>&nbsp;
+                                Dossier
+                            </a>
+                            <a
+                                    href=/appel-offre/auvergne-rhone-alpes/allier/moulins/1172656/7746#tabs-4
+                                    class="notice-a">
+                                <i aria-hidden="true" class="far fa-question-circle"></i>&nbsp;
+                                Questions
+                            </a>
+                            <a
+                                    href=/appel-offre/auvergne-rhone-alpes/allier/moulins/1172656/7746#tabs-5
+                                    class="notice-a">
+                                <i aria-hidden="true" class="fas fa-file-download"></i>&nbsp;
+                                Dépôt
+                            </a>
+
+                        </form>
+                    </div>
+
+                                                </div>
+        </div>
+    </div>
+
+
+
+
+                                                            <div class="box">
+        <div class="box-header">
+            <div class="box-header-title">
+                <div class="texttruncate noselect" onclick="$(this).parent().submit();">
+                    Aménagement de la rue des minimes
+                </div>
+            </div>
+        </div>
+        <div class="box-body">
+            <div class="box-body-top">
+                <span>Montmerle-sur-Saône</span>
+                <div class="body-top-action">
+                                    </div>
+            </div>
+            <div class="body-middle" id="list-result">
+                <div class="col1">
+                    <p>
+                        <i
+                                aria-hidden="true"
+                                class="coll-ico fas fa-map-marker-alt"></i>01090 Montmerle-sur-Saône
+                    </p>
+                    <p>
+                        <i
+                                aria-hidden="true"
+                                class="coll-ico far fa-file-alt"></i>Travaux
+                        - Procédure Adaptée
+                    </p>
+                </div>
+                <div class="col3 text-right">
+                                                                <p> 
+                            <i aria-hidden="true" class="coll-ico far fa-clock"></i>
+                            Date limite de l'offre :
+                            <span class="pink">
+                                            16/10/2026 à 12h00
+                                                                                                                                </span>
+                        </p>
+
+                                            
+                </div>
+            </div>
+            <div class="box-footer">
+                                    <div class="mb-0" style="width: 100%;">
+                        <form
+                                method="post" class="d-flex"
+                                action="">
+                            <a
+                                    href=/appel-offre/auvergne-rhone-alpes/ain/montmerle-sur-saone/1183001/11113
+                                    class="notice-a">
+                                <i aria-hidden="true" class="far fa-file-alt"></i>&nbsp;Avis
+                            </a>
+
+                            <a
+                                    
+                                    class="a-muted">
+                                <i aria-hidden="true" class="fas fa-book"></i>&nbsp;
+                                RC
+                            </a>
+
+                            <a
+                                    
+                                    class="a-muted">
+                                <i aria-hidden="true" class="far fa-folder-open"></i>&nbsp;
+                                Dossier
+                            </a>
+                            <a
+                                    
+                                    class="a-muted">
+                                <i aria-hidden="true" class="far fa-question-circle"></i>&nbsp;
+                                Questions
+                            </a>
+                            <a
+                                    
+                                    class="a-muted">
+                                <i aria-hidden="true" class="fas fa-file-download"></i>&nbsp;
+                                Dépôt
+                            </a>
+
+                        </form>
+                    </div>
+
+                                                </div>
+        </div>
+    </div>
+
+
+
+
+                                                        </div>
+
+    <div class="right">
+        <a href="/enregistrement/entreprise">
+            <button type="submit" class="signup-button mb-3">Créer une alerte</button>
+        </a>
+    </div>
+
+    <form action="" method="post" class="form-inline">
+        <input type="hidden" name="_token" value="***">        <div style="width: 15%;">&nbsp;</div>
+        <div class="pages-prev pages-down">
+            Page :
+                            <i
+                        aria-hidden="true" class="fas fa-angle-double-left"
+                        onclick="event.stopPropagation(); addThisData('page', 1); document.documentElement.scrollTop = 0;"></i>
+                |
+                <i
+                        aria-hidden="true" class="fas fa-angle-left"
+                        onclick="event.stopPropagation(); addThisData('page', parseInt(2 - 1)); document.documentElement.scrollTop = 0;"></i>
+                        <strong>2</strong> / 50
+                            <i
+                        aria-hidden="true" class="fas fa-angle-right"
+                        onclick="event.stopPropagation(); addThisData('page', parseInt(2 + 1)); document.documentElement.scrollTop = 0;"></i>
+                |
+                <i
+                        aria-hidden="true" class="fas fa-angle-double-right"
+                        onclick="event.stopPropagation(); addThisData('page', parseInt(50)); document.documentElement.scrollTop = 0;"></i>
+                    </div>
+    </form>
+</div>

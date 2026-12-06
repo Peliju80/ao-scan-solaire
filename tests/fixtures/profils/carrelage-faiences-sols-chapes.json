@@ -1,0 +1,23 @@
+{
+  "code": "carrelage-faiences-sols-chapes",
+  "version": 3,
+  "libelle": "Profil pilote interne — carrelage / faïence / chape / sol, Travaux, Auvergne-Rhône-Alpes (critères internes validés le 18/09/2026, indépendants des recherches sauvegardées Ain 952 et PLACE 754423 ; qualification par lot v3, arbitrages du propriétaire du 21/09/2026)",
+  "mots_cles": ["carrelage", "faïences", "sols", "chapes"],
+  "logique": "OU",
+  "champs": ["intitule", "objet", "lots", "lots.description"],
+  "cpv": ["45430000", "45431000", "45262321", "44112200"],
+  "cpv_cible": ["lots", "consultation"],
+  "combinaison": "OU",
+  "categorie": "Travaux",
+  "departements": ["01", "03", "07", "15", "26", "38", "42", "43", "63", "69", "73", "74"],
+  "zone_nationale": "possible",
+  "tolerance_fautes": true,
+  "exclusions": ["accord-cadre"],
+  "mots_forts": ["carrelage", "faïences", "chapes", "sols durs"],
+  "forts_a_nuancer": ["sols durs"],
+  "cpv_forts": ["45431000", "45262321"],
+  "hors_scope": ["plâtrerie", "plaquisterie", "doublage", "peinture", "papier peint", "cloisons", "cloisonnement", "plafonds"],
+  "sols_hors_cible": ["souple", "mince", "lino", "linoléum", "PVC", "résine", "sportif", "jeux", "stratifié", "coulé", "moquette", "parquet", "textile", "vinyle", "caoutchouc"],
+  "motifs_a_confirmer": ["revêtement de sol", "revêtement sol", "sols et murs", "sol et mur"],
+  "commentaire": "Mots-clés (découverte, inchangés) : recherche floue (singulier/pluriel, accents, casse) dans titre, objet, intitulés et descriptions de lots. CPV (liste inchangée, pondérée) : FORTS = 45431* (carrelage sols/murs) et 45262321 (chapes) ; CONDITIONNELS = 45430000 → 4543* (45432111 sols souples, 45432100 pose de sols, 45432130, 45432210…) et 44112200 → 441122* : un CPV générique seul ne suffit jamais. Zone : 12 départements AURA ; « FR » conservé et signalé (zone = possible), lieux absents conservés et signalés (zone = inconnue). Tolérance aux petites fautes (validée le 18/09/2026) : Damerau-Levenshtein ≤ 1 pour les mots ≥ 7 lettres, ≤ 1 + même initiale pour 5-6 lettres, exact pour ≤ 4 lettres (« sol » strict). Exclusion métier (21/09/2026) : « accord-cadre » dans l'intitulé ou l'objet → jamais retenu. QUALIFICATION PAR LOT v3 (arbitrages du propriétaire, 21/09/2026) : chaque lot est évalué SEUL, les métiers d'un lot n'influencent jamais un autre lot ; AO retenu ⇔ au moins un lot indépendant répondable (Confirmé) ou à confirmer. FORTS (validés) : carrelage, faïence(s), chape(s), sol dur / sols durs ; « sols durs » est nuancé (forts_a_nuancer) : seul → Confirmé (« Revêtement de sol dur rénovation travertin »), avec un qualificatif hors cible dans le même lot (« sols durs et coulés ») → À confirmer. HORS SCOPE BLOQUANTS (validés) : plâtrerie, peinture, papier peint, cloisons, plafonds (+ faux plafonds) ; variantes sémantiques documentées : plaquisterie et doublage = plâtrerie sèche (pose de plaques de plâtre), cloisonnement = cloisons. NON bloquants (décision du 21/09) : plomberie, électricité, chauffage, ventilation, CVC, gros œuvre, maçonnerie, VRD, menuiserie, démolition, isolation, étanchéité. Un bloquant ne compte que DANS LE MÊME LOT que notre prestation (Lot Peinture + Lot Carrelage → retenu ; lot unique Peinture + Carrelage → non répondable). SOLS HORS CIBLE (sols_hors_cible) : sol(s) souple(s), mince(s), lino/linoléum, PVC, résine, sportif, jeux, stratifié, coulés, moquette, parquet, textile, vinyle, caoutchouc → un lot dont c'est le seul signal ne retient jamais l'AO (un autre lot Carrelage indépendant le retient). GÉNÉRIQUE (motifs_a_confirmer) : intitulé « revêtement(s) de(s) sol(s) », « revêtement(s) sol(s) », « sols et murs », ou réduit à « Sols », sans qualificatif hors cible → RETENU / À CONFIRMER (le DCE dira si c'est du carrelage — geste observé dans la vidéo de formation). CONDITIONNELS : « sols » ailleurs (jeux et sols, dépollution des sols, photovoltaïque au sol…) et CPV génériques : jamais suffisants seuls. Marché unique (nb_lots = 0) = une prestation globale : bloquants et qualificatifs cherchés dans l'INTITULÉ seulement, jamais dans l'objet (un descriptif peut citer des prestations accessoires : plomberie / électricité d'une salle d'eau carrelée) ; termes forts et CPV forts lus dans intitulé + objet + CPV. Les AO retenus en base avant la v3 conservent leur classement et leur détail (comparaison ancien / nouveau voulue). Aucun délai."
+}

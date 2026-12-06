@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block titre %}{{ p.nom }} — Mes plateformes{% endblock %}
+{% block contenu %}
+<p><a href="/compte/plateformes">← Mes plateformes</a></p>
+<section class="carte">
+  <h1>{{ p.nom }} — {% if etat.configure %}modifier le compte{% else %}configurer le compte{% endif %}</h1>
+  <p class="discret">Entreprise <b>{{ utilisateur.entreprise_nom }}</b>. {{ p.note }}</p>
+  {% if coffre_indisponible %}<div class="message erreur">{{ coffre_indisponible }} — enregistrement impossible.</div>{% endif %}
+  {% if etat.configure %}<div class="message attention">Compte configuré ({{ etat.login_masque }}). Laissez un champ vide pour conserver sa valeur actuelle ; renseignez-le pour la remplacer. Le mot de passe enregistré n'est jamais affiché.</div>{% endif %}
+  <form method="post" action="/compte/plateformes/{{ p.code }}" class="formulaire compte-form" autocomplete="off">
+    <input type="hidden" name="csrf" value="{{ csrf }}">
+    <label>Identifiant (login) sur {{ p.nom }}<br>
+      <input type="text" name="login" value="" autocomplete="username" spellcheck="false" placeholder="{% if etat.configure %}vide = conserver {{ etat.login_masque }}{% else %}identifiant du compte{% endif %}"></label>
+    <label>Mot de passe<br>
+      <input type="password" name="mot_de_passe" value="" autocomplete="new-password" placeholder="{% if etat.configure %}vide = conserver le mot de passe actuel{% else %}mot de passe du compte{% endif %}"></label>
+    <div>
+      <button class="bouton principal" type="submit" {% if coffre_indisponible %}disabled{% endif %}>Enregistrer (chiffré)</button>
+      <a class="bouton" href="/compte/plateformes">Annuler</a>
+    </div>
+  </form>
+</section>
+{% endblock %}

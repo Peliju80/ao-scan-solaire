@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block titre %}Mes plateformes — AO-SCAN{% endblock %}
+{% block contenu %}
+<section class="carte">
+  <h1>Mon compte → Mes plateformes</h1>
+  <p class="discret">Entreprise <b>{{ utilisateur.entreprise_nom }}</b> · {{ utilisateur.email }} · rôle <code>{{ utilisateur.role }}</code>.
+    Les identifiants saisis ici sont chiffrés dans la base centrale et n'appartiennent qu'à cette entreprise. Ils ne sont jamais réaffichés.
+    {% if not peut_gerer %}<br><span class="attention-txt">Votre rôle permet seulement de consulter l'état des comptes.</span>{% endif %}</p>
+  {% if coffre_indisponible %}<div class="message erreur">{{ coffre_indisponible }} — l'enregistrement ou la modification d'identifiants est impossible tant que l'administrateur n'a pas défini <code>AO_CREDENTIALS_KEY</code> dans le fichier <code>.env</code> du serveur (jamais en clair ailleurs).</div>{% endif %}
+  <div class="tableau-conteneur"><table class="tableau">
+    <thead><tr><th>Plateforme</th><th>Compte</th><th>État</th><th>Actions</th></tr></thead>
+    <tbody>
+    {% for p in plateformes %}
+    <tr>
+      <td><b>{{ p.nom }}</b><div class="discret petit">{{ p.note }}</div></td>
+      <td>{% if p.compte == 'aucun' %}<span class="badge neutre">Aucun compte nécessaire</span>{% elif p.compte == 'necessaire' %}<span class="badge attention">Compte nécessaire</span>{% else %}<span class="badge neutre">Compte facultatif</span>{% endif %}</td>
+      <td>{% if p.compte == 'aucun' %}—{% elif p.etat and p.etat.configure %}<span class="badge ok">Configuré</span> <span class="discret">{{ p.etat.login_masque }}</span><div class="discret petit">modifié le {{ p.etat.modifie_le|datetime }}</div>
+        {% if p.etat.dernier_test_le %}<div class="petit {{ 'ok-txt' if p.etat.dernier_test_resultat == 'ok' else 'alerte' }}">Dernier test : {{ p.etat.dernier_test_le|datetime }} — {{ p.etat.dernier_test_libelle }}</div>{% else %}<div class="discret petit">Connexion non testée</div>{% endif %}
+        {% else %}<span class="badge neutre">Non configuré</span>{% endif %}</td>
+      <td class="actions">{% if p.compte != 'aucun' and peut_gerer %}
+        {% if p.etat and p.etat.configure %}<form method="post" action="/compte/plateformes/{{ p.code }}/tester" class="inline"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="bouton secondaire" type="submit" title="Vérifie seulement l'authentification (aucune recherche, aucun DCE)">Tester la connexion</button></form>{% endif %}
+        <a class="bouton" href="/compte/plateformes/{{ p.code }}">{% if p.etat and p.etat.configure %}Modifier{% else %}Configurer{% endif %}</a>
+        {% if p.etat and p.etat.configure %}<form method="post" action="/compte/plateformes/{{ p.code }}/supprimer" class="inline"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="bouton danger" type="submit">Supprimer le compte</button></form>{% endif %}
+      {% elif p.compte != 'aucun' %}<span class="discret">lecture seule</span>{% else %}—{% endif %}</td>
+    </tr>
+    {% endfor %}
+    </tbody>
+  </table></div>
+  <p class="discret petit">Les recherches ([Lancer la recherche]) utilisent les comptes enregistrés ici — ceux de <b>{{ utilisateur.entreprise_nom }}</b> — pour AWS Solutions et e-marchespublics ; sans compte, AWS Solutions est ignoré (compte absent) et e-marchespublics reste en accès public. « Tester la connexion » vérifie uniquement l'authentification (jeton AWS, session e-marchespublics) : aucune recherche, aucun téléchargement, aucune modification sur la plateforme.</p>
+</section>
+{% endblock %}

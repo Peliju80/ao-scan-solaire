@@ -1,0 +1,78 @@
+# ===== SECRETS — ne jamais versionner =====
+.env
+.env.*
+!.env.example
+secrets/
+*.secret
+*.pem
+*.key
+# Fichiers de DONNÉES d'identifiants (jamais de motif « *identifiants* » / « *credentials* » générique : il ignorerait
+# silencieusement un module source ou un test portant ce nom — un futur coffre s'appelle coffre.py / comptes_plateformes.py)
+credentials.json
+credentials.*.json
+identifiants.json
+identifiants.*.json
+*.credentials
+*.identifiants
+*.passwords
+*.creds
+
+# Sessions / authentification navigateur (Playwright, cookies, tokens)
+storage-state*
+storageState*
+auth/
+*.session
+cookies*
+*.cookies
+playwright/.auth/
+
+# ===== Base locale de développement (SQLite) — bases métier, base centrale (comptes, coffre chiffré), sauvegardes =====
+donnees/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
+*.sqlite3
+*.db
+*.bak
+
+# ===== Données téléchargées / volumineuses =====
+downloads/
+dce/
+*.zip
+*.7z
+*.rar
+*.mp4
+*.wav
+
+# ===== Logs et sorties =====
+logs/
+*.log
+test-results/
+playwright-report/
+traces/
+*.trace.zip
+
+# ===== Environnements / dépendances =====
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+dist/
+build/
+
+# ===== IDE / OS =====
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Sorties de collecte (données brutes/normalisées, régénérables)
+sorties/
+
+# ===== Passenger (hébergement mutualisé cPanel) : dossiers créés par l'hébergeur, jamais versionnés =====
+tmp/
+public/
